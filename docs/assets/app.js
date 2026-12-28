@@ -1,4 +1,4 @@
-// Routes: #home, #slides-N, #library
+// Routes: #home, #slides-N, #how, #how-ID, #library
 {
   const view = document.getElementById("view");
   let leave;
@@ -17,11 +17,11 @@
     const count = COHUB.words.reduce((n, g) => n + g.items.length, 0);
     view.innerHTML = `<div class="hero"><div class="w wide"><h1>រៀនប្រើ AI ពីមិនចេះដល់ចេះ</h1></div></div>
       <section class="w wide les"><h2>${COHUB.lessons.length} មេរៀន</h2><div class="lessons">${COHUB.lessons.map(lessonCard).join("")}</div></section>
-      <section class="w wide les">${door(2, "#library", "search", "ពាក្យ AI", `${count} ពាក្យ`)}</section>`;
+      <section class="w wide les"><div class="doors">${door(1, "#how", "check", "ធ្វើតាមជំហាន", `${guideList().length} យ៉ាង មានរូបគ្រប់ជំហាន`)}${door(2, "#library", "search", "ពាក្យ AI", `${count} ពាក្យ`)}</div></section>`;
   }
 
   function route() {
-    const [, kind, n] = location.hash.match(/^#(slides|library)(?:-(\d+))?$/) || [, "home"];
+    const [, kind, n] = location.hash.match(/^#(slides|how|library)(?:-([\w-]+))?$/) || [, "home"];
     // The slides tab returns to the lesson read last.
     const lesson = COHUB.lesson(+n) || COHUB.lesson(store.get("lesson", 1)) || COHUB.lessons[0];
     leave?.();
@@ -32,7 +32,7 @@
       const pick = view.querySelector("#lesson");
       pick.onchange = () => { location.hash = pick.value; };
       leave = slidesView(view.lastElementChild, lesson);
-    } else leave = kind === "library" ? libraryView(view) : homeView();
+    } else leave = kind === "library" ? libraryView(view) : kind === "how" ? guidesView(view, n) : homeView();
     document.querySelectorAll("#tabs a").forEach(a => {
       if (a.dataset.tab === "slides") a.href = "#slides-" + lesson.n;
       if (a.dataset.tab === kind) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");

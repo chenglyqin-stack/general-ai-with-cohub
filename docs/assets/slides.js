@@ -22,6 +22,7 @@ function slidesView(view, lesson) {
   const list = lesson.slides, key = "slide-" + lesson.n;
   let at = Math.min(store.get(key, 0), list.length - 1);
   const next = COHUB.lesson(lesson.n + 1);
+  const guides = guideList().filter(g => g.lessons.includes(lesson.n));
   const groups = [...new Set(list.map(s => s.group))];
   view.innerHTML = `<div class="show w wide">
     <h1 class="sr">ស្លាយមេរៀនទី ${lesson.n}</h1>
@@ -36,6 +37,7 @@ function slidesView(view, lesson) {
       </div>
     </div>
     <p class="after">${next ? `<a class="btn sun" href="#slides-${next.n}">ទៅមេរៀនទី ${next.n}</a>` : ""}</p>
+    ${guides.length ? `<section class="mine"><h2>ធ្វើតាមជំហាន</h2><div class="guides">${guides.map(guideCard).join("")}</div></section>` : ""}
   </div>`;
   const $ = s => view.querySelector(s), stage = $("#stage"), player = $("#player"), deck = stage.firstElementChild;
 

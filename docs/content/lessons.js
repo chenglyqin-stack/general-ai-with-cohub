@@ -12,6 +12,7 @@ const COHUB = {
     { n: 8, title: "បង្កើតអ្នកជួយការងារ ផ្ទាល់ខ្លួន" },
     { n: 9, title: "Post 1 សប្ដាហ៍ និងវីដេអូខ្លី" },
     { n: 10, title: "ឲ្យ AI ទាំង 3 ធ្វើការជាមួយគ្នា" },
+    { n: 11, title: "ធ្វើសំឡេងខ្មែរ ដោយ AI" },
   ],
   lesson(n) { return this.lessons.find(l => l.n === n); },
   words: [],

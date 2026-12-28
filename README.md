@@ -1,6 +1,6 @@
 # coHub · រៀន AI
 
-Student website for coHub's beginner AI course. It has two parts: slides (ស្លាយ) and a library of AI words (ពាក្យ AI). All student text is in Khmer.
+Student website for coHub's beginner AI course. It has three parts: slides (ស្លាយ), step-by-step guides (ធ្វើតាម) and a library of AI words (ពាក្យ AI). All student text is in Khmer.
 
 It is a plain static site with no server. Open `docs/index.html` to view it.
 
@@ -11,9 +11,10 @@ The site is served by GitHub Pages from the `docs/` folder of `main`. A push to 
 | Path | What it holds |
 | --- | --- |
 | `docs/content/lessons.js` | The list of lessons |
-| `docs/content/lesson-N/slides.js` | Slides of lessons 1 to 10 |
+| `docs/content/lesson-N/slides.js` | Slides of lessons 1 to 11 |
 | `docs/content/lesson-N/practice.js` | Exercises and quiz of each lesson. Kept, but not shown on the site |
 | `docs/content/lesson-1/worksheet.pdf` | Printable worksheet |
+| `docs/content/guides.js` | Step-by-step guides. The top of the file explains the format |
 | `docs/content/library.js` | AI words, one line each |
 | `docs/assets/` | Look and behaviour, shared by all lessons |
 
