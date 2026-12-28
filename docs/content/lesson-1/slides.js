@@ -31,15 +31,6 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "predict", group: "ស្គាល់ AI", title: "AI ទាយពាក្យបន្ទាប់ ដូច Keyboard ទូរសព្ទ", html: `
-<section data-slide="predict">
-<p class="eb">ស្គាល់ AI</p>
-<h2>AI ទាយពាក្យបន្ទាប់ ដូច Keyboard ទូរសព្ទ</h2>
-<div class="body">
-<div class="row" style="align-items:center;gap:96px"><div style="flex:1;display:flex;flex-direction:column;gap:36px"><p style="font-size:40px;line-height:1.6">អ្នកវាយ «ខ្ញុំចង់ញ៉ាំ» ទូរសព្ទលោតពាក្យមកឲ្យរើស។</p><p style="font-size:40px;line-height:1.6">AI ក៏ធ្វើអញ្ចឹងដែរ តែវាពូកែជាង វាសរសេរបានមួយទំព័រ។</p><p style="font-size:44px;color:#1a6d67"><b>ស្ដាប់ទៅល្អ មិនប្រាកដថាពិតទេ!</b></p></div><div class="kb" style="width:620px;padding:32px;box-sizing:border-box;border-radius:44px;background:#dfe7e4;border:6px solid #231815;display:flex;flex-direction:column;gap:20px"><div style="padding:28px 28px;border-radius:20px;background:#fffefb"><p style="font-size:36px">ខ្ញុំឃ្លាន ខ្ញុំចង់ញ៉ាំ _____</p></div><div style="display:flex;gap:12px"><div class="a" style="--i:2;flex:1;text-align:center;padding:14px 0;border-radius:12px;background:#1e7a74"><p style="color:#fffefb">បាយ</p></div><div class="a" style="--i:3;flex:1;text-align:center;padding:14px 0;border-radius:12px;background:#fffefb"><p style="color:#231815">គុយទាវ</p></div><div class="a" style="--i:4;flex:1;text-align:center;padding:14px 0;border-radius:12px;background:#fffefb"><p style="color:#231815">នំ</p></div></div><div class="keys"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="keys"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="keys"><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
-</div>
-</section>
-` },
 { id: "check", group: "ស្គាល់ AI", title: "AI ខុសក៏មាន មើលម្ដងសិន មុនប្រើ", html: `
 <section data-slide="check" class="dense">
 <p class="eb">ស្គាល់ AI</p>
