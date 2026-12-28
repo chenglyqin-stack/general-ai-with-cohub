@@ -35,7 +35,7 @@ function slidesView(view, lesson) {
         <i class="line"><b></b></i>
       </div>
     </div>
-    <p class="after">${lesson.practice ? `<a class="btn" href="#practice-${lesson.n}">ធ្វើលំហាត់មេរៀនទី ${lesson.n}</a>` : ""}${next ? `<a class="btn sun" href="#slides-${next.n}">ទៅមេរៀនទី ${next.n}</a>` : ""}</p>
+    <p class="after">${next ? `<a class="btn sun" href="#slides-${next.n}">ទៅមេរៀនទី ${next.n}</a>` : ""}</p>
   </div>`;
   const $ = s => view.querySelector(s), stage = $("#stage"), player = $("#player"), deck = stage.firstElementChild;
 

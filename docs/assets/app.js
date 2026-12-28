@@ -1,20 +1,16 @@
-// Routes: #home, #slides-N, #practice-N, #library
+// Routes: #home, #slides-N, #library
 {
   const view = document.getElementById("view");
   let leave;
 
-  function lessonPicker(kind, n) {
-    const list = COHUB.lessons.filter(l => l[kind]);
-    if (list.length < 2) return "";
-    return `<div class="w wide pickl"><label class="sr" for="lesson">រើសមេរៀន</label><select id="lesson">${list.map(l => `<option value="#${kind}-${l.n}"${l.n === n ? " selected" : ""}>មេរៀនទី ${l.n}៖ ${l.title}</option>`).join("")}</select></div>`;
-  }
+  const lessonPicker = n => `<div class="w wide pickl"><label class="sr" for="lesson">រើសមេរៀន</label><select id="lesson">${COHUB.lessons.map(l => `<option value="#slides-${l.n}"${l.n === n ? " selected" : ""}>មេរៀនទី ${l.n}៖ ${l.title}</option>`).join("")}</select></div>`;
 
   const door = (tone, href, icon, title, text) => `<a class="door c${tone}" href="${href}"><svg aria-hidden="true"><use href="#i-${icon}"/></svg><h3>${title}</h3><p>${text}</p></a>`;
 
   function lessonCard(l) {
-    const seen = store.get("slide-" + l.n, 0) >= l.slides.length - 1;
-    const link = (kind, text, done) => `<a class="pill ${kind}" href="#${kind}-${l.n}" aria-label="${text} មេរៀនទី ${l.n}">${done ? "✓ " : ""}${text}</a>`;
-    return `<article class="lesson"><b>${l.n}</b><h3>${l.title}</h3><div>${link("slides", "ស្លាយ", seen)}${l.practice ? link("practice", "លំហាត់", practiceDone(l).every(Boolean)) : ""}</div></article>`;
+    const at = Math.min(store.get("slide-" + l.n, 0), l.slides.length - 1);
+    const text = at === l.slides.length - 1 ? "✓ មើលចប់ហើយ" : at ? `មើលដល់ទី ${at + 1}/${l.slides.length}` : `${l.slides.length} ស្លាយ`;
+    return `<a class="lesson" href="#slides-${l.n}"><b>${l.n}</b><span><strong>${l.title}</strong><small>${text}</small></span></a>`;
   }
 
   function homeView() {
@@ -25,23 +21,20 @@
   }
 
   function route() {
-    const [, kind, n] = location.hash.match(/^#(slides|practice|library)(?:-(\d+))?$/) || [, "home"];
-    // The tabs return to the lesson read last. A lesson without exercises falls back to the first that has them.
-    const pickFor = (kind, n) => [COHUB.lesson(n), COHUB.lesson(store.get("lesson", 1)), ...COHUB.lessons].find(l => l?.[kind]);
-    const lesson = pickFor(kind === "practice" ? "practice" : "slides", +n);
-    if (kind === "slides" || kind === "practice") store.set("lesson", lesson.n);
+    const [, kind, n] = location.hash.match(/^#(slides|library)(?:-(\d+))?$/) || [, "home"];
+    // The slides tab returns to the lesson read last.
+    const lesson = COHUB.lesson(+n) || COHUB.lesson(store.get("lesson", 1)) || COHUB.lessons[0];
     leave?.();
-    let body = view;
     view.textContent = "";
-    if (kind === "slides" || kind === "practice") {
-      view.innerHTML = lessonPicker(kind, lesson.n) + "<div></div>";
+    if (kind === "slides") {
+      store.set("lesson", lesson.n);
+      view.innerHTML = lessonPicker(lesson.n) + "<div></div>";
       const pick = view.querySelector("#lesson");
-      if (pick) pick.onchange = () => { location.hash = pick.value; };
-      body = view.lastElementChild;
-    }
-    leave = { home: homeView, slides: () => slidesView(body, lesson), practice: () => practiceView(body, lesson), library: () => libraryView(view) }[kind]();
+      pick.onchange = () => { location.hash = pick.value; };
+      leave = slidesView(view.lastElementChild, lesson);
+    } else leave = kind === "library" ? libraryView(view) : homeView();
     document.querySelectorAll("#tabs a").forEach(a => {
-      if (a.dataset.tab !== "library") a.href = `#${a.dataset.tab}-${pickFor(a.dataset.tab, lesson.n).n}`;
+      if (a.dataset.tab === "slides") a.href = "#slides-" + lesson.n;
       if (a.dataset.tab === kind) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     scrollTo(0, 0);
