@@ -12,7 +12,7 @@ The site is served by GitHub Pages from the `docs/` folder of `main`. A push to 
 | --- | --- |
 | `docs/content/lessons.js` | The list of lessons |
 | `docs/content/lesson-N/slides.js` | Slides of lessons 1 to 10 |
-| `docs/content/lesson-1/practice.js` | Exercises and quiz (lesson 1 only so far) |
+| `docs/content/lesson-N/practice.js` | Exercises and quiz of each lesson |
 | `docs/content/lesson-1/worksheet.pdf` | Printable worksheet |
 | `docs/content/library.js` | AI words, one line each |
 | `docs/assets/` | Look and behaviour, shared by all lessons |

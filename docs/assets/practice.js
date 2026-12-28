@@ -34,7 +34,7 @@ function practiceView(view, lesson) {
     <nav class="sec" aria-label="ផ្នែក"><div class="w">${sections.map(s => `<button data-to="${s.id}">${s.nav}</button>`).join("")}</div></nav>
     <div class="w prac">${sections.map((s, i) => `<section id="sec-${s.id}" class="c${i % 5}"><h2>${s.title}</h2>${s.meta ? `<p class="m">${s.meta}</p>` : ""}${s.blocks.map(b => draw[b.type](b, blocks.indexOf(b))).join("")}</section>`).join("")}</div>
     <div class="end"><div class="w"><h2 id="fin"></h2><p>ចម្លើយទុកតែក្នុងទូរសព្ទ ឬកុំព្យូទ័រនេះទេ។</p>
-      <div class="b"><button id="sum" class="cp">Copy លទ្ធផលរបស់ខ្ញុំ</button>${lesson.worksheet ? `<a class="btn cl" href="${lesson.worksheet}" target="_blank" rel="noopener">បើកក្រដាសលំហាត់ PDF</a>` : ""}<button id="rs" class="cl">លុបចោល ធ្វើសាជាថ្មី</button><button id="rs2" hidden>លុបទាំងអស់មែនទេ? ចុចម្ដងទៀត</button></div></div></div>`;
+      <div class="b"><button id="sum" class="cp">Copy លទ្ធផលរបស់ខ្ញុំ</button>${COHUB.lesson(lesson.n + 1) ? `<a class="btn cl" href="#slides-${lesson.n + 1}">ទៅមេរៀនទី ${lesson.n + 1}</a>` : ""}${lesson.worksheet ? `<a class="btn cl" href="${lesson.worksheet}" target="_blank" rel="noopener">បើកក្រដាសលំហាត់ PDF</a>` : ""}<button id="rs" class="cl">លុបចោល ធ្វើសាជាថ្មី</button><button id="rs2" hidden>លុបទាំងអស់មែនទេ? ចុចម្ដងទៀត</button></div></div></div>`;
   const $ = id => view.querySelector("#" + id);
 
   function paint() {

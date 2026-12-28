@@ -12,21 +12,16 @@
   const door = (tone, href, icon, title, text) => `<a class="door c${tone}" href="${href}"><svg aria-hidden="true"><use href="#i-${icon}"/></svg><h3>${title}</h3><p>${text}</p></a>`;
 
   function lessonCard(l) {
-    const at = Math.min(store.get("slide-" + l.n, 0), l.slides.length - 1);
-    const text = at === l.slides.length - 1 ? "✓ មើលចប់ហើយ" : at ? `មើលដល់ទី ${at + 1}/${l.slides.length}` : `${l.slides.length} ស្លាយ`;
-    return `<a class="lesson" href="#slides-${l.n}"><b>${l.n}</b><span><strong>${l.title}</strong><small>${text}</small></span></a>`;
-  }
-
-  function practiceDoor(l) {
-    const parts = practiceDone(l), done = parts.filter(Boolean).length;
-    return door(1, `#practice-${l.n}`, "check", `លំហាត់មេរៀនទី ${l.n}`, done ? `ធ្វើបាន ${done}/${parts.length}` : `${parts.length} ផ្នែក`);
+    const seen = store.get("slide-" + l.n, 0) >= l.slides.length - 1;
+    const link = (kind, text, done) => `<a class="pill ${kind}" href="#${kind}-${l.n}" aria-label="${text} មេរៀនទី ${l.n}">${done ? "✓ " : ""}${text}</a>`;
+    return `<article class="lesson"><b>${l.n}</b><h3>${l.title}</h3><div>${link("slides", "ស្លាយ", seen)}${l.practice ? link("practice", "លំហាត់", practiceDone(l).every(Boolean)) : ""}</div></article>`;
   }
 
   function homeView() {
     const count = COHUB.words.reduce((n, g) => n + g.items.length, 0);
     view.innerHTML = `<div class="hero"><div class="w wide"><h1>រៀនប្រើ AI ពីមិនចេះដល់ចេះ</h1></div></div>
-      <section class="w wide les"><h2>ស្លាយ ${COHUB.lessons.length} មេរៀន</h2><div class="lessons">${COHUB.lessons.map(lessonCard).join("")}</div></section>
-      <section class="w wide les"><h2>លំហាត់ និងពាក្យ AI</h2><div class="doors">${COHUB.lessons.filter(l => l.practice).map(practiceDoor).join("")}${door(2, "#library", "search", "ពាក្យ AI", `${count} ពាក្យ`)}</div></section>`;
+      <section class="w wide les"><h2>${COHUB.lessons.length} មេរៀន</h2><div class="lessons">${COHUB.lessons.map(lessonCard).join("")}</div></section>
+      <section class="w wide les">${door(2, "#library", "search", "ពាក្យ AI", `${count} ពាក្យ`)}</section>`;
   }
 
   function route() {
@@ -34,7 +29,7 @@
     // The tabs return to the lesson read last. A lesson without exercises falls back to the first that has them.
     const pickFor = (kind, n) => [COHUB.lesson(n), COHUB.lesson(store.get("lesson", 1)), ...COHUB.lessons].find(l => l?.[kind]);
     const lesson = pickFor(kind === "practice" ? "practice" : "slides", +n);
-    if (kind === "slides") store.set("lesson", lesson.n);
+    if (kind === "slides" || kind === "practice") store.set("lesson", lesson.n);
     leave?.();
     let body = view;
     view.textContent = "";

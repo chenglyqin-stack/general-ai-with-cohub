@@ -29,17 +29,18 @@ button:disabled{opacity:.45;cursor:default}
 .hero{background:var(--teal);color:#fff;overflow:hidden}
 .hero .w{padding-block:44px}
 .les{padding-block:44px}
-.doors{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
 .lessons{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
-.lesson{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rim);border-radius:18px;padding:16px 20px;color:inherit;text-decoration:none}
-.lesson:hover{border-color:var(--teal)}
-.lesson b{flex:none;width:48px;height:48px;border-radius:50%;background:var(--teal);color:#fff;font:600 22px/48px Outfit,sans-serif;text-align:center}
-.lesson strong,.lesson small{display:block}.lesson strong{font-size:18px;line-height:1.6}.lesson small{color:var(--mut);font-size:15px}
+.lesson{display:grid;grid-template-columns:48px 1fr;gap:10px 18px;align-items:center;background:var(--card);border:1px solid var(--rim);border-radius:18px;padding:18px 20px}
+.lesson b{width:48px;height:48px;border-radius:50%;background:var(--teal);color:#fff;font:600 22px/48px Outfit,sans-serif;text-align:center}
+.lesson h3{margin:0;font-size:18px}
+.lesson div{grid-column:2;display:flex;gap:10px}
+.pill{min-height:44px;display:flex;align-items:center;padding:0 20px;border-radius:22px;font-weight:600;font-size:16px;text-decoration:none;border:2px solid transparent}
+.pill.slides{background:#dff1ec;color:#1a6d67}.pill.practice{background:#e1edfb;color:#1f5fa8}.pill:hover{border-color:currentColor}
 .les+.les{padding-top:0}
-.door{display:block;background:var(--t);border:2px solid transparent;border-radius:20px;padding:26px 24px;color:inherit;text-decoration:none}
+.door{display:grid;grid-template-columns:44px 1fr;column-gap:18px;align-items:center;background:var(--t);border:2px solid transparent;border-radius:20px;padding:26px 24px;color:inherit;text-decoration:none}
 .door:hover{border-color:var(--c)}
 .door svg{width:44px;height:44px;color:var(--c)}
-.door h3{margin:12px 0 0;font-size:23px;color:var(--c)}.door p{margin:0}
+.door svg{grid-row:span 2}.door h3{margin:0;font-size:23px;color:var(--c)}.door p{margin:0}
 
 .show{padding-block:18px 48px}
 .player{scroll-margin-top:68px}
@@ -53,7 +54,7 @@ button:disabled{opacity:.45;cursor:default}
 .player:fullscreen{background:var(--bg);display:flex;flex-direction:column;justify-content:space-between}
 .player:fullscreen .stage{border:0;border-radius:0;width:100%}
 .player:fullscreen .bar-s{padding:14px 18px 10px}
-.pickl{padding-top:16px}.pickl select{width:100%;max-width:560px;text-overflow:ellipsis}
+.pickl{padding-top:16px}.pickl+:has(.hd){margin-top:16px}.pickl select{width:100%;max-width:560px;text-overflow:ellipsis}
 
 .hd{background:var(--teal);color:#fff;padding:26px 0 30px}
 .hd p{margin:6px 0 0;max-width:34em}
@@ -117,10 +118,9 @@ svg use{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stro
 .tot{background:var(--t)}.tot b{color:var(--c)}
 
 @media(max-width:760px){
- .grid,.doors,.lessons{grid-template-columns:minmax(0,1fr)}
- .hero .w{padding-block:30px}.les{padding-block:28px}.doors{gap:12px}
- .door{display:grid;grid-template-columns:44px 1fr;column-gap:18px;align-items:center;padding:18px}
- .door svg{grid-row:span 2}.door h3{margin:0;font-size:21px}
+ .grid,.lessons{grid-template-columns:minmax(0,1fr)}
+ .hero .w{padding-block:30px}.les{padding-block:28px}
+ .door{padding:18px}.door h3{font-size:21px}
  .show{padding-inline:12px;padding-top:12px}
  .bar-s{position:sticky;bottom:0;grid-template-columns:auto 1fr auto;padding-bottom:12px;z-index:4}
  .bar-s #full{display:none}
