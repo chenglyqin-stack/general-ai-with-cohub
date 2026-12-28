@@ -53,11 +53,11 @@
 .deck .good{background:#dcf3e2;border-color:#35a162}.deck .good h3{color:#176a3a}
 .stmt .ic.yes,.deck .stmt .ic.yes{color:#8fe0ac}
 /* Steps and cards in a row take turns: teal, blue, orange, purple */
-.deck .row>.card:nth-child(2):has(>.n,>.ic):not(.teal,.bad),.deck .step:nth-of-type(4n+2){--c:#1f5fa8;--t:#e1edfb}
-.deck .row>.card:nth-child(3):has(>.n,>.ic):not(.teal,.bad),.deck .step:nth-of-type(4n+3){--c:#a84e0c;--t:#fde8cf}
-.deck .row>.card:nth-child(1):has(>.n,>.ic):not(.teal,.bad),.deck .step:nth-of-type(4n+1){--c:#1a6d67;--t:#dff1ec}
-.deck .row>.card:nth-child(4):has(>.n,>.ic):not(.teal,.bad),.deck .step:nth-of-type(4n+4){--c:#6d3f9c;--t:#efe5f9}
-.deck section:not(.stmt) .card:has(>.n,>.ic):not(.teal,.bad),.deck .step{background:var(--t);border-color:transparent}
+.deck .row>.card:nth-child(2):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+2){--c:#1f5fa8;--t:#e1edfb}
+.deck .row>.card:nth-child(3):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+3){--c:#a84e0c;--t:#fde8cf}
+.deck .row>.card:nth-child(1):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+1){--c:#1a6d67;--t:#dff1ec}
+.deck .row>.card:nth-child(4):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+4){--c:#6d3f9c;--t:#efe5f9}
+.deck section:not(.stmt) .card:has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step{background:var(--t);border-color:transparent}
 .deck section:not(.stmt) .card:not(.teal,.bad)>.n,.deck .step>.n{background:var(--c)}
 .deck section:not(.stmt) .card:not(.teal,.bad)>.ic{color:var(--c)}
 .deck [data-slide=quiz] .row:nth-child(1) .card:nth-child(1){background:#dff1ec}.deck [data-slide=quiz] .row:nth-child(1) .card:nth-child(2){background:#e1edfb}

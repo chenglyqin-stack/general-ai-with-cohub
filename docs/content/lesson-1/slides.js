@@ -36,7 +36,7 @@ COHUB.lesson(1).slides = [
 <p class="eb">ស្គាល់ AI</p>
 <h2>AI ខុសក៏មាន មើលម្ដងសិន មុនប្រើ</h2>
 <div class="body">
-<div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:28px;justify-content:center"><div class="say a" style="--i:1"><p>ហាងខ្ញុំបើកម៉ោងប៉ុន្មាន?</p></div><div class="ans bad a" style="--i:2"><p>ហាងរបស់អ្នកបើកពីម៉ោង 8 ព្រឹក ដល់ម៉ោង 9 យប់។</p></div><p class="small red">✗ ខុសហើយ! គ្មានអ្នកណាប្រាប់ AI ពីម៉ោងបើកហាងនេះទេ</p></div><div style="flex:1;display:flex;flex-direction:column;gap:24px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>លេខ និងតម្លៃ</h3><p>ត្រូវនឹងបញ្ជីរបស់អ្នកទេ?</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ឈ្មោះ និងថ្ងៃខែ</h3><p>មានពិតមែនទេ?</p></div></div></div></div>
+<div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:28px;justify-content:center"><div class="say a" style="--i:1"><p>សាំងថ្ងៃនេះ 1 លីត្រប៉ុន្មាន?</p></div><div class="ans bad a" style="--i:2"><p>សាំង 1 លីត្រ 4000 រៀល។</p></div><p class="small red">✗ ខុសហើយ! នេះជាតម្លៃចាស់</p></div><div class="card a good" style="--i:3;display:flex;flex-direction:column;justify-content:center"><h3>មើលម្ដងសិន</h3><p style="font-size:34px">មើលតម្លៃនៅកន្លែងចាក់សាំង ទើបដឹងពិត</p></div></div>
 </div>
 </section>
 ` },
@@ -52,45 +52,12 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "chatgpt", group: "AI ទាំង 3", title: "បើកគណនី ChatGPT", html: `
-<section data-slide="chatgpt" class="dense">
+{ id: "accounts", group: "AI ទាំង 3", title: "បើកគណនី AI ទាំង 3", html: `
+<section data-slide="accounts">
 <p class="eb">AI ទាំង 3</p>
-<h2>បើកគណនី ChatGPT</h2>
+<h2>បើកគណនី AI ទាំង 3</h2>
 <div class="body">
-<p class="url">chatgpt.com</p><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ចុច Sign up</h3><p>ឬប្រើ App ChatGPT ពី App Store ឬ Google Play</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ជ្រើស Google ឬវាយអ៊ីមែល</h3><p>បើប្រើអ៊ីមែល សូមបើកអ៊ីមែលរបស់អ្នក ដើម្បីបញ្ជាក់</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>បំពេញឈ្មោះ និងថ្ងៃខែឆ្នាំកំណើតពិត</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>សាកសួរ៖ «សួស្ដី! សូមឆ្លើយជាភាសាខ្មែរ»</h3></div></div>
-</div>
-</section>
-` },
-{ id: "gemini", group: "AI ទាំង 3", title: "ចូលប្រើ Gemini", html: `
-<section data-slide="gemini" class="dense">
-<p class="eb">AI ទាំង 3</p>
-<h2>ចូលប្រើ Gemini</h2>
-<div class="body">
-<p class="url">gemini.google.com</p><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ចុច Sign in នៅខាងលើស្ដាំ</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ជ្រើសគណនី Google របស់អ្នក</h3><p>អ្នកមាន Gmail ហើយ? មិនបាច់បង្កើតគណនីថ្មីទេ</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>សាកសួរ៖ «សួស្ដី! សូមឆ្លើយជាភាសាខ្មែរ»</h3></div></div>
-</div>
-</section>
-` },
-{ id: "claude", group: "AI ទាំង 3", title: "បើកគណនី Claude", html: `
-<section data-slide="claude" class="dense">
-<p class="eb">AI ទាំង 3</p>
-<h2>បើកគណនី Claude</h2>
-<div class="body">
-<p class="url">claude.ai</p><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ចុច Continue with Google ឬវាយអ៊ីមែល</h3><p>បើប្រើអ៊ីមែល សូមចុច Link ក្នុងអ៊ីមែលពី Claude។ គ្មានពាក្យសម្ងាត់ទេ</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>បញ្ជាក់លេខទូរសព្ទ បើវាសួរ</h3><p>ប្រើលេខទូរសព្ទពិត ដែលទទួល SMS បាន</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>សាកសួរ៖ «សួស្ដី! សូមឆ្លើយជាភាសាខ្មែរ»</h3></div></div>
-</div>
-</section>
-` },
-{ id: "screen", group: "AI ទាំង 3", title: "អេក្រង់ទាំង 3 មាន 4 កន្លែងដូចគ្នា", html: `
-<section data-slide="screen" class="tint dense">
-<p class="eb">AI ទាំង 3</p>
-<h2>អេក្រង់ទាំង 3 មាន 4 កន្លែងដូចគ្នា</h2>
-<div class="body">
-<div class="row" style="gap:56px;align-items:center"><div class="mock a" style="--i:1;position:relative;width:1000px;height:600px;background:#fdfdfb;border:2px solid #dedbd4;border-radius:24px">
-<div style="position:absolute;left:0;top:0;width:290px;height:600px;background:#eef3ef;border-radius:22px 0 0 22px;box-sizing:border-box">
-<p style="position:absolute;left:28px;top:30px;width:234px;background:#1e7a74;color:#fbfaf7;border-radius:16px;padding:10px 20px;box-sizing:border-box;font-size:28px">+ New chat</p>
-<p style="position:absolute;left:28px;top:150px;width:240px;font-size:26px">សារអរគុណអតិថិជន</p><p style="position:absolute;left:28px;top:210px;width:240px;font-size:26px">គំនិតលក់នំ</p><p style="position:absolute;left:28px;top:270px;width:240px;font-size:26px">បកប្រែអ៊ីមែល</p></div>
-<p style="position:absolute;left:350px;top:190px;width:600px;text-align:center;font-size:36px;color:#6f6965">តើថ្ងៃនេះ ឲ្យខ្ញុំជួយអ្វី?</p>
-<div style="position:absolute;left:340px;top:440px;width:610px;height:110px;background:#fbfaf7;border:3px solid #1e7a74;border-radius:28px;box-sizing:border-box"><p style="position:absolute;left:26px;top:20px;width:50px;font-size:44px;line-height:1.4;color:#1e7a74">+</p><p style="position:absolute;left:90px;top:26px;width:400px;color:#6f6965">សរសេរនៅទីនេះ</p><svg class="ic" style="position:absolute;left:530px;top:30px;width:48px;height:48px;color:#1e7a74" aria-hidden="true"><use href="#i-paperplane"/></svg></div>
-<p class="n" style="position:absolute;left:760px;top:360px;background:#d67a34;color:#241b17">1</p><p class="n" style="position:absolute;left:250px;top:16px;background:#d67a34;color:#241b17">2</p><p class="n" style="position:absolute;left:250px;top:180px;background:#d67a34;color:#241b17">3</p><p class="n" style="position:absolute;left:320px;top:360px;background:#d67a34;color:#241b17">4</p></div><div style="flex:1;display:flex;flex-direction:column;gap:20px"><div><h3>1. កន្លែងសរសេរ</h3><p style="font-size:28px">សរសេរសំណួរ ហើយចុចផ្ញើ</p></div><div><h3>2. New chat</h3><p style="font-size:28px">ចាប់ផ្ដើមរឿងថ្មី</p></div><div><h3>3. ឆាតចាស់ៗ</h3><p style="font-size:28px">ត្រឡប់ទៅរឿងចាស់</p></div><div><h3>4. ប៊ូតុង +</h3><p style="font-size:28px">ដាក់រូបភាព ឬឯកសារ</p></div><p class="small">រូបគំរូ៖ ទីតាំងអាចខុសគ្នាបន្តិច។ លើទូរសព្ទ ចុចម៉ឺនុយដើម្បីឃើញលេខ 2 និង 3</p></div></div>
+<div class="row"><div class="card a" style="--i:1"><h3>ChatGPT</h3><p class="site" style="font-size:32px;font-weight:600;color:var(--c)">chatgpt.com</p><p style="font-size:34px">1. ចុច Sign up</p><p style="font-size:34px">2. ជ្រើស Google</p><p style="font-size:34px">3. ដាក់ឈ្មោះ និងថ្ងៃកំណើត</p></div><div class="card a" style="--i:2"><h3>Gemini</h3><p class="site" style="font-size:32px;font-weight:600;color:var(--c)">gemini.google.com</p><p style="font-size:34px">1. ចុច Sign in</p><p style="font-size:34px">2. ជ្រើសគណនី Google</p></div><div class="card a" style="--i:3"><h3>Claude</h3><p class="site" style="font-size:32px;font-weight:600;color:var(--c)">claude.ai</p><p style="font-size:34px">1. ចុច Continue with Google</p><p style="font-size:34px">2. ដាក់លេខទូរសព្ទ បើវាសុំ</p></div></div>
 </div>
 </section>
 ` },
