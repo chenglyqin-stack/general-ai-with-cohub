@@ -31,10 +31,10 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "check", group: "ស្គាល់ AI", title: "AI ខុសក៏មាន មើលម្ដងសិន មុនប្រើ", html: `
+{ id: "check", group: "ស្គាល់ AI", title: "AI ក៏ចេះខុស មើលម្ដងសិន មុនប្រើ", html: `
 <section data-slide="check" class="dense">
 <p class="eb">ស្គាល់ AI</p>
-<h2>AI ខុសក៏មាន មើលម្ដងសិន មុនប្រើ</h2>
+<h2>AI ក៏ចេះខុស មើលម្ដងសិន មុនប្រើ</h2>
 <div class="body">
 <div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:28px;justify-content:center"><div class="say a" style="--i:1"><p>សាំងថ្ងៃនេះ 1 លីត្រប៉ុន្មាន?</p></div><div class="ans bad a" style="--i:2"><p>សាំង 1 លីត្រ 4000 រៀល។</p></div><p class="small red">✗ ខុសហើយ! នេះជាតម្លៃចាស់</p></div><div class="card a good" style="--i:3;display:flex;flex-direction:column;justify-content:center"><h3>មើលម្ដងសិន</h3><p style="font-size:34px">មើលតម្លៃនៅកន្លែងចាក់សាំង ទើបដឹងពិត</p></div></div>
 </div>
