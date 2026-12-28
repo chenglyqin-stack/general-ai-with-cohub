@@ -27,10 +27,10 @@ function slidesView(view, lesson) {
     <div class="player" id="player">
       <div class="stage" id="stage"><div class="deck" aria-live="polite"></div></div>
       <div class="bar-s">
-        <button id="prev">ថយ</button>
-        <label><span class="sr">ជ្រើសស្លាយ</span><select id="jump">${groups.map(g => `<optgroup label="${g}">${list.map((s, i) => s.group === g ? `<option value="${i}">${i + 1}/${list.length} · ${s.title}</option>` : "").join("")}</optgroup>`).join("")}</select></label>
+        <button id="prev">ថយក្រោយ</button>
+        <label><span class="sr">រើសស្លាយ</span><select id="jump">${groups.map(g => `<optgroup label="${g}">${list.map((s, i) => s.group === g ? `<option value="${i}">${i + 1}/${list.length} · ${s.title}</option>` : "").join("")}</optgroup>`).join("")}</select></label>
         <button id="full">ពេញអេក្រង់</button>
-        <button id="next" class="go1">បន្ទាប់</button>
+        <button id="next" class="go1">ទៅមុខ</button>
         <i class="line"><b></b></i>
       </div>
     </div>
@@ -70,7 +70,7 @@ function slidesView(view, lesson) {
     if (e.key === "ArrowRight" || e.key === "PageDown") { e.preventDefault(); go(at + 1); }
     if (e.key === "ArrowLeft" || e.key === "PageUp") { e.preventDefault(); go(at - 1); }
   };
-  const label = () => { full.textContent = document.fullscreenElement ? "បិទពេញអេក្រង់" : "ពេញអេក្រង់"; fitSlide(stage); };
+  const label = () => { full.textContent = document.fullscreenElement ? "បង្រួមវិញ" : "ពេញអេក្រង់"; fitSlide(stage); };
   const watch = new ResizeObserver(() => fitSlide(stage));
   watch.observe(player);
   document.addEventListener("keydown", keys);

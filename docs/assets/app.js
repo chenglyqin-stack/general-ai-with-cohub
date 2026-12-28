@@ -12,19 +12,19 @@
     const words = COHUB.words.flatMap(g => g.items), day = Math.floor(Date.now() / 864e5);
     const pool = words.filter(w => w[4].length), word = pool[day % pool.length];
     view.innerHTML = `<div class="hero"><div class="w wide"><div>
-        <h1>រៀនប្រើ AI ពីដំបូង<br>ជាភាសាខ្មែរ</h1>
-        <p>មើលស្លាយ ធ្វើលំហាត់ ហើយរកន័យពាក្យ AI ដែលអ្នកមិនទាន់យល់។</p>
-        <a class="btn sun" href="#slides-${COHUB.lessons[0].n}">ចាប់ផ្ដើមមេរៀនទី ${COHUB.lessons[0].n}</a></div>
-        <div class="talk" aria-hidden="true"><p>Prompt មានន័យថាអ្វី?</p><p>គឺជាសំណួរ ឬការណែនាំ ដែលអ្នកសរសេរទៅ AI។</p><p>អូ! ខ្ញុំទើបតែសរសេរ Prompt មួយហើយ។</p></div></div></div>
+        <h1>រៀនប្រើ AI<br>ពីមិនចេះដល់ចេះ</h1>
+        <p>មើលស្លាយសិន រួចធ្វើលំហាត់។ ជួបពាក្យណាមិនយល់ ចូលមើលក្នុងពាក្យ AI។</p>
+        <a class="btn sun" href="#slides-${COHUB.lessons[0].n}">ចូលរៀនមេរៀនទី ${COHUB.lessons[0].n}</a></div>
+        <div class="talk" aria-hidden="true"><p>Prompt ហ្នឹងជាអី?</p><p>គឺអ្វីដែលបងសរសេរមកខ្ញុំហ្នឹងឯង។</p><p>អូ! អញ្ចឹងខ្ញុំទើបសរសេរមួយហើយតើ។</p></div></div></div>
       ${COHUB.lessons.map(l => {
         const D = practiceDone(l), c = D.filter(Boolean).length, at = Math.min(store.get("slide-" + l.n, 0), l.slides.length - 1);
         return `<section class="w wide les"><h2>មេរៀនទី ${l.n}៖ ${l.title}</h2><div class="two">
           <a class="door" href="#slides-${l.n}"><div class="stage" data-thumb="1"><div class="deck" inert>${l.slides[at].html}</div></div>
-            <h3>${at ? "មើលស្លាយបន្ត" : "មើលស្លាយ"}</h3><p>${at ? `ដល់ស្លាយទី ${at + 1} ក្នុងចំណោម ${l.slides.length}` : `${l.slides.length} ស្លាយ`}</p></a>
+            <h3>${at ? "មើលស្លាយតទៀត" : "មើលស្លាយ"}</h3><p>${at ? `មើលដល់ស្លាយទី ${at + 1} ហើយ (មាន ${l.slides.length})` : `${l.slides.length} ស្លាយ`}</p></a>
           <a class="door" href="#practice-${l.n}"><ol class="steps">${l.practice.sections.map((s, i) => `<li${D[i] ? ' class="ok"' : ""}>${s.title}</li>`).join("")}</ol>
-            <h3>${c ? "ធ្វើលំហាត់បន្ត" : "ធ្វើលំហាត់"}</h3><p>ធ្វើរួច ${c} ក្នុងចំណោម ${D.length} ផ្នែក</p></a></div></section>`;
+            <h3>${c ? "ធ្វើលំហាត់តទៀត" : "ធ្វើលំហាត់"}</h3><p>ធ្វើបាន ${c} ហើយ (មាន ${D.length} ផ្នែក)</p></a></div></section>`;
       }).join("")}
-      <div class="lib"><div class="w wide"><div><h2>បណ្ណាល័យពាក្យ AI</h2><p>ពាក្យ ${words.length} ពន្យល់ជាភាសាខ្មែរងាយៗ។</p><a class="btn" href="#library">រកន័យពាក្យ</a></div>${wordCard(word, COHUB.words.findIndex(g => g.items.includes(word)) % 6)}</div></div>`;
+      <div class="lib"><div class="w wide"><div><h2>ពាក្យ AI ដែលជួបញឹកញាប់</h2><p>មាន ${words.length} ពាក្យ ពន្យល់ងាយៗជាភាសាខ្មែរ។</p><a class="btn" href="#library">ចូលមើលពាក្យ</a></div>${wordCard(word, COHUB.words.findIndex(g => g.items.includes(word)) % 6)}</div></div>`;
     const stages = view.querySelectorAll(".stage"), watch = new ResizeObserver(() => stages.forEach(fitSlide));
     stages.forEach(s => { fitSlide(s); watch.observe(s.parentElement); });
     return () => watch.disconnect();

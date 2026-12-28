@@ -76,7 +76,7 @@ COHUB.lesson(1).slides = [
 <tr><td><b>ក្រុមហ៊ុន</b></td><td data-l="ChatGPT">OpenAI</td><td data-l="Gemini">Google</td><td data-l="Claude">Anthropic</td></tr>
 <tr><td><b>គេហទំព័រ</b></td><td data-l="ChatGPT"><b>chatgpt.com</b></td><td data-l="Gemini"><b>gemini.google.com</b></td><td data-l="Claude"><b>claude.ai</b></td></tr>
 <tr><td><b>ត្រូវការ</b></td><td data-l="ChatGPT">អ៊ីមែល ឬ Google</td><td data-l="Gemini">គណនី Google</td><td data-l="Claude">អ៊ីមែល ឬ Google និងអាចត្រូវការលេខទូរសព្ទ</td></tr>
-<tr><td><b>អាយុ</b></td><td data-l="ChatGPT">13 ឆ្នាំឡើង ក្រោម 18 ត្រូវសុំអាណាព្យាបាល</td><td data-l="Gemini">13 ឆ្នាំឡើង ឬតាមប្រទេស</td><td data-l="Claude"><b>18 ឆ្នាំឡើង</b></td></tr></table><div class="note a" style="--i:2"><p>វាយអាសយដ្ឋានដោយខ្លួនឯង។ កុំចុច Link ចម្លែក ហើយកុំបង់ប្រាក់ឲ្យអ្នកលក់គណនី។</p></div>
+<tr><td><b>អាយុ</b></td><td data-l="ChatGPT">13 ឆ្នាំឡើង ក្រោម 18 ត្រូវសុំអាណាព្យាបាល</td><td data-l="Gemini">13 ឆ្នាំឡើង ឬតាមប្រទេស</td><td data-l="Claude"><b>18 ឆ្នាំឡើង</b></td></tr></table>
 </div>
 </section>
 ` },
@@ -122,25 +122,25 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "voice", group: "ឧបករណ៍ 3", title: "ឥឡូវ អ្នកអាចនិយាយជាមួយ AI ដូចហៅទូរសព្ទ", html: `
+{ id: "voice", group: "ឧបករណ៍ 3", title: "ខ្ជិលវាយមែនទេ? និយាយជាមួយ AI ក៏បាន", html: `
 <section data-slide="voice">
 <p class="eb">ផ្នែកទី 2 · ឧបករណ៍ 3</p>
-<h2>ឥឡូវ អ្នកអាចនិយាយជាមួយ AI ដូចហៅទូរសព្ទ</h2>
+<h2>ខ្ជិលវាយមែនទេ? និយាយជាមួយ AI ក៏បាន</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>1. សរសេរ</h3><p>វាយសំណួរ ហើយអានចម្លើយ</p></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h3>2. និយាយឲ្យវាសរសេរ</h3><p>ចុចរូបមីក្រូហ្វូន។ សំឡេងក្លាយជាអក្សរ ហើយអ្នកកែបានមុនផ្ញើ</p></div><div class="card a" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg><h3>3. និយាយផ្ទាល់</h3><p>AI ឆ្លើយជាសំឡេងភ្លាម។ អ្នកសួរបន្ត ឬកាត់សម្ដីវាបាន</p></div></div><div class="note a" style="--i:5"><p>អ្នកនិយាយជាមួយ AI ក្នុងកម្មវិធី មិនមែនហៅលេខទូរសព្ទទេ។ កុំនិយាយលេខកូដ ឬព័ត៌មានឯកជន។</p></div>
+<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>1. វាយ</h3><p>វាយសួរ រួចអានចម្លើយ ដូចឆាតធម្មតា</p></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-mic"/></svg><h3>2. និយាយ វាវាយឲ្យ</h3><p>ចុចរូបមីក្រូ រួចនិយាយ។ វាចេញជាអក្សរ ខុសត្រង់ណា កែសិនទើបផ្ញើ</p></div><div class="card a" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-call"/></svg><h3>3. និយាយផ្ទាល់</h3><p>យើងនិយាយ វានិយាយតបភ្លាម ដូចខលរកគ្នា។ កាត់សួរក៏បាន</p></div></div><div class="note a" style="--i:5"><p>និយាយក្នុង App ផ្ទាល់ មិនមែនខលទៅលេខណាទេ។</p></div>
 </div>
 </section>
 ` },
-{ id: "live", group: "ឧបករណ៍ 3", title: "និយាយផ្ទាល់ជាមួយឧបករណ៍ទាំង 3", html: `
+{ id: "live", group: "ឧបករណ៍ 3", title: "AI ទាំង 3 មួយណានិយាយបានម៉េចខ្លះ?", html: `
 <section data-slide="live" class="tint dense">
 <p class="eb">ផ្នែកទី 2 · ឧបករណ៍ 3</p>
-<h2>និយាយផ្ទាល់ជាមួយឧបករណ៍ទាំង 3</h2>
+<h2>AI ទាំង 3 មួយណានិយាយបានម៉េចខ្លះ?</h2>
 <div class="body">
 <table class="a" style="--i:1"><tr><th style="width:22%"></th><th style="width:26%">ChatGPT</th><th style="width:26%">Gemini</th><th style="width:26%">Claude</th></tr>
-<tr><td><b>ឈ្មោះមុខងារ</b></td><td data-l="ChatGPT"><b>Voice</b></td><td data-l="Gemini"><b>Gemini Live</b></td><td data-l="Claude"><b>Voice mode</b></td></tr>
-<tr><td><b>ប្រើឥតគិតថ្លៃ</b></td><td data-l="ChatGPT">បាន ប៉ុន្តែមានកំណត់</td><td data-l="Gemini">បាន</td><td data-l="Claude">បាន ប៉ុន្តែរាប់ក្នុងកំណត់ប្រើ</td></tr>
-<tr><td><b>បង្ហាញកាមេរ៉ា ឬអេក្រង់</b></td><td data-l="ChatGPT">ត្រូវបង់ប្រាក់</td><td data-l="Gemini">បាន លើទូរសព្ទ</td><td data-l="Claude">មិនទាន់ឃើញក្នុងការណែនាំផ្លូវការ</td></tr>
-<tr><td><b>ភាសាខ្មែរ</b></td><td data-l="ChatGPT">សូមសាកដោយខ្លួនឯង</td><td data-l="Gemini">សូមសាកមុនគេ</td><td data-l="Claude">មិនទាន់មានក្នុងបញ្ជីភាសា</td></tr></table><div class="note a" style="--i:2"><p>ព័ត៌មានខែធ្នូ 2026។ មុខងារប្ដូរញឹកញាប់ សូមមើលក្នុងកម្មវិធីរបស់អ្នក។</p></div>
+<tr><td><b>រកមើលឈ្មោះនេះ</b></td><td data-l="ChatGPT"><b>Voice</b></td><td data-l="Gemini"><b>Gemini Live</b></td><td data-l="Claude"><b>Voice mode</b></td></tr>
+<tr><td><b>មិនបង់លុយ ប្រើបានទេ?</b></td><td data-l="ChatGPT">បាន តែប្រើបានតិច</td><td data-l="Gemini">បាន</td><td data-l="Claude">បាន តែរាប់រួមជាមួយឆាតធម្មតា</td></tr>
+<tr><td><b>ឲ្យវាមើលកាមេរ៉ា ឬអេក្រង់</b></td><td data-l="ChatGPT">ត្រូវបង់លុយសិន</td><td data-l="Gemini">បាន លើទូរសព្ទ</td><td data-l="Claude">មិនទាន់ឃើញ Claude ប្រាប់ថាមាន</td></tr>
+<tr><td><b>និយាយខ្មែរ</b></td><td data-l="ChatGPT">សាកនិយាយមើល</td><td data-l="Gemini">សាកអានេះមុនគេ</td><td data-l="Claude">មិនទាន់មានភាសាខ្មែរ</td></tr></table><div class="note a" style="--i:2"><p>នេះជាព័ត៌មានខែធ្នូ 2026។ App ប្ដូរញឹកញាប់ បើឃើញមិនដូចនេះ ជឿតាម App ដែលនៅក្នុងទូរសព្ទយើង។</p></div>
 </div>
 </section>
 ` },

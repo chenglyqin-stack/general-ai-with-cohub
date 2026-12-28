@@ -33,8 +33,8 @@ function practiceView(view, lesson) {
       <div class="bar"><i id="pb"></i></div><div id="pt" aria-live="polite"></div></div></div>
     <nav class="sec" aria-label="ផ្នែក"><div class="w">${sections.map(s => `<button data-to="${s.id}">${s.nav}</button>`).join("")}</div></nav>
     <div class="w prac">${sections.map((s, i) => `<section id="sec-${s.id}" class="c${i % 5}"><h2>${s.title}</h2>${s.meta ? `<p class="m">${s.meta}</p>` : ""}${s.blocks.map(b => draw[b.type](b, blocks.indexOf(b))).join("")}</section>`).join("")}</div>
-    <div class="end"><div class="w"><h2 id="fin"></h2><p>ចម្លើយរក្សាទុកតែក្នុងឧបករណ៍នេះ។ វាអាចបាត់ បើអ្នកប្ដូរទូរសព្ទ ឬលុបទិន្នន័យ Browser។</p>
-      <div class="b"><button id="sum" class="cp">ចម្លងលទ្ធផលរបស់ខ្ញុំ</button>${lesson.worksheet ? `<a class="btn cl" href="${lesson.worksheet}" target="_blank" rel="noopener">បើកសន្លឹកលំហាត់ PDF</a>` : ""}<button id="rs" class="cl">លុបចម្លើយ ហើយធ្វើឡើងវិញ</button><button id="rs2" hidden>ចុចម្ដងទៀត ដើម្បីលុបទាំងអស់</button></div></div></div>`;
+    <div class="end"><div class="w"><h2 id="fin"></h2><p>ចម្លើយទុកតែក្នុងទូរសព្ទ ឬកុំព្យូទ័រនេះទេ។ ប្ដូរទូរសព្ទ ឬលុបទិន្នន័យ Browser វានឹងបាត់។</p>
+      <div class="b"><button id="sum" class="cp">Copy លទ្ធផលរបស់ខ្ញុំ</button>${lesson.worksheet ? `<a class="btn cl" href="${lesson.worksheet}" target="_blank" rel="noopener">បើកក្រដាសលំហាត់ PDF</a>` : ""}<button id="rs" class="cl">លុបចោល ធ្វើសាជាថ្មី</button><button id="rs2" hidden>លុបទាំងអស់មែនទេ? ចុចម្ដងទៀត</button></div></div></div>`;
   const $ = id => view.querySelector("#" + id);
 
   function paint() {
@@ -47,17 +47,17 @@ function practiceView(view, lesson) {
         const a = S[b.key + i], on = a !== undefined, box = $(b.key + "-" + i), e = box.querySelector(".e");
         box.querySelectorAll("button").forEach((o, j) => { o.disabled = on; o.className = !on ? "" : j === q[2] ? "r" : j === a ? "n" : ""; });
         e.classList.toggle("no", on && a !== q[2]);
-        e.innerHTML = on ? `<b>${a === q[2] ? "✓ ត្រឹមត្រូវ!" : "✗ មិនទាន់ត្រូវទេ។"}</b> ${q[3]}` : "";
+        e.innerHTML = on ? `<b>${a === q[2] ? "✓ ត្រូវហើយ!" : "✗ នៅខុសបន្តិច។"}</b> ${q[3]}` : "";
       });
       const all = requiredKeys(b).every(k => isSet(S[k])), qs = $("qs" + n), r = right(b), of = b.items.length;
       qs.hidden = !all;
-      qs.innerHTML = all ? `<strong>${r}/${of}</strong><span>${r === of ? "ល្អឥតខ្ចោះ!" : "សូមអានចំណុចដែលខុសម្ដងទៀត។"}</span><button data-again="${n}">ធ្វើសំណួរម្ដងទៀត</button>` : "";
+      qs.innerHTML = all ? `<strong>${r}/${of}</strong><span>${r === of ? "ពូកែណាស់ ត្រូវទាំងអស់!" : "ខុសត្រង់ណា អានត្រង់នោះម្ដងទៀត។"}</span><button data-again="${n}">ឆ្លើយម្ដងទៀត</button>` : "";
     });
     const D = practiceDone(lesson, S), c = D.filter(Boolean).length;
     view.querySelectorAll(".sec button").forEach((b, i) => b.classList.toggle("ok", D[i]));
     $("pb").style.width = c / D.length * 100 + "%";
-    $("pt").textContent = `ធ្វើរួច ${c} ក្នុងចំណោម ${D.length} ផ្នែក`;
-    $("fin").textContent = c === D.length ? `អបអរសាទរ! អ្នកបញ្ចប់លំហាត់មេរៀនទី ${lesson.n} ហើយ` : "ធ្វើបន្តិចម្ដងៗ ក៏បានដែរ";
+    $("pt").textContent = `ធ្វើបាន ${c} ហើយ (មាន ${D.length} ផ្នែក)`;
+    $("fin").textContent = c === D.length ? `ពូកែណាស់! លំហាត់មេរៀនទី ${lesson.n} ចប់ហើយ` : "មិនបាច់ប្រញាប់ទេ ធ្វើបន្តិចម្ដងៗក៏បាន";
   }
   const save = () => { store.set(saveKey, S); paint(); };
   const fill = () => view.querySelectorAll("input,textarea").forEach(e => { if (e.type === "checkbox") e.checked = !!S[e.id]; else e.value = S[e.id] || ""; });
@@ -71,12 +71,12 @@ function practiceView(view, lesson) {
       try { ok = document.execCommand("copy"); } catch {}
       a.remove();
     }
-    b.textContent = ok ? "✓ ចម្លងរួចហើយ" : "ចម្លងមិនបាន។ សូមចុចលើអក្សរឲ្យយូរ";
+    b.textContent = ok ? "✓ Copy ហើយ" : "Copy មិនបាន។ ចុចសង្កត់លើអក្សរវិញ";
     clearTimeout(b.timer); b.timer = setTimeout(() => b.textContent = label, 2200);
   }
   const report = () => [
     `មេរៀនទី ${lesson.n} លទ្ធផលរបស់ខ្ញុំ`,
-    `ធ្វើរួច៖ ${practiceDone(lesson, S).filter(Boolean).length}/${sections.length} ផ្នែក`,
+    `ធ្វើបាន៖ ${practiceDone(lesson, S).filter(Boolean).length}/${sections.length} ផ្នែក`,
     ...blocks.map(b =>
       b.type === "quiz" ? `សំណួរ៖ ត្រូវ ${right(b)}/${b.items.length}` :
       b.type === "score" ? `${b.report}៖ ` + b.of.map((t, j) => `${t} ${total(b, j)}/${b.criteria.length * 5}`).join(", ") :
