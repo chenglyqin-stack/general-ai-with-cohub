@@ -21,6 +21,7 @@ function fitSlide(stage) {
 function slidesView(view, lesson) {
   const list = lesson.slides, key = "slide-" + lesson.n;
   let at = Math.min(store.get(key, 0), list.length - 1);
+  const next = COHUB.lesson(lesson.n + 1);
   const groups = [...new Set(list.map(s => s.group))];
   view.innerHTML = `<div class="show w wide">
     <h1 class="sr">ស្លាយមេរៀនទី ${lesson.n}</h1>
@@ -34,7 +35,7 @@ function slidesView(view, lesson) {
         <i class="line"><b></b></i>
       </div>
     </div>
-    <p class="after"><a class="btn" href="#practice-${lesson.n}">ទៅធ្វើលំហាត់មេរៀនទី ${lesson.n}</a></p>
+    <p class="after">${lesson.practice ? `<a class="btn" href="#practice-${lesson.n}">ធ្វើលំហាត់មេរៀនទី ${lesson.n}</a>` : ""}${next ? `<a class="btn sun" href="#slides-${next.n}">ទៅមេរៀនទី ${next.n}</a>` : ""}</p>
   </div>`;
   const $ = s => view.querySelector(s), stage = $("#stage"), player = $("#player"), deck = stage.firstElementChild;
 

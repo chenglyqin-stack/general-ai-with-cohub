@@ -29,7 +29,13 @@ button:disabled{opacity:.45;cursor:default}
 .hero{background:var(--teal);color:#fff;overflow:hidden}
 .hero .w{padding-block:44px}
 .les{padding-block:44px}
-.doors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:18px}
+.doors{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+.lessons{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.lesson{display:flex;gap:18px;align-items:center;background:var(--card);border:1px solid var(--rim);border-radius:18px;padding:16px 20px;color:inherit;text-decoration:none}
+.lesson:hover{border-color:var(--teal)}
+.lesson b{flex:none;width:48px;height:48px;border-radius:50%;background:var(--teal);color:#fff;font:600 22px/48px Outfit,sans-serif;text-align:center}
+.lesson strong,.lesson small{display:block}.lesson strong{font-size:18px;line-height:1.6}.lesson small{color:var(--mut);font-size:15px}
+.les+.les{padding-top:0}
 .door{display:block;background:var(--t);border:2px solid transparent;border-radius:20px;padding:26px 24px;color:inherit;text-decoration:none}
 .door:hover{border-color:var(--c)}
 .door svg{width:44px;height:44px;color:var(--c)}
@@ -43,11 +49,11 @@ button:disabled{opacity:.45;cursor:default}
 .bar-s select{width:100%;text-overflow:ellipsis;font-weight:500}
 .bar-s .go1{background:var(--sun);border-color:var(--sun)}
 .line{position:absolute;inset:5px 0 auto;height:4px;border-radius:2px;background:var(--rim);overflow:hidden}.line b{display:block;height:100%;background:var(--teal)}
-.after{margin:18px 0 0;text-align:center}
+.after{margin:18px 0 0;display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .player:fullscreen{background:var(--bg);display:flex;flex-direction:column;justify-content:space-between}
 .player:fullscreen .stage{border:0;border-radius:0;width:100%}
 .player:fullscreen .bar-s{padding:14px 18px 10px}
-.pickl{padding-top:16px}
+.pickl{padding-top:16px}.pickl select{width:100%;max-width:560px;text-overflow:ellipsis}
 
 .hd{background:var(--teal);color:#fff;padding:26px 0 30px}
 .hd p{margin:6px 0 0;max-width:34em}
@@ -111,7 +117,7 @@ svg use{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stro
 .tot{background:var(--t)}.tot b{color:var(--c)}
 
 @media(max-width:760px){
- .grid,.doors{grid-template-columns:minmax(0,1fr)}
+ .grid,.doors,.lessons{grid-template-columns:minmax(0,1fr)}
  .hero .w{padding-block:30px}.les{padding-block:28px}.doors{gap:12px}
  .door{display:grid;grid-template-columns:44px 1fr;column-gap:18px;align-items:center;padding:18px}
  .door svg{grid-row:span 2}.door h3{margin:0;font-size:21px}

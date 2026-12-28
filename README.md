@@ -11,8 +11,8 @@ The site is served by GitHub Pages from the `docs/` folder of `main`. A push to 
 | Path | What it holds |
 | --- | --- |
 | `docs/content/lessons.js` | The list of lessons |
-| `docs/content/lesson-1/slides.js` | Lesson 1 slides |
-| `docs/content/lesson-1/practice.js` | Lesson 1 exercises and quiz |
+| `docs/content/lesson-N/slides.js` | Slides of lessons 1 to 10 |
+| `docs/content/lesson-1/practice.js` | Exercises and quiz (lesson 1 only so far) |
 | `docs/content/lesson-1/worksheet.pdf` | Printable worksheet |
 | `docs/content/library.js` | AI words, one line each |
 | `docs/assets/` | Look and behaviour, shared by all lessons |
@@ -20,8 +20,8 @@ The site is served by GitHub Pages from the `docs/` folder of `main`. A push to 
 ## Add a lesson
 
 1. Add a line to `docs/content/lessons.js`.
-2. Copy `docs/content/lesson-1/` to `docs/content/lesson-2/` and change `COHUB.lesson(1)` to `COHUB.lesson(2)` in both files.
-3. Load the two new files in `docs/index.html`, next to lesson 1. A lesson menu appears once there are two.
+2. Copy a lesson's `slides.js` to `docs/content/lesson-N/` and change the number in `COHUB.lesson(N)`. Do the same with `practice.js` if the lesson has exercises; it is optional.
+3. Load the new files in `docs/index.html`, next to the others.
 
 ## Keep in mind
 
