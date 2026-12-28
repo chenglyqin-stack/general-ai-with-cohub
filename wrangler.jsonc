@@ -1,0 +1,6 @@
+{
+  // Cloudflare serves only the public/ folder. There is no server code.
+  "name": "cohub-ai-course",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
