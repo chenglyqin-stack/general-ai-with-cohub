@@ -54,25 +54,7 @@ COHUB.lesson(5).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ឲ្យ AI ទាំង 3 ធ្វើការងារដូចគ្នា", html: `
-<section data-slide="ex1" class="dense tint">
-<p class="eb">លំហាត់ · ប្រហែល 15 នាទី</p>
-<h2>ឲ្យ AI ទាំង 3 ធ្វើការងារដូចគ្នា</h2>
-<div class="body">
-<table class="a" style="--i:1"><tr><th>ការងារ</th><th>ChatGPT</th><th>Gemini</th><th>Claude</th></tr><tr><td><b>1. សរសេរ Post 1</b></td><td data-l="ChatGPT">__ / 5</td><td data-l="Gemini">__ / 5</td><td data-l="Claude">__ / 5</td></tr><tr><td><b>2. ឆ្លើយអតិថិជនថាថ្លៃ</b></td><td data-l="ChatGPT">__ / 5</td><td data-l="Gemini">__ / 5</td><td data-l="Claude">__ / 5</td></tr><tr><td><b>3. ឲ្យគំនិត 5</b></td><td data-l="ChatGPT">__ / 5</td><td data-l="Gemini">__ / 5</td><td data-l="Claude">__ / 5</td></tr></table>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ហាត់ជាមួយ AI 5 នាទី ក្នុង 1 ថ្ងៃ", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>ហាត់ជាមួយ AI 5 នាទី ក្នុង 1 ថ្ងៃ</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ជ្រើសរឿង 1</h3><p>ដែលអ្នកចង់ចេះ</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ឲ្យវាសួរអ្នក</h3><p>ម្ដង 1 សំណួរ</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ធ្វើ 3 ថ្ងៃ</h3><p>ថ្ងៃណាក៏បាន</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "រៀនជាមួយ AI", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>

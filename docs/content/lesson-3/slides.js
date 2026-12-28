@@ -72,25 +72,7 @@ COHUB.lesson(3).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "កែអត្ថបទ 1 ហើយថតរូប 1", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 15 នាទី</p>
-<h2>កែអត្ថបទ 1 ហើយថតរូប 1</h2>
-<div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ដាក់អត្ថបទរឹងនេះ</h3><p>ចូល ChatGPT ឬ Claude</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>កែ 2 ដង</h3><p>«ខ្លីជាងនេះ» «រាក់ទាក់ជាងនេះ»</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>អានឮៗ</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ថតរូបអក្សរចិន ឬអង់គ្លេស 1</h3><p>«នេះនិយាយពីអ្វី?»</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="ans a" style="--i:3"><p>ហាងយើងខ្ញុំមានសេចក្ដីសោមនស្សរីករាយ សូមប្រកាសជូនអតិថិជនជាទីគោរព អំពីការបញ្ចុះតម្លៃចំនួន 20% ចាប់ពីថ្ងៃនេះតទៅ។</p></div></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "បង្ហោះ Post 1 ដែលអ្នកកែខ្លួនឯង", html: `
-<section data-slide="home" class="dense">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>បង្ហោះ Post 1 ដែលអ្នកកែខ្លួនឯង</h2>
-<div class="body">
-<div class="step a tight" style="--i:1"><p class="n">1</p><div class="t wide"><h3>សរសេរ</h3><p>ប្រើ Prompt 5 ផ្នែក</p></div></div><div class="step a tight" style="--i:2"><p class="n">2</p><div class="t wide"><h3>សួរបន្ត</h3><p>យ៉ាងតិច 2 ដង</p></div></div><div class="step a tight" style="--i:3"><p class="n">3</p><div class="t wide"><h3>អានឮៗ ហើយកែ</h3><p>យ៉ាងតិច 1 ពាក្យ ដោយដៃខ្លួនឯង</p></div></div><div class="step a tight" style="--i:4"><p class="n">4</p><div class="t wide"><h3>ពិនិត្យ</h3><p>តម្លៃ ថ្ងៃ និងអ្វីដែលសន្យា</p></div></div><div class="step a tight" style="--i:5"><p class="n">5</p><div class="t wide"><h3>បង្ហោះ</h3><p>ហើយរក្សាទុករូបថតអេក្រង់</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 4 យ៉ាងនេះ", html: `
+{ id: "recap", group: "ថតរូប និងបកប្រែ", title: "មុនចាកចេញ សូមចាំ 4 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="dense">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 4 យ៉ាងនេះ</h2>

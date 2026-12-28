@@ -14,7 +14,7 @@ COHUB.lesson(10).slides = [
 <p class="eb">ថ្ងៃនេះរៀនអ្វី</p>
 <h2>ចប់មេរៀន អ្នកនឹងធ្វើបាន 2 យ៉ាង</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><h3>ឲ្យ AI ធ្វើការជាក្រុម</h3></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><h3>ធ្វើស្នាដៃ 1</h3></div></div>
+<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><h3>ឲ្យ AI ធ្វើការជាក្រុម</h3></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><h3>ឲ្យ Claude ចុចជំនួសយើង</h3></div></div>
 </div>
 </section>
 ` },
@@ -63,25 +63,7 @@ COHUB.lesson(10).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងស្នាដៃចុងក្រោយ", title: "ឲ្យ Claude ជាមេក្រុម សម្រាប់ហាងអ្នក", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 30 នាទី</p>
-<h2>ឲ្យ Claude ជាមេក្រុម សម្រាប់ហាងអ្នក</h2>
-<div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>ជ្រើសរឿង 1</h3><p>ទំនិញថ្មី ឬបញ្ចុះតម្លៃ</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>ឲ្យ Claude រៀបផែនការ</h3><p>និង Prompt 2</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ឲ្យ ChatGPT និង Gemini ធ្វើ</h3><p>រូប 2 ស្ទីលដូចគ្នា</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t wide"><h3>យកមក Claude វិញ</h3><p>Post 1 និងចម្លើយ 3</p></div></div>
-</div>
-</section>
-` },
-{ id: "pack", group: "សាកធ្វើ និងស្នាដៃចុងក្រោយ", title: "ប្រមូលអ្វីដែលអ្នកធ្វើរួចហើយ", html: `
-<section data-slide="pack" class="dense tint">
-<p class="eb">ស្នាដៃចុងក្រោយ</p>
-<h2>ប្រមូលអ្វីដែលអ្នកធ្វើរួចហើយ</h2>
-<div class="body">
-<table class="a" style="--i:1"><tr><th>ត្រូវមាន</th><th>យកពី</th></tr><tr><td><b>Prompt 5 ដែលអ្នកប្រើពិត</b></td><td data-l="យកពី">មេរៀនទី 2</td></tr><tr><td><b>ចម្លើយ 1 ទំព័រ មានប្រភព</b></td><td data-l="យកពី">មេរៀនទី 4</td></tr><tr><td><b>សម្រង់តម្លៃ ឬតារាងលុយ</b></td><td data-l="យកពី">មេរៀនទី 6</td></tr><tr><td><b>រូប 3 និងវីដេអូ 1</b></td><td data-l="យកពី">មេរៀនទី 7</td></tr><tr><td><b>Post 7 ថ្ងៃ</b></td><td data-l="យកពី">មេរៀនទី 9</td></tr></table>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងស្នាដៃចុងក្រោយ", title: "10 មេរៀន ចាំតែ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "Claude ជាមេក្រុម", title: "10 មេរៀន ចាំតែ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">លាគ្នាសិន</p>
 <h2>10 មេរៀន ចាំតែ 3 យ៉ាងនេះ</h2>

@@ -81,25 +81,7 @@ COHUB.lesson(7).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ធ្វើរូប 1 និងវីដេអូ 1", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 20 នាទី</p>
-<h2>ធ្វើរូប 1 និងវីដេអូ 1</h2>
-<div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ថតផលិតផល 1</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ឲ្យ AI ប្ដូរផ្ទៃខាងក្រោយ</h3><p>ChatGPT ឬ Gemini</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>យករូបនោះទៅ Google Flow</h3><p>ហើយដាក់ Prompt នេះ</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>មើលឲ្យចប់</h3></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>កាមេរ៉ាចូលជិតផលិតផលយឺតៗ។ មានភ្លេងស្រាល។ កុំប្ដូររូបរាង ពណ៌ ឬស្លាករបស់ផលិតផល។ កុំដាក់អក្សរ។</p></div></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "រូប 3 និងវីដេអូ 1 ក្នុងស្ទីលតែ 1", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>រូប 3 និងវីដេអូ 1 ក្នុងស្ទីលតែ 1</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>រូប 3</h3><p>ពន្លឺ និងពណ៌ដូចគ្នា មើលទៅជាឈុតតែ 1</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>អក្សរខ្មែរ</h3><p>ចំណងជើង តម្លៃ និងលេខទំនាក់ទំនង</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>វីដេអូ 1</h3><p>មានចលនា 1 និងសំឡេង</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "បង្កើតវីដេអូ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>

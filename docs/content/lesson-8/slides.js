@@ -63,25 +63,7 @@ COHUB.lesson(8).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "បង្កើតអ្នកជួយការងាររបស់អ្នក", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 20 នាទី</p>
-<h2>បង្កើតអ្នកជួយការងាររបស់អ្នក</h2>
-<div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>សរសេរ 4 រឿង</h3><p>ក្នុង Notes</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>បង្កើត Project</h3><p>ក្នុង Claude</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ដាក់ចម្លើយល្អ 3</h3><p>ពីមេរៀនទី 3</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t wide"><h3>សួរដូចអតិថិជន 5 ដង</h3><p>ខុសត្រង់ណា កែត្រង់នោះ</p></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ឲ្យវាជួយឆ្លើយសំណួរពិត 10", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>ឲ្យវាជួយឆ្លើយសំណួរពិត 10</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>យកសំណួរពិត 10</h3><p>លុបឈ្មោះ និងលេខ</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ឲ្យវាសរសេរចម្លើយ</h3><p>អានម្ដងមួយ</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>កែ រួចទើបផ្ញើ</h3><p>ខុសដដែល ទៅកែក្នុង Project</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "ភ្ជាប់ Gmail និងប្រតិទិន", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>

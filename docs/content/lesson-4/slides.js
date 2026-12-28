@@ -54,25 +54,7 @@ COHUB.lesson(4).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "រកហាងគូប្រជែង 3 ហើយឆែក", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 15 នាទី</p>
-<h2>រកហាងគូប្រជែង 3 ហើយឆែក</h2>
-<div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>សួរ AI</h3><p>មុខរបររបស់អ្នក និងទីកន្លែង</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>បើកប្រភពម្ដងមួយ</h3><p>ហាងមានពិតទេ?</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>មើលតម្លៃ និងថ្ងៃខែ</h3><p>នៅត្រូវទេ?</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t wide"><h3>រាប់មើល</h3><p>ខុសប៉ុន្មានក្នុង 3?</p></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ធ្វើការស្រាវជ្រាវទីផ្សារ 1 ទំព័រ", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>ធ្វើការស្រាវជ្រាវទីផ្សារ 1 ទំព័រ</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ជ្រើសសំណួរ 1</h3><p>ដែលអ្នកចង់ដឹងពិត អំពីមុខរបរ</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>រកចម្លើយ</h3><p>Web search ឬ Deep Research</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ភ្ជាប់ប្រភព</h3><p>គ្រប់លេខ ត្រូវមានតំណ និងថ្ងៃខែ</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "រកព័ត៌មាន ហើយឆែក", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>

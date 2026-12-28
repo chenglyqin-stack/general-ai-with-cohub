@@ -54,25 +54,7 @@ COHUB.lesson(6).slides = [
 </div>
 </section>
 ` },
-{ id: "ex2", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ធ្វើសម្រង់តម្លៃ 1", html: `
-<section data-slide="ex2" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 15 នាទី</p>
-<h2>ធ្វើសម្រង់តម្លៃ 1</h2>
-<div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ចម្លង Prompt នេះ</h3><p>ចូល Claude</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ចុច Download</h3><p>បើក File</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>ឆែកលេខ</h3><p>«100 បញ្ចុះ 10% ត្រូវបង់ 90»</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>សូមធ្វើ File Excel សម្រង់តម្លៃ។ ទំនិញ 3 មុខ មានចំនួន តម្លៃ 1 និងសរុប។ បញ្ចុះតម្លៃ 10% រួចគិតលុយត្រូវបង់។ ដាក់ឈ្មោះហាងខាងលើ។</p></div></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "ធ្វើតារាងលុយ សម្រាប់ហាងអ្នក", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>ធ្វើតារាងលុយ សម្រាប់ហាងអ្នក</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ឲ្យ AI ធ្វើតារាង</h3><p>ចំណូល និងចំណាយ</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>កត់ 3 ថ្ងៃ</h3><p>លុយពិត</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ឆែកលេខ</h3><p>មុនប្រើ</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "ធ្វើតារាង និងស្លាយ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>

@@ -131,30 +131,12 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ", title: "លំហាត់ · សួរដូចគ្នា ប្រៀបធៀប 3 ចម្លើយ · ប្រហែល 15 នាទី", html: `
-<section data-slide="ex1">
-<p class="eb">សាកធ្វើ</p>
-<h2>លំហាត់ · សួរដូចគ្នា ប្រៀបធៀប 3 ចម្លើយ · ប្រហែល 15 នាទី</h2>
-<div class="body">
-<div class="say a" style="--i:1"><p>ខ្ញុំមានហាងកាហ្វេតូចមួយនៅភ្នំពេញ។ សូមឲ្យគំនិត 5 ដើម្បីឲ្យអតិថិជនមកម្ដងទៀត។ សូមឆ្លើយជាភាសាខ្មែរ ហើយសរសេរឲ្យខ្លី។</p></div><div class="row"><div class="card a " style="--i:2"><p class="n">1</p><h3>យល់សំណួរ</h3><p>ឆ្លើយចំអ្វីដែលអ្នកសួរទេ?</p></div><div class="card a " style="--i:3"><p class="n">2</p><h3>ភាសាខ្មែរ</h3><p>អានទៅរលូនទេ?</p></div><div class="card a " style="--i:4"><p class="n">3</p><h3>យកទៅប្រើបាន</h3><p>ហាងតូចធ្វើបានពិតទេ?</p></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "មុនចប់", title: "កិច្ចការផ្ទះ 3 ថ្ងៃ៖ ធ្វើរឿងតូច 1 ក្នុង 1 ថ្ងៃ", html: `
-<section data-slide="home">
-<p class="eb">មុនចប់</p>
-<h2>កិច្ចការផ្ទះ 3 ថ្ងៃ៖ ធ្វើរឿងតូច 1 ក្នុង 1 ថ្ងៃ</h2>
-<div class="body">
-<div class="row"><div class="card a " style="--i:1"><p class="n">1</p><h3>សារ 1</h3><p>ឲ្យ AI សរសេរសារតបអតិថិជន ឬមិត្តរួមការងារ</p></div><div class="card a " style="--i:2"><p class="n">2</p><h3>គំនិត 3</h3><p>សុំគំនិត 3 សម្រាប់បញ្ហាតូចមួយក្នុងការងារ</p></div><div class="card a " style="--i:3"><p class="n">3</p><h3>ពន្យល់ 1</h3><p>ឲ្យ AI ពន្យល់រឿងមួយ ដែលអ្នកចង់យល់</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "មុនចប់", title: "មុនចាកចេញ សូមឆ្លើយ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "មុនចប់", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="stmt big">
 <p class="eb">មុនចប់</p>
-<h2>មុនចាកចេញ សូមឆ្លើយ 3 យ៉ាងនេះ</h2>
+<h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
 <div class="body">
-<div class="row"><div class="card a " style="--i:1"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ខ្ញុំចូលបានទាំង 3</h3></div><div class="card a " style="--i:2"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ខ្ញុំសួរបានដោយខ្លួនឯង</h3></div><div class="card a " style="--i:3"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ខ្ញុំចាំ 4 យ៉ាង</h3></div></div>
+<div class="row"><div class="card a " style="--i:1"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>មាន AI 3 ហើយ</h3></div><div class="card a " style="--i:2"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ចង់បានអ្វី ប្រាប់វា</h3></div><div class="card a " style="--i:3"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>រឿងឯកជន កុំដាក់</h3></div></div>
 </div>
 </section>
 ` },

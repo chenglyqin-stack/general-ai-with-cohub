@@ -54,25 +54,7 @@ COHUB.lesson(9).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "Post 7 ថ្ងៃ និងវីដេអូ 30 វិនាទី", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 20 នាទី</p>
-<h2>Post 7 ថ្ងៃ និងវីដេអូ 30 វិនាទី</h2>
-<div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>សុំ Post 7 ថ្ងៃ</h3><p>ប្ដូរជាមុខរបររបស់អ្នក</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>ដាក់រឿងពិត 1</h3><p>ដែលកើតក្នុងហាងអ្នក</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ជ្រើស 1 ថ្ងៃ</h3><p>សុំសាច់រឿង 30 វិនាទី</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t wide"><h3>អានឮៗ ហើយថត</h3><p>ដោយទូរសព្ទ</p></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "បង្ហោះ 3 ថ្ងៃ និងវីដេអូ 1", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>បង្ហោះ 3 ថ្ងៃ និងវីដេអូ 1</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>បង្ហោះ 3 ថ្ងៃ</h3><p>តាមផែនការ</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ថតវីដេអូ 1</h3><p>30 វិនាទី</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>មើលលេខក្រោយ 2 ថ្ងៃ</h3><p>Post ណា គេចូលចិត្តជាងគេ?</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "វីដេអូខ្លី", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>

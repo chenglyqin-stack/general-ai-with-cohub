@@ -54,25 +54,7 @@ COHUB.lesson(2).slides = [
 </div>
 </section>
 ` },
-{ id: "ex1", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "សរសេរ Prompt 1 សម្រាប់ការងាររបស់អ្នក", html: `
-<section data-slide="ex1" class="dense">
-<p class="eb">លំហាត់ · ប្រហែល 15 នាទី</p>
-<h2>សរសេរ Prompt 1 សម្រាប់ការងាររបស់អ្នក</h2>
-<div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>ជ្រើសការងារ 1</h3><p>ដែលអ្នកធ្វើរាល់សប្ដាហ៍</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>សរសេរ 5 យ៉ាង</h3><p>ម្ដងមួយប្រយោគ</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ផ្ញើ ហើយអាន</h3><p>ខ្វះអ្វី បន្ថែមអានោះ</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t wide"><h3>ទុកក្នុង Notes</h3><p>យកមកប្រើម្ដងទៀត</p></div></div>
-</div>
-</section>
-` },
-{ id: "home", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "សរសេរ Prompt 5 ដែលអ្នកប្រើរៀងរាល់សប្ដាហ៍", html: `
-<section data-slide="home">
-<p class="eb">កិច្ចការផ្ទះ</p>
-<h2>សរសេរ Prompt 5 ដែលអ្នកប្រើរៀងរាល់សប្ដាហ៍</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>រក</h3><p>សរសេរបញ្ជីការងារ 5 ដែលធ្វើញឹកញាប់</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>សរសេរ</h3><p>Prompt 1 សម្រាប់ការងារ 1 មានគ្រប់ 5 ផ្នែក</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>សាក ហើយទុក</h3><p>សាកម្ដង កែម្ដង រួចរក្សាទុកក្នុង Notes</p></div></div>
-</div>
-</section>
-` },
-{ id: "recap", group: "សាកធ្វើ និងកិច្ចការផ្ទះ", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "សរសេរ Prompt ឲ្យច្បាស់", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
