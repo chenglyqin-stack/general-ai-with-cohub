@@ -8,26 +8,20 @@
     return `<div class="w wide pickl"><label>មេរៀន <select id="lesson">${COHUB.lessons.map(l => `<option value="#${kind}-${l.n}"${l.n === n ? " selected" : ""}>${l.n}. ${l.title}</option>`).join("")}</select></label></div>`;
   }
 
+  const door = (tone, href, icon, title, text) => `<a class="door c${tone}" href="${href}"><svg aria-hidden="true"><use href="#i-${icon}"/></svg><h3>${title}</h3><p>${text}</p></a>`;
+
   function homeView() {
-    const words = COHUB.words.flatMap(g => g.items), day = Math.floor(Date.now() / 864e5);
-    const pool = words.filter(w => w[4].length), word = pool[day % pool.length];
-    view.innerHTML = `<div class="hero"><div class="w wide"><div>
-        <h1>រៀនប្រើ AI<br>ពីមិនចេះដល់ចេះ</h1>
-        <p>មើលស្លាយសិន រួចធ្វើលំហាត់។ ជួបពាក្យណាមិនយល់ ចូលមើលក្នុងពាក្យ AI។</p>
-        <a class="btn sun" href="#slides-${COHUB.lessons[0].n}">ចូលរៀនមេរៀនទី ${COHUB.lessons[0].n}</a></div>
-        <div class="talk" aria-hidden="true"><p>Prompt ហ្នឹងជាអី?</p><p>គឺអ្វីដែលបងសរសេរមកខ្ញុំហ្នឹងឯង។</p><p>អូ! អញ្ចឹងខ្ញុំទើបសរសេរមួយហើយតើ។</p></div></div></div>
-      ${COHUB.lessons.map(l => {
-        const D = practiceDone(l), c = D.filter(Boolean).length, at = Math.min(store.get("slide-" + l.n, 0), l.slides.length - 1);
-        return `<section class="w wide les"><h2>មេរៀនទី ${l.n}៖ ${l.title}</h2><div class="two">
-          <a class="door" href="#slides-${l.n}"><div class="stage" data-thumb="1"><div class="deck" inert>${l.slides[at].html}</div></div>
-            <h3>${at ? "មើលស្លាយតទៀត" : "មើលស្លាយ"}</h3><p>${at ? `មើលដល់ស្លាយទី ${at + 1} ហើយ (មាន ${l.slides.length})` : `${l.slides.length} ស្លាយ`}</p></a>
-          <a class="door" href="#practice-${l.n}"><ol class="steps">${l.practice.sections.map((s, i) => `<li${D[i] ? ' class="ok"' : ""}>${s.title}</li>`).join("")}</ol>
-            <h3>${c ? "ធ្វើលំហាត់តទៀត" : "ធ្វើលំហាត់"}</h3><p>ធ្វើបាន ${c} ហើយ (មាន ${D.length} ផ្នែក)</p></a></div></section>`;
-      }).join("")}
-      <div class="lib"><div class="w wide"><div><h2>ពាក្យ AI ដែលជួបញឹកញាប់</h2><p>មាន ${words.length} ពាក្យ ពន្យល់ងាយៗជាភាសាខ្មែរ។</p><a class="btn" href="#library">ចូលមើលពាក្យ</a></div>${wordCard(word, COHUB.words.findIndex(g => g.items.includes(word)) % 6)}</div></div>`;
-    const stages = view.querySelectorAll(".stage"), watch = new ResizeObserver(() => stages.forEach(fitSlide));
-    stages.forEach(s => { fitSlide(s); watch.observe(s.parentElement); });
-    return () => watch.disconnect();
+    const count = COHUB.words.reduce((n, g) => n + g.items.length, 0);
+    const library = door(2, "#library", "search", "ពាក្យ AI", `${count} ពាក្យ`);
+    const doors = l => {
+      const parts = practiceDone(l), c = parts.filter(Boolean).length, at = Math.min(store.get("slide-" + l.n, 0), l.slides.length - 1);
+      return door(0, `#slides-${l.n}`, "lightbulb", "មើលស្លាយ", at ? `មើលដល់ទី ${at + 1}/${l.slides.length}` : `${l.slides.length} ស្លាយ`)
+        + door(1, `#practice-${l.n}`, "check", "ធ្វើលំហាត់", c ? `ធ្វើបាន ${c}/${parts.length}` : `${parts.length} ផ្នែក`);
+    };
+    const one = COHUB.lessons.length === 1;
+    view.innerHTML = `<div class="hero"><div class="w wide"><h1>រៀនប្រើ AI ពីមិនចេះដល់ចេះ</h1></div></div>
+      ${COHUB.lessons.map(l => `<section class="w wide les"><h2>មេរៀនទី ${l.n}៖ ${l.title}</h2><div class="doors">${doors(l)}${one ? library : ""}</div></section>`).join("")}
+      ${one ? "" : `<section class="w wide les"><div class="doors">${library}</div></section>`}`;
   }
 
   function route() {
@@ -51,4 +45,21 @@
   }
   addEventListener("hashchange", route);
   route();
+}
+
+// Browsers may keep an old copy for a while. On opening or coming back to the page,
+// ask the server which version is live and reload once if this one is older.
+{
+  const mine = document.querySelector('meta[name="version"]')?.content;
+  async function refresh() {
+    if (!mine || document.hidden || Date.now() - (sessionStorage.checked || 0) < 6e4) return;
+    sessionStorage.checked = Date.now();
+    const live = await fetch("version.txt", { cache: "no-store" }).then(r => r.ok ? r.text() : mine);
+    if (live.trim() === mine) return;
+    await fetch(location.pathname, { cache: "reload" });
+    location.reload();
+  }
+  const check = () => refresh().catch(() => {});
+  check();
+  document.addEventListener("visibilitychange", check);
 }

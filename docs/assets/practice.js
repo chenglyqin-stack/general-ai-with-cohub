@@ -9,7 +9,7 @@ const practiceDone = (lesson, S = store.get("practice-" + lesson.n, {})) =>
   lesson.practice.sections.map(s => s.blocks.flatMap(requiredKeys).every(k => isSet(S[k])));
 
 function practiceView(view, lesson) {
-  const { intro, sections } = lesson.practice, saveKey = "practice-" + lesson.n;
+  const { sections } = lesson.practice, saveKey = "practice-" + lesson.n;
   const blocks = sections.flatMap(s => s.blocks);
   let S = store.get(saveKey, {});
   const pick = (key, v, text) => `<button data-k="${key}" data-v="${v}" aria-pressed="false">${text}</button>`;
@@ -22,18 +22,18 @@ function practiceView(view, lesson) {
     ticks: b => b.items.map(([k, h]) => `<label class="tick"><input type="checkbox" id="${k}"><span>${h}</span></label>`).join(""),
     links: b => `<div class="gos">${b.items.map(([n, u]) => `<a target="_blank" rel="noopener" href="${u}">${n}</a>`).join("")}</div>`,
     prompt: (b, i) => `<div class="ask" id="ask${i}"></div>${b.copy ? `<button class="cp" data-copy="${i}">${b.copy}</button>` : ""}`,
-    input: b => `<label class="f" for="${b.key}">${b.label}</label><input class="x" id="${b.key}" maxlength="40" placeholder="${b.placeholder}" autocomplete="off"><p class="m">${b.help}</p>`,
+    input: b => `<label class="f" for="${b.key}">${b.label}</label><input class="x" id="${b.key}" maxlength="40" placeholder="${b.placeholder}" autocomplete="off">`,
     text: b => `<label class="f" for="${b.key}">${b.label}</label><textarea id="${b.key}"></textarea>`,
     choice: b => `<div class="set"><h3>${b.title}</h3>${b.help ? `<p>${b.help}</p>` : ""}<div class="seg" role="group" aria-label="${b.title}">${b.options.map((o, i) => pick(b.key, i + 1, o)).join("")}</div></div>`,
     score: (b, n) => b.criteria.map((c, i) => `<h3>${c}</h3>` + b.of.map((t, j) => `<div class="sc" role="group" aria-label="${t}៖ ${c}"><span>${t}</span>${[1, 2, 3, 4, 5].map(v => pick(b.key + i + j, v, v)).join("")}</div>`).join("")).join("") + `<div class="tot" id="tot${n}" aria-live="polite"></div>`,
     quiz: (b, n) => b.items.map((q, i) => `<div class="q" id="${b.key}-${i}"><p>${i + 1}. ${q[0]}</p>${q[1].map((o, j) => `<button data-k="${b.key + i}" data-v="${j}">${o}</button>`).join("")}<div class="e" aria-live="polite"></div></div>`).join("") + `<div class="qs" id="qs${n}" aria-live="polite" hidden></div>`,
   };
 
-  view.innerHTML = `<div class="hd"><div class="w"><h1>លំហាត់មេរៀនទី ${lesson.n}</h1><p>${intro}</p>
+  view.innerHTML = `<div class="hd"><div class="w"><h1>លំហាត់មេរៀនទី ${lesson.n}</h1>
       <div class="bar"><i id="pb"></i></div><div id="pt" aria-live="polite"></div></div></div>
     <nav class="sec" aria-label="ផ្នែក"><div class="w">${sections.map(s => `<button data-to="${s.id}">${s.nav}</button>`).join("")}</div></nav>
     <div class="w prac">${sections.map((s, i) => `<section id="sec-${s.id}" class="c${i % 5}"><h2>${s.title}</h2>${s.meta ? `<p class="m">${s.meta}</p>` : ""}${s.blocks.map(b => draw[b.type](b, blocks.indexOf(b))).join("")}</section>`).join("")}</div>
-    <div class="end"><div class="w"><h2 id="fin"></h2><p>ចម្លើយទុកតែក្នុងទូរសព្ទ ឬកុំព្យូទ័រនេះទេ។ ប្ដូរទូរសព្ទ ឬលុបទិន្នន័យ Browser វានឹងបាត់។</p>
+    <div class="end"><div class="w"><h2 id="fin"></h2><p>ចម្លើយទុកតែក្នុងទូរសព្ទ ឬកុំព្យូទ័រនេះទេ។</p>
       <div class="b"><button id="sum" class="cp">Copy លទ្ធផលរបស់ខ្ញុំ</button>${lesson.worksheet ? `<a class="btn cl" href="${lesson.worksheet}" target="_blank" rel="noopener">បើកក្រដាសលំហាត់ PDF</a>` : ""}<button id="rs" class="cl">លុបចោល ធ្វើសាជាថ្មី</button><button id="rs2" hidden>លុបទាំងអស់មែនទេ? ចុចម្ដងទៀត</button></div></div></div>`;
   const $ = id => view.querySelector("#" + id);
 
@@ -56,7 +56,7 @@ function practiceView(view, lesson) {
     const D = practiceDone(lesson, S), c = D.filter(Boolean).length;
     view.querySelectorAll(".sec button").forEach((b, i) => b.classList.toggle("ok", D[i]));
     $("pb").style.width = c / D.length * 100 + "%";
-    $("pt").textContent = `ធ្វើបាន ${c} ហើយ (មាន ${D.length} ផ្នែក)`;
+    $("pt").textContent = `ធ្វើបាន ${c}/${D.length}`;
     $("fin").textContent = c === D.length ? `ពូកែណាស់! លំហាត់មេរៀនទី ${lesson.n} ចប់ហើយ` : "មិនបាច់ប្រញាប់ទេ ធ្វើបន្តិចម្ដងៗក៏បាន";
   }
   const save = () => { store.set(saveKey, S); paint(); };

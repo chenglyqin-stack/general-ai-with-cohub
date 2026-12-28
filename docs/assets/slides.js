@@ -4,7 +4,7 @@ const SLIDE_WIDE = 760;
 function fitSlide(stage) {
   const deck = stage.firstElementChild, width = stage.clientWidth;
   const full = document.fullscreenElement?.contains(stage);
-  const read = !full && !stage.dataset.thumb && width < SLIDE_WIDE;
+  const read = !full && width < SLIDE_WIDE;
   deck.classList.toggle("read", read);
   if (read) {
     stage.style.height = deck.style.transform = "";

@@ -2,9 +2,9 @@
 
 Student website for coHub's beginner AI course. It has three parts: slides (ស្លាយ), practice (លំហាត់) and a library of AI words (ពាក្យ AI). All student text is in Khmer.
 
-It is a plain static site: no build step and no server. Open `docs/index.html` to view it.
+It is a plain static site with no server. Open `docs/index.html` to view it.
 
-The site is served by GitHub Pages from the `docs/` folder of `main`. A push to `main` updates it.
+The site is served by GitHub Pages from the `docs/` folder of `main`. A push to `main` updates it. Run `node stamp.js` before each push, so returning students get the new files at once.
 
 ## Where things are
 
