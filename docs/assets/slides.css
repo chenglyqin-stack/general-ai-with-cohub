@@ -20,8 +20,8 @@
 .deck .step .t{flex:1;display:flex;flex-direction:column}
 .deck .url{font-family:Outfit,'Kantumruy Pro',Arial,sans-serif;font-weight:600;font-size:44px;line-height:1.4;color:#1e7a74}
 .deck .ic{width:72px;height:72px;color:#d67a34}
-.deck .note{background:#fbe9d2;border-radius:20px;padding:22px 36px;box-sizing:border-box}
-.deck .note p{font-size:32px}
+.deck .note{padding:4px 0}
+.deck .note p{font-size:32px;color:#5f5853}
 .deck .say{background:#1e7a74;border-radius:32px;padding:32px 44px;box-sizing:border-box}
 .deck .say p{color:#fbfaf7;font-size:38px}
 .deck .ans{background:#fdfdfb;border:2px solid #dedbd4;border-radius:32px;padding:32px 44px;box-sizing:border-box}
@@ -31,7 +31,7 @@
 .deck td{padding:18px 24px}
 .deck section.stmt{background:#1e7a74}
 .deck .stmt h2,.deck .stmt h3,.deck .stmt p,.deck .stmt .eb{color:#fbfaf7}
-.deck .stmt .note p{color:#241b17}
+.deck .stmt .note p{color:#dcecea}
 .deck .stmt .ic{color:#f0b670}
 .deck .stmt .card{background:#17645f;border-color:#3b918b}
 @keyframes up{from{opacity:0;transform:translateY(20px)}}
@@ -63,8 +63,7 @@
 .deck [data-slide=quiz] .card{border-color:transparent}
 .deck ul{margin:0}.deck li{margin:0}
 .deck table{border-collapse:collapse}.deck tr+tr td{border-top:2px solid #dedbd4}.deck th{padding:12px 24px}
-.deck .barl{width:180px;text-align:right}
-.deck .bar{width:calc(var(--w)*1px);height:60px;border-radius:12px;margin:0}
+.deck .keys{display:flex;gap:10px;justify-content:center}.deck .keys i{width:52px;height:52px;border-radius:10px;background:#fffefb}
 .deck svg{flex:none}
 
 .deck.read{width:auto;height:auto}
@@ -84,10 +83,9 @@
 .deck.read .n{width:38px;height:38px;font-size:19px!important;line-height:38px!important}
 .deck.read .ic{width:34px;height:34px}
 .deck.read .step{padding:12px 16px;gap:14px;border-width:1px;border-radius:16px}
-.deck.read .note{padding:12px 16px;border-radius:14px}
 .deck.read .say,.deck.read .ans{padding:14px 18px;border-radius:18px;margin-inline:0!important}
-.deck.read .barl{width:64px}.deck.read .bar{width:calc(var(--w)/560*(100% - 84px));height:32px;border-radius:8px}
-.deck.read .a:has(>.bar){gap:14px!important}
+.deck.read .kb{width:auto!important;padding:14px!important;border-width:4px!important;border-radius:24px!important}.deck.read .kb>div:first-child{padding:12px 14px!important;border-radius:12px!important}
+.deck.read .keys{gap:5px}.deck.read .keys i{width:28px;height:28px;border-radius:6px}
 .deck.read table,.deck.read tbody,.deck.read tr,.deck.read td{display:block;width:auto}
 .deck.read table{font-size:17px}
 .deck.read tr:first-child{display:none}
