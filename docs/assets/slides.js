@@ -22,6 +22,20 @@ function fitSlide(stage) {
   stage.style.height = 1080 * k + "px";
 }
 
+// "Prompt you can copy" slides get a real copy button next to the label.
+function copyButton(deck) {
+  const label = [...deck.querySelectorAll(".k")].find(k => k.textContent.startsWith("Prompt")), say = label?.parentElement.querySelector(".say");
+  if (!say) return;
+  const b = document.createElement("button");
+  b.className = "cp-s";
+  b.textContent = "ចម្លង";
+  b.onclick = async () => {
+    try { await navigator.clipboard.writeText(say.innerText.trim()); b.textContent = "ចម្លងហើយ ✓"; }
+    catch { getSelection().selectAllChildren(say); }
+  };
+  label.append(b);
+}
+
 function slidesView(view, lesson) {
   const list = lesson.slides, key = "slide-" + lesson.n;
   const last = list.length - 1;
@@ -57,6 +71,7 @@ function slidesView(view, lesson) {
     at = i;
     deck.innerHTML = list[i].html;
     $("#jump").value = i;
+    copyButton(deck);
     $("#prev").disabled = $(".back").disabled = i === 0;
     $("#next").disabled = $(".on").disabled = i === last && !next;
     if (i === last) store.set("done-" + lesson.n, true);

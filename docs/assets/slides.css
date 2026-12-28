@@ -53,13 +53,14 @@
 .deck .good{background:#dcf3e2;border-color:#35a162}.deck .good h3{color:#176a3a}
 .stmt .ic.yes,.deck .stmt .ic.yes{color:#8fe0ac}
 /* Steps and cards in a row take turns: teal, blue, orange, purple */
-.deck .row>.card:nth-child(2):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+2){--c:#1f5fa8;--t:#e1edfb}
-.deck .row>.card:nth-child(3):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+3){--c:#a84e0c;--t:#fde8cf}
-.deck .row>.card:nth-child(1):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+1){--c:#1a6d67;--t:#dff1ec}
-.deck .row>.card:nth-child(4):has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+4){--c:#6d3f9c;--t:#efe5f9}
-.deck section:not(.stmt) .card:has(>.n,>.ic,>.site):not(.teal,.bad),.deck .step{background:var(--t);border-color:transparent}
+.deck .row>.card:nth-child(2):has(>.n,>.ic,>div>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+2){--c:#1f5fa8;--t:#e1edfb}
+.deck .row>.card:nth-child(3):has(>.n,>.ic,>div>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+3){--c:#a84e0c;--t:#fde8cf}
+.deck .row>.card:nth-child(1):has(>.n,>.ic,>div>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+1){--c:#1a6d67;--t:#dff1ec}
+.deck .row>.card:nth-child(4):has(>.n,>.ic,>div>.ic,>.site):not(.teal,.bad),.deck .step:nth-of-type(4n+4){--c:#6d3f9c;--t:#efe5f9}
+.deck section:not(.stmt) .card:has(>.n,>.ic,>div>.ic,>.site):not(.teal,.bad),.deck .step{background:var(--t);border-color:transparent}
 .deck section:not(.stmt) .card:not(.teal,.bad)>.n,.deck .step>.n{background:var(--c)}
-.deck section:not(.stmt) .card:not(.teal,.bad)>.ic{color:var(--c)}
+.deck section:not(.stmt) .card:not(.teal,.bad)>.ic,.deck section:not(.stmt) .card:not(.teal,.bad)>div>.ic{color:var(--c)}
+.deck .k{font-size:30px;font-weight:700;color:#1e7a74}
 .deck [data-slide=quiz] .row:nth-child(1) .card:nth-child(1){background:#dff1ec}.deck [data-slide=quiz] .row:nth-child(1) .card:nth-child(2){background:#e1edfb}
 .deck [data-slide=quiz] .row:nth-child(2) .card:nth-child(1){background:#fde8cf}.deck [data-slide=quiz] .row:nth-child(2) .card:nth-child(2){background:#efe5f9}
 .deck [data-slide=quiz] .card{border-color:transparent}
@@ -79,20 +80,20 @@
 .deck.read .row{flex-direction:column;gap:12px!important;align-items:stretch!important}
 .deck.read .row>div{flex:none!important}
 .deck.read .row>div:not(.card){gap:12px!important}
-.deck.read .card{padding:16px 18px;gap:6px;border-width:1px;border-radius:16px}
+.deck.read .card{padding:16px 18px!important;gap:6px;border-width:1px;border-radius:16px}
 .deck.read .card:has(>.n){display:grid;grid-template-columns:38px 1fr;column-gap:12px;align-items:center}
 .deck.read .card:has(>.n)>p:last-child{grid-column:2}
-.deck.read .n{width:38px;height:38px;font-size:19px!important;line-height:38px!important}
+.deck.read .n{width:38px!important;height:38px!important;font-size:19px!important;line-height:38px!important}
 .deck.read .ic{width:34px;height:34px}
 .deck.read .step{padding:12px 16px;gap:14px;border-width:1px;border-radius:16px}
 
 .deck.read .t:not(:has(p)){align-self:center}
 .deck.read .t.wide{flex-direction:column;align-items:stretch;gap:0}.deck.read .t.wide>*{flex:none}
-.deck.read .say,.deck.read .ans{padding:14px 18px;border-radius:18px;margin-inline:0!important}
+.deck.read .say,.deck.read .ans{padding:14px 18px!important;border-radius:18px;margin-inline:0!important}
 .deck.read .kb{width:auto!important;padding:14px!important;border-width:4px!important;border-radius:24px!important}.deck.read .kb>div:first-child{padding:12px 14px!important;border-radius:12px!important}
 .deck.read .keys{gap:5px}.deck.read .keys i{width:28px;height:28px;border-radius:6px}
 .deck.read table,.deck.read tbody,.deck.read tr,.deck.read td{display:block;width:auto}
-.deck.read table{font-size:17px}
+.deck.read table{font-size:17px!important}.deck.read td{padding:2px 0!important}
 .deck.read tr:first-child{display:none}
 .deck.read tr{padding:12px 0;border-bottom:1px solid #dedbd4}
 .deck.read tr+tr td{border:0;padding:2px 0;overflow-wrap:anywhere}
@@ -106,3 +107,10 @@
 .deck.read .row>.mock{transform:scale(var(--k,.3));transform-origin:0 0;margin-bottom:calc((var(--k,.3) - 1)*600px);animation:none}
 .deck.read .mock p{font-size:30px!important;line-height:1.4!important}
 .deck.read .mock .n{width:84px;height:84px;border-radius:42px;font-size:44px!important;line-height:84px!important}
+/* Pictures of real files */
+.deck.read section:not([data-slide=cover]) img{width:100%!important;height:auto!important;max-height:none!important}
+.deck.read .card>div:has(>.ic){gap:12px!important}
+.deck a.pic{display:contents}
+.deck .k:has(.cp-s){position:relative}
+.cp-s{position:absolute;right:0;top:50%;transform:translateY(-50%);font-family:inherit;font-size:26px;font-weight:700;line-height:1.5;padding:8px 28px;border:0;border-radius:18px;background:#f0b670;color:#231815;cursor:pointer}
+.deck.read .cp-s{font-size:16px;padding:7px 18px;border-radius:12px}
