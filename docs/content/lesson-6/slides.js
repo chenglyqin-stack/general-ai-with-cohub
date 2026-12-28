@@ -32,16 +32,16 @@ COHUB.lesson(6).slides = [
 <p class="eb">ធ្វើតារាង</p>
 <h2>ឲ្យ Claude ធ្វើ File Excel</h2>
 <div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>បើក New chat</h3><p>ក្នុង Claude</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>សរសេរ Prompt</h3></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>រង់ចាំ ហើយបើកមើល</h3><p>វាធ្វើ File ក្នុងឆាត</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចុច Download</h3><p>បើកក្នុង Excel ឬ Google Sheets</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a long" style="--i:1"><p>សូមធ្វើ File Excel កត់ចំណូលចំណាយ សម្រាប់ហាងសាប៊ូ។ មាន ថ្ងៃខែ មុខទំនិញ ចំណូល ចំណាយ និងលុយនៅសល់ ដែលគិតដោយខ្លួនឯង។ បូកសរុបប្រចាំខែ។ ដាក់ឧទាហរណ៍ 3 ជួរ ហើយពន្យល់រូបមន្តឲ្យងាយ។</p></div></div></div>
+<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>បើក New chat</h3><p>ក្នុង Claude</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>សរសេរ Prompt</h3></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>រង់ចាំ ហើយបើកមើល</h3><p>វាធ្វើ File ក្នុងឆាត</p></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចុច Download</h3><p>បើកក្នុង Excel ឬ Google Sheets</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>សូមធ្វើ File Excel កត់ចំណូលចំណាយ សម្រាប់ហាងសាប៊ូ។ មាន ថ្ងៃខែ មុខទំនិញ ចំណូល ចំណាយ និងលុយនៅសល់ ដែលគិតដោយខ្លួនឯង។ បូកសរុបប្រចាំខែ។ ដាក់ឧទាហរណ៍ 3 ជួរ។</p></div></div></div>
 </div>
 </section>
 ` },
-{ id: "num", group: "ធ្វើតារាង និងស្លាយ", title: "កុំជឿលេខភ្លាម សាក 3 យ៉ាងនេះ", html: `
+{ id: "num", group: "ធ្វើតារាង និងស្លាយ", title: "មុនប្រើ សាកលេខ 2 យ៉ាងនេះ", html: `
 <section data-slide="num" class="dense">
 <p class="eb">ឆែកលេខ</p>
-<h2>កុំជឿលេខភ្លាម សាក 3 យ៉ាងនេះ</h2>
+<h2>មុនប្រើ សាកលេខ 2 យ៉ាងនេះ</h2>
 <div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>វាយលេខងាយៗ</h3><p>ចំណូល 100 ចំណាយ 30 ត្រូវនៅសល់ 70</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>បូកដោយដៃ 3 ជួរ</h3><p>ប្រើម៉ាស៊ីនគិតលេខក្នុងទូរសព្ទ</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>បន្ថែម 1 ជួរថ្មី</h3><p>សរុបប្ដូរតាមទេ?</p></div></div>
+<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>វាយលេខងាយៗ</h3><p>ចំណូល 100 ចំណាយ 30 ត្រូវនៅសល់ 70</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>បន្ថែម 1 ជួរថ្មី</h3><p>សរុបប្ដូរតាមទេ?</p></div></div>
 </div>
 </section>
 ` },

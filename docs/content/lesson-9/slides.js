@@ -23,7 +23,7 @@ COHUB.lesson(9).slides = [
 <p class="eb">4 មុខ</p>
 <h2>កុំលក់រាល់ថ្ងៃ ប្ដូរមុខម្ហូប</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-lightbulb"/></svg><h3>បង្រៀន</h3><p>3 ដង៖ របៀបលាងមុខ ទុកសាប៊ូឲ្យបានយូរ</p></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M36 52h184v152H36ZM36 176l52-52 44 44 24-24 64 60M160 104h.1" /></svg><h3>បង្ហាញទំនិញ</h3><p>2 ដង៖ ក្លិនថ្មី របៀបធ្វើ</p></div><div class="card a" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><h3>រឿងអតិថិជន</h3><p>1 ដង៖ គេប្រើហើយ ថាដូចម្ដេច</p></div><div class="card a" style="--i:4"><svg class="ic" aria-hidden="true"><use href="#i-thumbsup"/></svg><h3>លក់ បញ្ចុះតម្លៃ</h3><p>1 ដង៖ ប្រាប់តម្លៃ និងរបៀបទិញ</p></div></div>
+<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-lightbulb"/></svg><h3>បង្រៀន</h3><p>របៀបលាងមុខ ទុកសាប៊ូឲ្យបានយូរ</p></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M36 52h184v152H36ZM36 176l52-52 44 44 24-24 64 60M160 104h.1" /></svg><h3>បង្ហាញទំនិញ</h3><p>ក្លិនថ្មី របៀបធ្វើ</p></div><div class="card a" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-star"/></svg><h3>រឿងអតិថិជន</h3><p>គេប្រើហើយ ថាដូចម្ដេច</p></div><div class="card a" style="--i:4"><svg class="ic" aria-hidden="true"><use href="#i-thumbsup"/></svg><h3>លក់</h3><p>តម្លៃ និងរបៀបទិញ</p></div></div>
 </div>
 </section>
 ` },
@@ -32,7 +32,7 @@ COHUB.lesson(9).slides = [
 <p class="eb">ផែនការ 7 ថ្ងៃ</p>
 <h2>ឲ្យ Claude គិត Post 7 ថ្ងៃ</h2>
 <div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>បើក Project ហាងរបស់អ្នក</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ផ្ញើ Prompt</h3></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>អានម្ដងមួយថ្ងៃ</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចម្លងទុក</h3><p>ក្នុង Notes ឬ Google Sheets</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>សូមធ្វើតារាង Post 7 ថ្ងៃ សម្រាប់ហាងសាប៊ូ។ មាន ថ្ងៃ ប្រធានបទ រូបឬវីដេអូ ប្រយោគដំបូង និងអ្វីដែលចង់ឲ្យគេធ្វើ។ វីដេអូខ្លី 2 លក់មិនលើស 1 ថ្ងៃ។</p></div></div></div>
+<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>បើក Project ហាងរបស់អ្នក</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ផ្ញើ Prompt</h3></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>អានម្ដងមួយថ្ងៃ</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចម្លងទុក</h3><p>ក្នុង Notes ឬ Google Sheets</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>សូមធ្វើតារាង Post 7 ថ្ងៃ សម្រាប់ហាងសាប៊ូ។ ប្រាប់ថា ថ្ងៃណា បង្ហោះអ្វី ហើយប្រយោគដំបូងសរសេរដូចម្ដេច។ កុំលក់រាល់ថ្ងៃ។</p></div></div></div>
 </div>
 </section>
 ` },

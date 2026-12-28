@@ -40,12 +40,12 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "check", group: "ស្គាល់ AI", title: "មុនប្រើចម្លើយ សូមពិនិត្យ 3 យ៉ាងនេះ", html: `
+{ id: "check", group: "ស្គាល់ AI", title: "AI ខុសក៏មាន មើលម្ដងសិន មុនប្រើ", html: `
 <section data-slide="check" class="dense">
 <p class="eb">ស្គាល់ AI</p>
-<h2>មុនប្រើចម្លើយ សូមពិនិត្យ 3 យ៉ាងនេះ</h2>
+<h2>AI ខុសក៏មាន មើលម្ដងសិន មុនប្រើ</h2>
 <div class="body">
-<div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:28px;justify-content:center"><div class="say a" style="--i:1"><p>ហាងខ្ញុំបើកម៉ោងប៉ុន្មាន?</p></div><div class="ans bad a" style="--i:2"><p>ហាងរបស់អ្នកបើកពីម៉ោង 8 ព្រឹក ដល់ម៉ោង 9 យប់។</p></div><p class="small red">✗ ខុសហើយ! គ្មានអ្នកណាប្រាប់ AI ពីម៉ោងបើកហាងនេះទេ</p></div><div style="flex:1;display:flex;flex-direction:column;gap:24px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>លេខ និងតម្លៃ</h3><p>ត្រូវនឹងបញ្ជីរបស់អ្នកទេ?</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ឈ្មោះ និងថ្ងៃខែ</h3><p>មានពិតមែនទេ?</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>អ្វីដែលសន្យាជាមួយអតិថិជន</h3><p>អ្នកធ្វើបានពិតទេ?</p></div></div></div></div>
+<div class="row"><div style="flex:1;display:flex;flex-direction:column;gap:28px;justify-content:center"><div class="say a" style="--i:1"><p>ហាងខ្ញុំបើកម៉ោងប៉ុន្មាន?</p></div><div class="ans bad a" style="--i:2"><p>ហាងរបស់អ្នកបើកពីម៉ោង 8 ព្រឹក ដល់ម៉ោង 9 យប់។</p></div><p class="small red">✗ ខុសហើយ! គ្មានអ្នកណាប្រាប់ AI ពីម៉ោងបើកហាងនេះទេ</p></div><div style="flex:1;display:flex;flex-direction:column;gap:24px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>លេខ និងតម្លៃ</h3><p>ត្រូវនឹងបញ្ជីរបស់អ្នកទេ?</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ឈ្មោះ និងថ្ងៃខែ</h3><p>មានពិតមែនទេ?</p></div></div></div></div>
 </div>
 </section>
 ` },
@@ -55,7 +55,6 @@ COHUB.lesson(1).slides = [
 <h2>AI ទាំង 3 ដែលយើងប្រើក្នុងវគ្គនេះ</h2>
 <div class="body">
 <table class="a" style="--i:1"><tr><th style="width:22%"></th><th style="width:26%">ChatGPT</th><th style="width:26%">Gemini</th><th style="width:26%">Claude</th></tr>
-<tr><td><b>ក្រុមហ៊ុន</b></td><td data-l="ChatGPT">OpenAI</td><td data-l="Gemini">Google</td><td data-l="Claude">Anthropic</td></tr>
 <tr><td><b>Website</b></td><td data-l="ChatGPT"><b>chatgpt.com</b></td><td data-l="Gemini"><b>gemini.google.com</b></td><td data-l="Claude"><b>claude.ai</b></td></tr>
 <tr><td><b>ត្រូវការ</b></td><td data-l="ChatGPT">អ៊ីមែល ឬ Google</td><td data-l="Gemini">គណនី Google</td><td data-l="Claude">អ៊ីមែល ឬ Google និងអាចត្រូវការលេខទូរសព្ទ</td></tr>
 <tr><td><b>អាយុ</b></td><td data-l="ChatGPT">13 ឆ្នាំឡើង ក្រោម 18 ត្រូវសុំឪពុកម្ដាយ</td><td data-l="Gemini">13 ឆ្នាំឡើង ឬតាមប្រទេស</td><td data-l="Claude"><b>18 ឆ្នាំឡើង</b></td></tr></table>
@@ -118,16 +117,16 @@ COHUB.lesson(1).slides = [
 <p class="eb">ប្រើឲ្យមានសុវត្ថិភាព</p>
 <h2>4 យ៉ាងនេះ មិនត្រូវដាក់ចូល AI ទេ</h2>
 <div class="body">
-<div class="row"><div class="card a bad" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><h3>ពាក្យសម្ងាត់ និងលេខកូដ</h3><p>រួមទាំងលេខកូដ OTP ដែលផ្ញើមកតាម SMS</p></div><div class="card a bad" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><h3>ព័ត៌មានធនាគារ</h3><p>លេខកាត លេខ PIN និងរូបថតគណនី</p></div></div><div class="row"><div class="card a bad" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><h3>អត្តសញ្ញាណប័ណ្ណ</h3><p>របស់អ្នក ឬរបស់អតិថិជន រួមទាំងរូបថត</p></div><div class="card a bad" style="--i:4"><svg class="ic" aria-hidden="true"><use href="#i-database"/></svg><h3>ព័ត៌មានអតិថិជន</h3><p>ឈ្មោះពេញ លេខទូរសព្ទ និងអាសយដ្ឋាន</p></div></div>
+<div class="row"><div class="card a bad" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg><h3>ពាក្យសម្ងាត់</h3><p>Facebook អ៊ីមែល និងធនាគារ</p></div><div class="card a bad" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>លេខកូដ OTP</h3><p>លេខកូដដែលផ្ញើមកតាម SMS</p></div></div><div class="row"><div class="card a bad" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><h3>កាតធនាគារ</h3><p>លេខកាត និងលេខ PIN</p></div><div class="card a bad" style="--i:4"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><h3>អត្តសញ្ញាណប័ណ្ណ</h3><p>លេខ និងរូបថត</p></div></div>
 </div>
 </section>
 ` },
-{ id: "mask", group: "សុវត្ថិភាព", title: "លាក់ឈ្មោះ និងលេខអតិថិជនសិន ទើបសួរ", html: `
+{ id: "mask", group: "សុវត្ថិភាព", title: "ដាក់ឈ្មោះក៏បាន ទុកកន្លែងឈ្មោះក៏បាន", html: `
 <section data-slide="mask">
-<p class="eb">ប្រើឲ្យមានសុវត្ថិភាព</p>
-<h2>លាក់ឈ្មោះ និងលេខអតិថិជនសិន ទើបសួរ</h2>
+<p class="eb">ជ្រើសមួយណាក៏បាន</p>
+<h2>ដាក់ឈ្មោះក៏បាន ទុកកន្លែងឈ្មោះក៏បាន</h2>
 <div class="body">
-<div class="row"><div class="card a bad" style="--i:1"><h3>✗ កុំសួរបែបនេះ</h3><p style="font-size:34px">សរសេរសារទៅ <b>សុខ ដារ៉ា លេខ 012 000 000 ផ្ទះលេខ 00</b> ថាទំនិញមកដល់យឺត 2 ថ្ងៃ។</p></div><div class="card a good" style="--i:2"><h3>✓ សួរបែបនេះវិញ</h3><p style="font-size:34px">សរសេរសារទៅ <b>អតិថិជនម្នាក់</b> ថាទំនិញមកដល់យឺត 2 ថ្ងៃ។ សូមទុកកន្លែង <b>[ឈ្មោះ]</b> ឲ្យខ្ញុំបំពេញ។</p></div></div>
+<div class="row"><div class="card a good" style="--i:1"><h3>1. ដាក់ឈ្មោះតែម្ដង</h3><p style="font-size:34px">សរសេរសារទៅ <b>បងដារ៉ា</b> ថាទំនិញមកដល់យឺត 2 ថ្ងៃ។</p></div><div class="card a good" style="--i:2"><h3>2. ទុកកន្លែងឈ្មោះ</h3><p style="font-size:34px">សរសេរសារទៅ <b>អតិថិជនម្នាក់</b> ថាទំនិញមកដល់យឺត 2 ថ្ងៃ។ សូមទុកកន្លែង <b>[ឈ្មោះ]</b> ឲ្យខ្ញុំបំពេញ។</p></div></div>
 </div>
 </section>
 ` },
@@ -136,7 +135,7 @@ COHUB.lesson(1).slides = [
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
 <div class="body">
-<div class="row"><div class="card a " style="--i:1"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>មាន AI 3 ហើយ</h3></div><div class="card a " style="--i:2"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ចង់បានអ្វី ប្រាប់វា</h3></div><div class="card a " style="--i:3"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>រឿងឯកជន កុំដាក់</h3></div></div>
+<div class="row"><div class="card a " style="--i:1"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>មាន AI 3 ហើយ</h3></div><div class="card a " style="--i:2"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ចង់បានអ្វី ប្រាប់វា</h3></div><div class="card a " style="--i:3"><svg class="ic yes" aria-hidden="true"><use href="#i-check"/></svg><h3>ពាក្យសម្ងាត់ កុំដាក់</h3></div></div>
 </div>
 </section>
 ` },

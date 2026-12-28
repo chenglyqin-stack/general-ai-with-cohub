@@ -41,7 +41,7 @@ COHUB.lesson(5).slides = [
 <p class="eb">រៀនជាមួយ AI</p>
 <h2>ឲ្យ AI ធ្វើជាគ្រូ ហើយសួរយើងវិញ</h2>
 <div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ប្រាប់ថាចង់រៀនអ្វី</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ប្រាប់ថាយើងនៅកម្រិតណា</h3><p>«ខ្ញុំទើបចាប់ផ្ដើម»</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>ឲ្យវាសួរម្ដង 1 សំណួរ</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចប់ សុំវាប្រាប់ចំណុចខ្សោយ</h3></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>សូមធ្វើជាគ្រូរបស់ខ្ញុំ។ ខ្ញុំចង់រៀនភាសាអង់គ្លេស សម្រាប់លក់សាប៊ូ។ សួរខ្ញុំម្ដង 1 សំណួរ រង់ចាំខ្ញុំឆ្លើយ។ បើខុស ពន្យល់ជាភាសាខ្មែរ។ ចាប់ផ្ដើមពីងាយ។</p></div></div></div>
+<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>ប្រាប់ថាចង់រៀនអ្វី</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>ប្រាប់ថាយើងនៅកម្រិតណា</h3><p>«ខ្ញុំទើបចាប់ផ្ដើម»</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>ឲ្យវាសួរម្ដង 1 សំណួរ</h3></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>សូមធ្វើជាគ្រូរបស់ខ្ញុំ។ ខ្ញុំចង់រៀនភាសាអង់គ្លេស សម្រាប់លក់សាប៊ូ។ សួរខ្ញុំម្ដង 1 សំណួរ រង់ចាំខ្ញុំឆ្លើយ។ បើខុស ពន្យល់ជាភាសាខ្មែរ។ ចាប់ផ្ដើមពីងាយ។</p></div></div></div>
 </div>
 </section>
 ` },

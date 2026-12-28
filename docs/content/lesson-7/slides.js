@@ -18,12 +18,12 @@ COHUB.lesson(7).slides = [
 </div>
 </section>
 ` },
-{ id: "five", group: "បង្កើតរូប", title: "រូបល្អ ត្រូវប្រាប់ 5 យ៉ាង", html: `
+{ id: "five", group: "បង្កើតរូប", title: "ចង់បានរូប ប្រាប់តែ 3 យ៉ាង", html: `
 <section data-slide="five" class="dense">
 <p class="eb">Prompt រូបភាព</p>
-<h2>រូបល្អ ត្រូវប្រាប់ 5 យ៉ាង</h2>
+<h2>ចង់បានរូប ប្រាប់តែ 3 យ៉ាង</h2>
 <div class="body">
-<div class="step a tight" style="--i:1"><p class="n">1</p><div class="t wide"><h3>អ្វី</h3><p>សាប៊ូក្លិនម្លិះ 1 ដុំ</p></div></div><div class="step a tight" style="--i:2"><p class="n">2</p><div class="t wide"><h3>នៅឯណា</h3><p>លើតុឈើពណ៌ស្រាល</p></div></div><div class="step a tight" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ពន្លឺ</h3><p>ពន្លឺព្រះអាទិត្យពេលព្រឹក</p></div></div><div class="step a tight" style="--i:4"><p class="n">4</p><div class="t wide"><h3>មុំថត</h3><p>ថតពីមុខ ជិតបន្តិច</p></div></div><div class="step a tight" style="--i:5"><p class="n">5</p><div class="t wide"><h3>ទំហំ</h3><p>4:5 ទុកកន្លែងទំនេរខាងលើ</p></div></div>
+<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>រូបអ្វី</h3><p>សាប៊ូក្លិនម្លិះ 1 ដុំ</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>នៅឯណា</h3><p>លើតុឈើ ពន្លឺពេលព្រឹក</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>យកទៅដាក់ណា</h3><p>Facebook 4:5 ឬ TikTok 9:16</p></div></div>
 </div>
 </section>
 ` },
@@ -32,7 +32,7 @@ COHUB.lesson(7).slides = [
 <p class="eb">ChatGPT · រូបថ្មី</p>
 <h2>បង្កើតរូបក្នុង ChatGPT</h2>
 <div class="body">
-<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>បើក Images</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>សរសេរ Prompt</h3></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>ផ្ញើ ហើយរង់ចាំបន្តិច</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចុច Download</h3><p>លើទូរសព្ទ ចុច Save</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>បង្កើតរូបសាប៊ូក្លិនម្លិះ 1 ដុំ លើតុឈើពណ៌ស្រាល មានផ្កាម្លិះនៅក្បែរ ពន្លឺពេលព្រឹក ថតពីមុខ ទំហំ 4:5 ទុកកន្លែងទំនេរខាងលើ។ កុំដាក់អក្សរ។</p></div></div></div>
+<div class="row" style="gap:48px;align-items:center"><div style="flex:6;display:flex;flex-direction:column;gap:20px"><div class="step a" style="--i:1"><p class="n">1</p><div class="t"><h3>បើក Images</h3></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t"><h3>សរសេរ Prompt</h3></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t"><h3>ផ្ញើ ហើយរង់ចាំបន្តិច</h3></div></div><div class="step a" style="--i:4"><p class="n">4</p><div class="t"><h3>ចុច Download</h3><p>លើទូរសព្ទ ចុច Save</p></div></div></div><div style="flex:5;display:flex;flex-direction:column;gap:24px"><div class="say a" style="--i:1"><p>បង្កើតរូបសាប៊ូក្លិនម្លិះ 1 ដុំ លើតុឈើ មានផ្កាម្លិះនៅក្បែរ ពន្លឺពេលព្រឹក ទំហំ 4:5។ កុំដាក់អក្សរ។</p></div></div></div>
 </div>
 </section>
 ` },
@@ -86,7 +86,7 @@ COHUB.lesson(7).slides = [
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ប្រាប់ 5 យ៉ាង</h3></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ផលិតផលត្រូវពិត</h3></div><div class="card a" style="--i:3"><p class="n">3</p><h3>វីដេអូ 1 ចលនា 1</h3></div></div>
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ប្រាប់ 3 យ៉ាង</h3></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ផលិតផលត្រូវពិត</h3></div><div class="card a" style="--i:3"><p class="n">3</p><h3>វីដេអូ 1 ចលនា 1</h3></div></div>
 </div>
 </section>
 ` },

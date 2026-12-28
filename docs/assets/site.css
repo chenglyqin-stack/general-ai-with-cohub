@@ -143,7 +143,7 @@ svg use{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stro
 .s-t{display:flex;gap:18px;position:relative}.s-t>div{flex:1}.s-t h2{font-size:22px}.s-t p{margin:0;color:var(--mut)}
 .num{flex:none;width:48px;height:48px;border-radius:50%;background:var(--c);color:#fff;font:600 23px/48px Outfit,sans-serif;text-align:center}
 details.fix{border:1px solid var(--rim);border-radius:16px;background:var(--card);padding:4px 20px}.fix summary{color:var(--c);font-size:18px}.fix h3{margin:8px 0 0}
-.never{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}.never p{margin:0;padding:18px 20px;border-radius:18px;background:var(--badbg)}.never b{display:block;font-size:20px;color:var(--bad)}.never .yes{grid-column:1/-1;background:var(--goodbg)}.never .yes b{color:var(--good)}
+.never{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:24px 0}.never p{margin:0;padding:18px 20px;border-radius:18px;background:var(--badbg)}.never b{display:block;font-size:20px;color:var(--bad)}
 blockquote{margin:12px 0 10px;padding:12px 16px;border-radius:14px;background:var(--card);border:1px solid var(--rim);font-size:16px;overflow-wrap:anywhere}
 .screen{position:relative;background:var(--card);border:2px solid var(--rim);border-radius:18px;overflow:hidden;font-size:15px;line-height:1.6}
 .screen i{font-style:normal}.screen p{margin:0}

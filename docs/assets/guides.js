@@ -26,7 +26,7 @@ function guideScreen(s) {
 }
 
 const stepList = g => `<ol class="steps">${g.steps.map((s, i) => `<li><div class="s-t"><b class="num">${i + 1}</b><div><h2>${s.t}</h2>${s.d ? `<p>${s.d}</p>` : ""}${s.copy ? `<blockquote>${s.copy}</blockquote><button class="cp" data-i="${i}">ចម្លង</button>` : ""}</div></div>${guideScreen(s.s)}</li>`).join("")}</ol>`;
-const neverList = g => `<div class="never">${g.never.map(([t, d]) => `<p class="no"><b>✗ ${t}</b>${d}</p>`).join("")}<p class="yes"><b>✓ ${g.instead[0]}</b>${g.instead[1]}</p></div>`;
+const neverList = g => `<div class="never">${g.never.map(([t, d]) => `<p class="no"><b>✗ ${t}</b>${d}</p>`).join("")}</div>`;
 
 function guidesView(view, id) {
   const g = guideList().find(x => x.id === id);

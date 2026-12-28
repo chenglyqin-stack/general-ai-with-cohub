@@ -36,12 +36,12 @@ COHUB.lesson(4).slides = [
 </div>
 </section>
 ` },
-{ id: "verify", group: "រកព័ត៌មាន ហើយឆែក", title: "3 ជំហាន មុនជឿ", html: `
+{ id: "verify", group: "រកព័ត៌មាន ហើយឆែក", title: "2 ជំហាន មុនជឿ", html: `
 <section data-slide="verify" class="dense">
 <p class="eb">ឆែក</p>
-<h2>3 ជំហាន មុនជឿ</h2>
+<h2>2 ជំហាន មុនជឿ</h2>
 <div class="body">
-<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>បើកប្រភព</h3><p>អានផ្ទាល់ កុំជឿតែការសង្ខេប</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>មើលថ្ងៃខែ</h3><p>ព័ត៌មានចាស់ អាចលែងត្រូវ</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>រកប្រភពទី 2</h3><p>2 កន្លែងនិយាយដូចគ្នា ទើបទុកចិត្ត</p></div></div>
+<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>បើកប្រភព</h3><p>អានផ្ទាល់ កុំជឿតែការសង្ខេប</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>មើលថ្ងៃខែ</h3><p>ព័ត៌មានចាស់ អាចលែងត្រូវ</p></div></div>
 </div>
 </section>
 ` },

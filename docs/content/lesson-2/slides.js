@@ -27,21 +27,21 @@ COHUB.lesson(2).slides = [
 </div>
 </section>
 ` },
-{ id: "five", group: "សរសេរ Prompt ឲ្យច្បាស់", title: "Prompt ល្អ មាន 5 ផ្នែក", html: `
+{ id: "five", group: "សរសេរ Prompt ឲ្យច្បាស់", title: "ប្រាប់ AI តែ 3 យ៉ាង", html: `
 <section data-slide="five" class="dense tint">
-<p class="eb">5 ផ្នែកនៃ Prompt</p>
-<h2>Prompt ល្អ មាន 5 ផ្នែក</h2>
+<p class="eb">សរសេរ Prompt</p>
+<h2>ប្រាប់ AI តែ 3 យ៉ាង</h2>
 <div class="body">
-<table class="a" style="--i:1"><tr><th>ផ្នែក</th><th>សួរខ្លួនឯងថា</th></tr><tr><td><b>1. អ្នកជាអ្នកណា</b></td><td data-l="សួរខ្លួនឯងថា">ខ្ញុំធ្វើអ្វី នៅទីណា?</td></tr><tr><td><b>2. ចង់បានអ្វី</b></td><td data-l="សួរខ្លួនឯងថា">ឲ្យវាធ្វើអ្វី?</td></tr><tr><td><b>3. សម្រាប់អ្នកណា</b></td><td data-l="សួរខ្លួនឯងថា">អ្នកណាជាអ្នកអាន?</td></tr><tr><td><b>4. ចំណុចត្រូវចាំ</b></td><td data-l="សួរខ្លួនឯងថា">ត្រូវធ្វើ ឬហាមអ្វី?</td></tr><tr><td><b>5. ចេញមកបែបណា</b></td><td data-l="សួរខ្លួនឯងថា">ចេញមកជារាងអ្វី?</td></tr></table>
+<table class="a" style="--i:1"><tr><th>ប្រាប់អ្វី</th><th>ឧទាហរណ៍</th></tr><tr><td><b>1. អ្នកជាអ្នកណា</b></td><td data-l="ឧទាហរណ៍">ខ្ញុំលក់សាប៊ូធ្វើដោយដៃ នៅភ្នំពេញ</td></tr><tr><td><b>2. ចង់បានអ្វី</b></td><td data-l="ឧទាហរណ៍">សរសេរ Post Facebook 3</td></tr><tr><td><b>3. ចង់បានបែបណា</b></td><td data-l="ឧទាហរណ៍">ខ្លីៗ រាក់ទាក់ សម្រាប់ម្ដាយវ័យក្មេង</td></tr></table>
 </div>
 </section>
 ` },
-{ id: "write", group: "សរសេរ Prompt ឲ្យច្បាស់", title: "សរសេរម្ដងមួយផ្នែក", html: `
+{ id: "write", group: "សរសេរ Prompt ឲ្យច្បាស់", title: "សរសេរម្ដងមួយប្រយោគ", html: `
 <section data-slide="write" class="dense">
-<p class="eb">សរសេរតាមជំហាន</p>
-<h2>សរសេរម្ដងមួយផ្នែក</h2>
+<p class="eb">សរសេរជាមួយខ្ញុំ</p>
+<h2>សរសេរម្ដងមួយប្រយោគ</h2>
 <div class="body">
-<div class="step a tight" style="--i:1"><p class="n">1</p><div class="t wide"><h3>ប្រាប់ថាអ្នកជាអ្នកណា</h3><p>ខ្ញុំលក់សាប៊ូធ្វើដោយដៃ នៅភ្នំពេញ</p></div></div><div class="step a tight" style="--i:2"><p class="n">2</p><div class="t wide"><h3>ប្រាប់ការងារ</h3><p>សូមសរសេរ Post Facebook 3</p></div></div><div class="step a tight" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ប្រាប់អ្នកអាន</h3><p>សម្រាប់ស្ត្រីអាយុ 25 ដល់ 40 ឆ្នាំ</p></div></div><div class="step a tight" style="--i:4"><p class="n">4</p><div class="t wide"><h3>ប្រាប់ចំណុចត្រូវចាំ</h3><p>និយាយរាក់ទាក់ កុំអួតហួសពិត</p></div></div><div class="step a tight" style="--i:5"><p class="n">5</p><div class="t wide"><h3>ប្រាប់ថាចេញមកបែបណា</h3><p>មួយ Post មិនលើស 2 ប្រយោគ</p></div></div>
+<div class="step a" style="--i:1"><p class="n">1</p><div class="t wide"><h3>ប្រាប់ថាអ្នកជាអ្នកណា</h3><p>ខ្ញុំលក់សាប៊ូធ្វើដោយដៃ នៅភ្នំពេញ</p></div></div><div class="step a" style="--i:2"><p class="n">2</p><div class="t wide"><h3>ប្រាប់ថាចង់បានអ្វី</h3><p>សូមសរសេរ Post Facebook 3</p></div></div><div class="step a" style="--i:3"><p class="n">3</p><div class="t wide"><h3>ប្រាប់ថាចង់បានបែបណា</h3><p>ខ្លីៗ រាក់ទាក់ សម្រាប់ម្ដាយវ័យក្មេង</p></div></div>
 </div>
 </section>
 ` },
@@ -59,7 +59,7 @@ COHUB.lesson(2).slides = [
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>5 ផ្នែក</h3></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ឧទាហរណ៍ 1</h3></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ឲ្យវាសួរសិន</h3></div></div>
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ប្រាប់ 3 យ៉ាង</h3></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ឧទាហរណ៍ 1</h3></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ឲ្យវាសួរសិន</h3></div></div>
 </div>
 </section>
 ` },
