@@ -24,7 +24,7 @@
           <a class="door" href="#practice-${l.n}"><ol class="steps">${l.practice.sections.map((s, i) => `<li${D[i] ? ' class="ok"' : ""}>${s.title}</li>`).join("")}</ol>
             <h3>${c ? "ធ្វើលំហាត់បន្ត" : "ធ្វើលំហាត់"}</h3><p>ធ្វើរួច ${c} ក្នុងចំណោម ${D.length} ផ្នែក</p></a></div></section>`;
       }).join("")}
-      <div class="lib"><div class="w wide"><div><h2>បណ្ណាល័យពាក្យ AI</h2><p>ពាក្យ ${words.length} ពន្យល់ជាភាសាខ្មែរងាយៗ។</p><a class="btn" href="#library">រកន័យពាក្យ</a></div>${wordCard(word)}</div></div>`;
+      <div class="lib"><div class="w wide"><div><h2>បណ្ណាល័យពាក្យ AI</h2><p>ពាក្យ ${words.length} ពន្យល់ជាភាសាខ្មែរងាយៗ។</p><a class="btn" href="#library">រកន័យពាក្យ</a></div>${wordCard(word, COHUB.words.findIndex(g => g.items.includes(word)) % 6)}</div></div>`;
     const stages = view.querySelectorAll(".stage"), watch = new ResizeObserver(() => stages.forEach(fitSlide));
     stages.forEach(s => { fitSlide(s); watch.observe(s.parentElement); });
     return () => watch.disconnect();

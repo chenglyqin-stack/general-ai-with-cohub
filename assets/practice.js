@@ -32,7 +32,7 @@ function practiceView(view, lesson) {
   view.innerHTML = `<div class="hd"><div class="w"><h1>លំហាត់មេរៀនទី ${lesson.n}</h1><p>${intro}</p>
       <div class="bar"><i id="pb"></i></div><div id="pt" aria-live="polite"></div></div></div>
     <nav class="sec" aria-label="ផ្នែក"><div class="w">${sections.map(s => `<button data-to="${s.id}">${s.nav}</button>`).join("")}</div></nav>
-    <div class="w prac">${sections.map(s => `<section id="sec-${s.id}"><h2>${s.title}</h2>${s.meta ? `<p class="m">${s.meta}</p>` : ""}${s.blocks.map(b => draw[b.type](b, blocks.indexOf(b))).join("")}</section>`).join("")}</div>
+    <div class="w prac">${sections.map((s, i) => `<section id="sec-${s.id}" class="c${i % 5}"><h2>${s.title}</h2>${s.meta ? `<p class="m">${s.meta}</p>` : ""}${s.blocks.map(b => draw[b.type](b, blocks.indexOf(b))).join("")}</section>`).join("")}</div>
     <div class="end"><div class="w"><h2 id="fin"></h2><p>ចម្លើយរក្សាទុកតែក្នុងឧបករណ៍នេះ។ វាអាចបាត់ បើអ្នកប្ដូរទូរសព្ទ ឬលុបទិន្នន័យ Browser។</p>
       <div class="b"><button id="sum" class="cp">ចម្លងលទ្ធផលរបស់ខ្ញុំ</button>${lesson.worksheet ? `<a class="btn cl" href="${lesson.worksheet}" target="_blank" rel="noopener">បើកសន្លឹកលំហាត់ PDF</a>` : ""}<button id="rs" class="cl">លុបចម្លើយ ហើយធ្វើឡើងវិញ</button><button id="rs2" hidden>ចុចម្ដងទៀត ដើម្បីលុបទាំងអស់</button></div></div></div>`;
   const $ = id => view.querySelector("#" + id);

@@ -1,6 +1,6 @@
 @font-face{font-family:'Kantumruy Pro';src:url(fonts/kantumruy-pro.woff2) format('woff2');font-weight:100 700;font-display:swap}
 @font-face{font-family:Outfit;src:url(fonts/outfit.woff2) format('woff2');font-weight:100 900;font-display:swap}
-:root{color-scheme:light;--bg:#fbfaf7;--card:#fff;--ink:#241b17;--mut:#645d58;--rim:#d9d5cc;--teal:#1e7a74;--deep:#115550;--sun:#f0b670;--sand:#fbe9d2;--mint:#e3f0ec;--bad:#a8341c;--badbg:#fbe3dc;--km:'Kantumruy Pro','Noto Sans Khmer','Khmer OS',sans-serif}
+:root{color-scheme:light;--bg:#fbfaf7;--card:#fff;--ink:#241b17;--mut:#645d58;--rim:#d9d5cc;--teal:#1e7a74;--deep:#115550;--sun:#f0b670;--sand:#fbe9d2;--mint:#e3f0ec;--bad:#c22d1b;--badbg:#fde0da;--good:#1b7a43;--goodbg:#dcf3e2;--km:'Kantumruy Pro','Noto Sans Khmer','Khmer OS',sans-serif}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:128px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 var(--km);overflow-x:clip}
@@ -66,7 +66,7 @@ button:disabled{opacity:.45;cursor:default}
 .sec{position:sticky;top:61px;z-index:5;background:var(--bg);border-bottom:1px solid var(--rim)}
 .sec .w{display:flex;gap:8px;overflow-x:auto;padding-block:9px;scrollbar-width:none}
 .sec button{flex:none;min-height:44px;padding:0 15px;border-radius:22px;font-size:15px}
-.sec .ok{background:var(--mint);border-color:var(--teal);color:#1a6d67}.sec .ok::before{content:"✓";margin-right:7px}
+.sec .ok{background:var(--goodbg);border-color:var(--good);color:var(--good)}.sec .ok::before{content:"✓";margin-right:7px}
 .prac section{padding:38px 0 8px}
 .ask{background:var(--teal);color:#fff;border-radius:20px 20px 20px 5px;padding:18px 20px;margin:14px 0 10px;font-size:18px;overflow-wrap:anywhere}
 .prac .cp{width:100%}
@@ -91,8 +91,8 @@ ol,ul{margin:8px 0 14px;padding-left:26px}li{margin:5px 0}
 .tip{background:var(--sand);border-radius:16px;padding:15px 18px;margin:18px 0}.tip :last-child{margin-bottom:0}
 .q{padding:20px 0 14px;border-bottom:1px solid var(--rim)}.q p{font-weight:600;font-size:18px}
 .q button{display:block;width:100%;text-align:left;margin:8px 0;font-weight:500;opacity:1}
-.q .r{background:var(--mint);border:2px solid var(--teal)}.q .n{background:var(--badbg);border:2px solid var(--bad)}
-.e{margin:10px 0 4px;font-size:16px}.e b{color:#1a6d67}.e.no b{color:var(--bad)}
+.q .r{background:var(--goodbg);border:2px solid var(--good)}.q .r::before{content:"✓ ";color:var(--good);font-weight:700}.q .n::before{content:"✗ ";color:var(--bad);font-weight:700}.q .n{background:var(--badbg);border:2px solid var(--bad)}
+.e{margin:10px 0 4px;font-size:16px}.e b{color:var(--good)}.e.no b{color:var(--bad)}
 .qs{background:var(--teal);color:#fff;border-radius:18px;padding:18px 20px;margin:20px 0;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center}.qs strong{font:600 38px/1.1 Outfit,sans-serif}.qs span{flex:1 1 180px}
 details{border-bottom:1px solid var(--rim)}summary{min-height:48px;display:flex;align-items:center;font-weight:600;cursor:pointer;color:#1a6d67}
 .end{background:var(--teal);color:#fff;margin-top:44px;padding:30px 0 44px}
@@ -110,6 +110,18 @@ svg use{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stro
 .word p{margin:0 0 12px}
 .word .ex{margin:auto 0 0;background:var(--mint);border-radius:14px 14px 14px 4px;padding:9px 14px;font-size:16px}
 .none{padding:48px 0;text-align:center}
+
+/* Six section colours: --c strong, --t tint */
+.c0{--c:#1a6d67;--t:#dff1ec}.c1{--c:#1f5fa8;--t:#e1edfb}.c2{--c:#a84e0c;--t:#fde8cf}.c3{--c:#b32a4c;--t:#fce3e9}.c5{--c:#6b5a00;--t:#fbf1c4}.c4{--c:#6d3f9c;--t:#efe5f9}
+.words h2,.prac h2{color:var(--c)}
+.word{background:var(--t);border-color:transparent}.word h3{color:var(--c)}.word .ex{background:#fff}
+.sec [data-f][class^=c]{background:var(--t);border-color:transparent;color:var(--c)}
+.sec [data-f][class^=c][aria-pressed=true]{background:var(--c);color:#fff}
+.prac .ask{background:var(--c)}
+.prac input[type=checkbox]{border-color:var(--c)}.prac input[type=checkbox]:checked{background:var(--good);border-color:var(--good)}
+.prac button[aria-pressed=true]{background:var(--c);border-color:var(--c)}
+.tot{background:var(--t)}.tot b{color:var(--c)}
+.steps li:nth-child(5n+2)::marker{color:#1f5fa8}.steps li:nth-child(5n+3)::marker{color:#a84e0c}.steps li:nth-child(5n+4)::marker{color:#b32a4c}.steps li:nth-child(5n)::marker{color:#6d3f9c}
 
 @media(max-width:760px){
  .hero .w,.two,.lib .w,.grid{grid-template-columns:minmax(0,1fr)}
