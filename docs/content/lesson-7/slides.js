@@ -36,6 +36,12 @@ COHUB.lesson(7).slides = [
 </div>
 </section>
 ` },
+{ id: "real", group: "យកទៅប្រើ និងសង្ខេប", title: "ការអនុវត្តជាក់ស្តែង", html: `
+<section data-slide="real" class="stmt">
+<h2>ការអនុវត្តជាក់ស្តែង</h2>
+<p>Real Practice</p>
+</section>
+` },
 { id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ ត្រូវការរូបដាក់ក្នុងស្លាយសាលា", html: `
 <section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>

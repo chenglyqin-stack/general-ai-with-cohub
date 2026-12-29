@@ -153,3 +153,6 @@
 .deck.read .qa .sub{padding:10px 14px}.deck.read .qa .sub b{font-size:15px}.deck.read .qa .q-note{font-size:14px!important}
 .deck.read .cp-s{font-size:17px!important;padding:10px 24px!important;margin-top:4px}
 .deck.read .whos{flex-wrap:nowrap;gap:6px}.deck.read .who{padding:7px 11px;font-size:14px;white-space:nowrap}.deck.read .who .ic{display:none}
+.deck [data-slide=real]{align-items:center;justify-content:center;text-align:center;gap:20px}
+.deck [data-slide=real] h2{font-size:120px}.deck [data-slide=real] p{font:600 64px/1.4 Outfit,Arial,sans-serif;color:#f0b670}
+.deck.read [data-slide=real]{gap:6px}.deck.read [data-slide=real] h2{font-size:34px}.deck.read [data-slide=real] p{font-size:22px!important}
