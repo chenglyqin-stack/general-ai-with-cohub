@@ -110,7 +110,3 @@
 /* Pictures of real files */
 .deck.read section:not([data-slide=cover]) img{width:100%!important;height:auto!important;max-height:none!important}
 .deck.read .card>div:has(>.ic){gap:12px!important}
-.deck a.pic{display:contents}
-.deck .k:has(.cp-s){position:relative}
-.cp-s{position:absolute;right:0;top:50%;transform:translateY(-50%);font-family:inherit;font-size:26px;font-weight:700;line-height:1.5;padding:8px 28px;border:0;border-radius:18px;background:#f0b670;color:#231815;cursor:pointer}
-.deck.read .cp-s{font-size:16px;padding:7px 18px;border-radius:12px}

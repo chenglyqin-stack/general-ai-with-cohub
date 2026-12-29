@@ -40,7 +40,7 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "tools", group: "បើកគណនី 3", title: "AI ទាំង 3 ដែលយើងប្រើក្នុងវគ្គនេះ", html: `
+{ id: "tools", group: "AI ទាំង 3", title: "AI ទាំង 3 ដែលយើងប្រើក្នុងវគ្គនេះ", html: `
 <section data-slide="tools" class="tint dense">
 <p class="eb">AI ទាំង 3</p>
 <h2>AI ទាំង 3 ដែលយើងប្រើក្នុងវគ្គនេះ</h2>
@@ -49,15 +49,6 @@ COHUB.lesson(1).slides = [
 <tr><td><b>Website</b></td><td data-l="ChatGPT"><b>chatgpt.com</b></td><td data-l="Gemini"><b>gemini.google.com</b></td><td data-l="Claude"><b>claude.ai</b></td></tr>
 <tr><td><b>ត្រូវការ</b></td><td data-l="ChatGPT">អ៊ីមែល ឬ Google</td><td data-l="Gemini">គណនី Google</td><td data-l="Claude">អ៊ីមែល ឬ Google និងអាចត្រូវការលេខទូរសព្ទ</td></tr>
 <tr><td><b>អាយុ</b></td><td data-l="ChatGPT">13 ឆ្នាំឡើង ក្រោម 18 ត្រូវសុំឪពុកម្ដាយ</td><td data-l="Gemini">13 ឆ្នាំឡើង ឬតាមប្រទេស</td><td data-l="Claude"><b>18 ឆ្នាំឡើង</b></td></tr></table>
-</div>
-</section>
-` },
-{ id: "accounts", group: "បើកគណនី 3", title: "បើកគណនី AI ទាំង 3", html: `
-<section data-slide="accounts">
-<p class="eb">AI ទាំង 3</p>
-<h2>បើកគណនី AI ទាំង 3</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px"><h3>ChatGPT</h3><p class="site" style="font-size:32px;font-weight:600;color:var(--c)">chatgpt.com</p><p style="font-size:34px">1. ចុច Sign up</p><p style="font-size:34px">2. ជ្រើស Google</p><p style="font-size:34px">3. ដាក់ឈ្មោះ និងថ្ងៃកំណើត</p></div><div class="card a" style="--i:2;padding:44px 40px"><h3>Gemini</h3><p class="site" style="font-size:32px;font-weight:600;color:var(--c)">gemini.google.com</p><p style="font-size:34px">1. ចុច Sign in</p><p style="font-size:34px">2. ជ្រើសគណនី Google</p></div><div class="card a" style="--i:3;padding:44px 40px"><h3>Claude</h3><p class="site" style="font-size:32px;font-weight:600;color:var(--c)">claude.ai</p><p style="font-size:34px">1. ចុច Continue with Google</p><p style="font-size:34px">2. ដាក់លេខទូរសព្ទ បើវាសុំ</p></div></div>
 </div>
 </section>
 ` },
@@ -88,25 +79,16 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "real", group: "ធ្វើពិត តាមជំហាន", title: "ឲ្យ AI ជួយឆ្លើយអតិថិជន ហើយផ្ញើបានភ្លាម", html: `
-<section data-slide="real" class="dense">
-<p class="eb">ឧទាហរណ៍ពិត</p>
-<h2>ឲ្យ AI ជួយឆ្លើយអតិថិជន ហើយផ្ញើបានភ្លាម</h2>
-<div class="body">
-<div class="row"><div class="a" style="--i:1;flex:1;display:flex;gap:16px;align-items:center"><p class="n" style="width:52px;height:52px;line-height:52px;font-size:28px;flex:none">1</p><p style="font-size:30px;font-weight:600;line-height:1.45">បើក ChatGPT ហើយចុច New chat</p></div><div class="a" style="--i:2;flex:1;display:flex;gap:16px;align-items:center"><p class="n" style="width:52px;height:52px;line-height:52px;font-size:28px;flex:none">2</p><p style="font-size:30px;font-weight:600;line-height:1.45">ដាក់ Prompt នេះ ហើយផ្ញើ</p></div><div class="a" style="--i:3;flex:1;display:flex;gap:16px;align-items:center"><p class="n" style="width:52px;height:52px;line-height:52px;font-size:28px;flex:none">3</p><p style="font-size:30px;font-weight:600;line-height:1.45">អានម្ដង រួចចម្លងទៅ Messenger</p></div></div><div class="row" style="gap:40px;margin-top:12px"><div style="flex:5;display:flex;flex-direction:column;gap:14px"><p class="k">Prompt ដែលចម្លងទៅប្រើបាន</p><div class="say a" style="--i:4;padding:28px 36px"><p style="font-size:36px;line-height:1.65">អតិថិជនសួរខ្ញុំថា «នំខេកប៉ុន្មាន? ដឹកទៅសៀមរាបបានទេ?»។ នំ 1 តម្លៃ 12 ដុល្លារ។ ដឹកបានតែក្នុងភ្នំពេញ។ សូមសរសេរចម្លើយខ្លី និងរាក់ទាក់។</p></div><div class="ans a" style="--i:6;padding:20px 32px"><p style="font-size:30px;line-height:1.55"><b>មិនទាន់ពេញចិត្ត? សរសេរបន្តថា៖</b> «ប្រាប់គាត់ផងថា មកយកនៅហាងបាន»</p></div></div><div style="flex:5;display:flex;flex-direction:column;gap:14px"><p class="k" style="color:#1f6d39">គំរូលទ្ធផលដែលចេញមក</p><div class="card a good" style="--i:5;padding:28px 36px;gap:12px;flex:none"><p style="font-size:36px;line-height:1.65">សួស្ដីបង! នំខេក 1 តម្លៃ 12 ដុល្លារ។</p><p style="font-size:36px;line-height:1.65">សុំទោសបង ឥឡូវយើងដឹកបានតែក្នុងភ្នំពេញ។</p><p style="font-size:36px;line-height:1.65">បើបងមកភ្នំពេញ ប្រាប់យើងមុន 1 ថ្ងៃ យើងរៀបចំទុកឲ្យបងណា!</p></div></div></div>
-</div>
-</section>
-` },
-{ id: "who", group: "ធ្វើពិត តាមជំហាន", title: "ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី", html: `
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី", html: `
 <section data-slide="who" class="dense">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:32px 32px;gap:16px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:30px;line-height:1.6">រៀនមិនទាន់យល់ ហើយគ្មានអ្នកសួរ</p><div class="say" style="padding:22px 26px;max-width:none"><p style="font-size:29px;line-height:1.65">សូមពន្យល់ខ្ញុំ អំពីភាគរយ ឲ្យងាយៗ។ ប្រើឧទាហរណ៍ ការបញ្ចុះតម្លៃអាវ។</p></div><p style="font-size:30px;line-height:1.6;color:#1f6d39"><b>ទទួលបាន៖</b> ការពន្យល់ជាខ្មែរ មានឧទាហរណ៍</p></div><div class="card a" style="--i:2;padding:32px 32px;gap:16px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:30px;line-height:1.6">ចង់ប្រាប់ប្រធានថា មកយឺត</p><div class="say" style="padding:22px 26px;max-width:none"><p style="font-size:29px;line-height:1.65">សូមសរសេរសារខ្លីទៅប្រធាន ថាខ្ញុំមកយឺត 30 នាទី ព្រោះម៉ូតូបែកកង់។ និយាយឲ្យគួរសម។</p></div><p style="font-size:30px;line-height:1.6;color:#1f6d39"><b>ទទួលបាន៖</b> សារ 2 ប្រយោគ ផ្ញើបានភ្លាម</p></div><div class="card a" style="--i:3;padding:32px 32px;gap:16px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:30px;line-height:1.6">មិនដឹងដាក់ឈ្មោះហាងអ្វី</p><div class="say" style="padding:22px 26px;max-width:none"><p style="font-size:29px;line-height:1.65">ខ្ញុំចង់បើកហាងកាហ្វេតូចនៅកំពត។ សូមឲ្យឈ្មោះហាង 10 ងាយហៅ ងាយចាំ ហើយប្រាប់ន័យ។</p></div><p style="font-size:30px;line-height:1.6;color:#1f6d39"><b>ទទួលបាន៖</b> ឈ្មោះ 10 សម្រាប់ជ្រើសរើស</p></div></div>
+<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">រៀនមិនទាន់យល់ ហើយគ្មានអ្នកសួរ</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ការពន្យល់ជាខ្មែរ មានឧទាហរណ៍</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ចង់ប្រាប់ប្រធានថា មកយឺត</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> សារ 2 ប្រយោគ ផ្ញើបានភ្លាម</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">មិនដឹងដាក់ឈ្មោះហាងអ្វី</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ឈ្មោះ 10 សម្រាប់ជ្រើសរើស</p></div></div>
 </div>
 </section>
 ` },
-{ id: "recap", group: "ធ្វើពិត តាមជំហាន", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
+{ id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
 <section data-slide="recap" class="big">
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
