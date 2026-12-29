@@ -9,12 +9,12 @@ COHUB.lesson(8).slides = [
 <p class="url" style="position:absolute;left:128px;top:690px;width:960px">ប្រាប់ម្ដង វាចាំរហូត</p>
 </section>
 ` },
-{ id: "goals", group: "បង្កើតអ្នកជួយការងារ", title: "ចប់មេរៀន អ្នកនឹងធ្វើបាន 3 យ៉ាងនេះ", html: `
+{ id: "goals", group: "បង្កើតអ្នកជួយការងារ", title: "បើកឆាតថ្មី ត្រូវប្រាប់ AI ម្ដងទៀត ធុញណាស់មែនទេ?", html: `
 <section data-slide="goals" class="big">
 <p class="eb">ថ្ងៃនេះរៀនអ្វី</p>
-<h2>ចប់មេរៀន អ្នកនឹងធ្វើបាន 3 យ៉ាងនេះ</h2>
+<h2>បើកឆាតថ្មី ត្រូវប្រាប់ AI ម្ដងទៀត ធុញណាស់មែនទេ?</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg><h3>បង្កើតអ្នកជួយការងារ</h3><p>វាចាំតម្លៃ ការដឹក និងរបៀបនិយាយរបស់ហាងអ្នក</p></div><div class="card a" style="--i:2"><svg class="ic" aria-hidden="true"><use href="#i-tool"/></svg><h3>បង្កើត App តូច 1</h3><p>App គិតចំណេញ ធ្វើដោយមិនចេះសរសេរកូដ</p></div><div class="card a" style="--i:3"><svg class="ic" aria-hidden="true"><use href="#i-clock"/></svg><h3>ភ្ជាប់ Gmail និងប្រតិទិន</h3><p>វាអានអ៊ីមែល ហើយកត់ការណាត់ឲ្យ</p></div></div>
+<div class="row"><div class="card a bad" style="--i:1"><h3>✕ ប្រាប់ម្ដងទៀត រាល់ដង</h3><p>ឆាតថ្មីនីមួយៗ អ្នកត្រូវសរសេរម្ដងទៀតថា ហាងអ្នកលក់អ្វី ថ្លៃប៉ុន្មាន</p><p class="small">ខាតពេល ហើយពេលខ្លះភ្លេចប្រាប់ វាឆ្លើយខុសតម្លៃ</p></div><div class="card a good" style="--i:2"><h3>✓ ប្រាប់តែម្ដង វាចាំ</h3><p>បង្កើតអ្នកជួយការងារ 1 ហើយប្រាប់វាអំពីហាងអ្នកតែម្ដង</p><p class="small">បើកឆាតថ្មីនៅក្នុងនោះ សួរបានភ្លាម មិនបាច់ប្រាប់ម្ដងទៀត</p></div></div>
 </div>
 </section>
 ` },
@@ -51,22 +51,22 @@ COHUB.lesson(8).slides = [
 <div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>ពេលអ្នកសួរថា៖ 2x + 6 = 14 តើ x ស្មើប៉ុន្មាន?</p><p>បាទ យើងធ្វើម្ដងមួយជំហាន។</p><p>ជំហានទី 1៖ យើងចង់ឲ្យ 2x នៅតែម្នាក់ឯង។ ខាងឆ្វេងមាន +6 នៅជាប់វា។</p><p>តើយើងត្រូវធ្វើអ្វីទាំងសងខាង ដើម្បីឲ្យ +6 បាត់? អ្នកគិតសិន រួចឆ្លើយមកខ្ញុំ។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
-{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ភ្ជាប់ Gmail និងប្រតិទិន ដើម្បីរៀបថ្ងៃធ្វើការ", html: `
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ បង្កើត Project «ជំនួយការសរសេរសារការងារ»", html: `
 <section data-slide="who" class="dense qa r1">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បង្កើតអ្នកជួយបែបណា</h2>
 <div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
-<div class="body"><div class="q-in"><p class="q-why">ភ្ជាប់ Gmail និងប្រតិទិន ដើម្បីរៀបថ្ងៃធ្វើការ</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ ភ្ជាប់ Gmail និងប្រតិទិន</p><div class="say">សូមមើលអ៊ីមែល និងការណាត់ថ្ងៃនេះ។ ប្រាប់ខ្ញុំ 3 យ៉ាង ដែលត្រូវធ្វើមុន ហើយម៉ោងប៉ុន្មាន។</div><button class="cp-s">ចម្លង Prompt</button></div>
-<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>3 យ៉ាងដែលត្រូវធ្វើមុន ថ្ងៃនេះ៖</p><ol><li>ម៉ោង 8:30៖ ឆ្លើយអ៊ីមែលរបស់ Lina អំពីថ្ងៃដឹកប្រអប់ ព្រោះគេចាំចម្លើយថ្ងៃនេះ</li><li>ម៉ោង 9:30៖ រៀបចំរបាយការណ៍លក់ ព្រោះម៉ោង 10:30 មានប្រជុំជាមួយប្រធាន</li><li>ម៉ោង 2:00៖ ទូរសព្ទទៅអតិថិជន ដែលសុំប្ដូរទំនិញ</li></ol><p>អ៊ីមែល 5 ទៀតមិនប្រញាប់ទេ ទុកឆ្លើយថ្ងៃស្អែកក៏បាន។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+<div class="body"><div class="q-in"><p class="q-why">បង្កើត Project «ជំនួយការសរសេរសារការងារ»</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say lp">អ្នកជួយសរសេរសារការងារឲ្យខ្ញុំ។ ខ្ញុំឈ្មោះ ដារ៉ា ធ្វើការផ្នែកលក់។ ប្រធានខ្ញុំឈ្មោះ បងវិចិត្រ។ សរសេរខ្លី គួរសម មិនលើស 4 ប្រយោគ។ បើខ្វះព័ត៌មាន សួរខ្ញុំសិន។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>ពេលអ្នកប្រាប់ថា៖ សរសេរទៅប្រធានថា របាយការណ៍លក់យឺត 1 ថ្ងៃ</p><p>សួស្ដីបងវិចិត្រ! របាយការណ៍លក់ ខ្ញុំសូមផ្ញើជូនបងនៅថ្ងៃស្អែក យឺតជាងការគ្រោងទុក 1 ថ្ងៃ។ ខ្ញុំសូមអភ័យទោសបង។ អរគុណបង! ដារ៉ា</p><p>តើអ្នកចង់ឲ្យខ្ញុំបន្ថែមមូលហេតុដែរទេ?</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
-{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ ប្រាក់ឈ្នួលបុគ្គលិក គិតខុសញឹកញាប់", html: `
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ បង្កើត Project «ហាងកាហ្វេខ្ញុំ» សម្រាប់ឆ្លើយអតិថិជន", html: `
 <section data-slide="who" class="dense qa r2">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បង្កើតអ្នកជួយបែបណា</h2>
 <div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
-<div class="body"><div class="q-in"><p class="q-why">ប្រាក់ឈ្នួលបុគ្គលិក គិតខុសញឹកញាប់</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមបង្កើត App គិតប្រាក់ឈ្នួល។ ខ្ញុំវាយ ចំនួនថ្ងៃធ្វើការ ប្រាក់ក្នុង 1 ថ្ងៃ និងលុយបើកមុន។ បង្ហាញលុយត្រូវឲ្យ។</div><button class="cp-s">ចម្លង Prompt</button></div>
-<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>App រួចហើយ។ អ្នកវាយ 3 កន្លែង វាគិតឲ្យភ្លាម៖</p><table><tr><th>អ្នកវាយ</th><th>ឧទាហរណ៍</th></tr><tr><td>ចំនួនថ្ងៃធ្វើការ</td><td data-l="ឧទាហរណ៍">26 ថ្ងៃ</td></tr><tr><td>ប្រាក់ក្នុង 1 ថ្ងៃ</td><td data-l="ឧទាហរណ៍">10 ដុល្លារ</td></tr><tr><td>លុយបើកមុន</td><td data-l="ឧទាហរណ៍">50 ដុល្លារ</td></tr><tr><td>លុយត្រូវឲ្យ</td><td class="sum" data-l="ឧទាហរណ៍">210 ដុល្លារ</td></tr></table><p>វាគិតបែបនេះ៖ 26 គុណ 10 បាន 260 រួចដក 50 នៅ 210 ដុល្លារ។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+<div class="body"><div class="q-in"><p class="q-why">បង្កើត Project «ហាងកាហ្វេខ្ញុំ» សម្រាប់ឆ្លើយអតិថិជន</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say lp">អ្នកជួយឆ្លើយអតិថិជនហាងកាហ្វេ។ កាហ្វេទឹកដោះគោ 1.5 ដុល្លារ តែបៃតង 2 ដុល្លារ។ បើកម៉ោង 6 ព្រឹក ដល់ 8 យប់។ ហៅអតិថិជនថា «បង»។ បើមិនដឹង សរសេរថា «សុំសួរម្ចាស់ហាងសិន»។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>ពេលអតិថិជនសួរថា៖ កាហ្វេទឹកដោះគោ 2 កែវ និងតែបៃតង 1 កែវ អស់ប៉ុន្មាន?</p><p>សរុប 5 ដុល្លារបង។ កាហ្វេទឹកដោះគោ 2 កែវ 3 ដុល្លារ និងតែបៃតង 1 កែវ 2 ដុល្លារ។</p><p>ពេលអតិថិជនសួរថា៖ មានលក់នំទេ?</p><p>សុំសួរម្ចាស់ហាងសិនបង។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `
@@ -74,7 +74,7 @@ COHUB.lesson(8).slides = [
 <p class="eb">មុនចប់</p>
 <h2>មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ</h2>
 <div class="body">
-<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ប្រាប់ហាងយើង 1 ដងប៉ុណ្ណោះ</h3><p>លក់អ្វី ដឹកទៅណា និយាយបែបណា មិនដឹងធ្វើអ្វី</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ចង់បាន App ប្រាប់វា</h3><p>យើងវាយអ្វីចូល ហើយចង់ឃើញអ្វីចេញ</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ឲ្យវាសរសេរ យើងអានសិន</h3><p>អានមុនផ្ញើសារ និងមុនយល់ព្រម</p></div></div>
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ប្រាប់តែម្ដង វាចាំ</h3><p>បើកឆាតថ្មីនៅក្នុង Project នោះ មិនបាច់ប្រាប់ម្ដងទៀត</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>តម្លៃប្ដូរ កែនៅកន្លែងតែមួយ</h3><p>កែក្នុង Project instructions ឆាតថ្មីនឹងប្រើតម្លៃថ្មី</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ឲ្យវាសរសេរ យើងអានសិន</h3><p>មើលតម្លៃម្ដង មុនផ្ញើទៅអតិថិជន</p></div></div>
 </div>
 </section>
 ` },

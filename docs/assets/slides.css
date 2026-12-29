@@ -124,6 +124,7 @@
 .deck .qa .k{font-size:27px;color:var(--c)}.deck .q-out .k{color:#176a3a!important}
 .deck .qa .att{font-size:27px;font-weight:700;padding:6px 22px;border-radius:14px;background:#fff;border:2px dashed var(--c);color:var(--c)}
 .deck .qa .say{background:#1e7a74;color:#fff;font-size:34px;line-height:1.65;padding:26px 32px;border-radius:26px;align-self:stretch}
+.deck:not(.read) .qa .say.lp{font-size:30px;line-height:1.6;padding:22px 28px}
 .deck .qa .ans{background:none;border:0;padding:0;align-self:stretch;display:flex;flex-direction:column;gap:12px;user-select:text}
 .deck .qa .ans p,.deck .qa .ans li{font-size:31px;line-height:1.6}
 .deck .qa .ans ol,.deck .qa .ans ul{padding-left:46px}
@@ -139,7 +140,7 @@
 .deck .qa .ans .q-me{align-self:flex-end;background:#1e7a74;color:#fff;border-radius:22px;padding:10px 28px}
 .deck .qa .sub{background:#f3f1ec;border-radius:18px;padding:12px 24px}.deck .qa .sub b{font-size:26px;color:#176a3a}
 .deck .qa .q-note{font-size:24px;color:#6f6965}
-.deck .cp-s{margin-top:8px;font:700 30px/1.5 'Kantumruy Pro',Arial,sans-serif;padding:12px 36px;border:0;border-radius:18px;background:#f0b670;color:#231815;cursor:pointer}
+.deck .cp-s{flex:none;margin-top:8px;font:700 30px/1.5 'Kantumruy Pro',Arial,sans-serif;padding:12px 36px;border:0;border-radius:18px;background:#f0b670;color:#231815;cursor:pointer}
 .deck .cp-s.alt{margin-top:auto;font-size:26px;padding:8px 28px;background:#dcf3e2;color:#176a3a}
 .deck.read .whos{gap:8px;flex-wrap:wrap}.deck.read .who{font-size:15px;padding:7px 14px;gap:7px;border-width:1px}.deck.read .who .ic{width:20px;height:20px}
 .deck.read .qa .body{flex-direction:column;gap:14px}
