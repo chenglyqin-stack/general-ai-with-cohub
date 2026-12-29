@@ -85,6 +85,16 @@ function slidesView(view, lesson) {
   if (document.fullscreenEnabled) full.onclick = () => document.fullscreenElement ? document.exitFullscreen() : player.requestFullscreen().catch(() => {});
   else full.hidden = true;
 
+  // Real-use slides: tap a person to see their example, or copy the Prompt or the answer.
+  deck.onclick = async e => {
+    const who = e.target.closest("[data-go]"), copy = e.target.closest(".cp-s");
+    if (who) return go(list.findIndex(s => s.id === who.dataset.go), true);
+    if (!copy) return;
+    const from = copy.parentElement.querySelector(".say,.ans"), was = copy.textContent;
+    try { await navigator.clipboard.writeText(from.innerText.trim()); copy.textContent = "ចម្លងហើយ ✓"; setTimeout(() => copy.textContent = was, 2000); }
+    catch { getSelection().selectAllChildren(from); }
+  };
+
   let touch;
   stage.addEventListener("touchstart", e => { touch = e.touches.length === 1 ? e.touches[0] : null; }, { passive: true });
   stage.addEventListener("touchend", e => {

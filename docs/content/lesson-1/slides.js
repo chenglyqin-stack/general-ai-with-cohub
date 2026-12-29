@@ -79,13 +79,31 @@ COHUB.lesson(1).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ រៀនមិនទាន់យល់ ហើយគ្មានអ្នកសួរ", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">រៀនមិនទាន់យល់ ហើយគ្មានអ្នកសួរ</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ការពន្យល់ជាខ្មែរ មានឧទាហរណ៍</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ចង់ប្រាប់ប្រធានថា មកយឺត</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> សារ 2 ប្រយោគ ផ្ញើបានភ្លាម</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">មិនដឹងដាក់ឈ្មោះហាងអ្វី</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ឈ្មោះ 10 សម្រាប់ជ្រើសរើស</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">រៀនមិនទាន់យល់ ហើយគ្មានអ្នកសួរ</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមពន្យល់ខ្ញុំ អំពីភាគរយ ឲ្យងាយៗ។ ប្រើឧទាហរណ៍ ការបញ្ចុះតម្លៃអាវ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>ភាគរយ មានន័យថា ក្នុង 100 យើងយកប៉ុន្មាន។ ដូច្នេះ 20% គឺយក 20 ក្នុង 100។</p><p>ឧទាហរណ៍៖ អាវ 1 ថ្លៃ 10 ដុល្លារ ហើយហាងបញ្ចុះ 20%</p><ul><li>10% នៃ 10 ដុល្លារ គឺ 1 ដុល្លារ</li><li>20% គឺ 2 ដងនៃ 10% ដូច្នេះបញ្ចុះ 2 ដុល្លារ</li><li>យក 10 ដក 2 អ្នកបង់តែ 8 ដុល្លារ</li></ul><p>ងាយចាំ៖ រក 10% សិន រួចគុណតាមចំនួនដែលត្រូវការ។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ចង់ប្រាប់ប្រធានថា មកយឺត", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ចង់ប្រាប់ប្រធានថា មកយឺត</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមសរសេរសារខ្លីទៅប្រធាន ថាខ្ញុំមកយឺត 30 នាទី ព្រោះម៉ូតូបែកកង់។ និយាយឲ្យគួរសម។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>ជម្រាបសួរបង!</p><p>ថ្ងៃនេះ ខ្ញុំសុំទៅដល់យឺតប្រហែល 30 នាទី ព្រោះម៉ូតូខ្ញុំបែកកង់តាមផ្លូវ។ ខ្ញុំសុំទោសបង ហើយពេលប៉ះកង់រួច ខ្ញុំនឹងទៅដល់ភ្លាម។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ មិនដឹងដាក់ឈ្មោះហាងអ្វី", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>ថ្ងៃដំបូង សិស្ស បុគ្គលិក និងអ្នកលក់ សាកសួរអ្វី</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">មិនដឹងដាក់ឈ្មោះហាងអ្វី</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">ខ្ញុំចង់បើកហាងកាហ្វេតូចនៅកំពត។ សូមឲ្យឈ្មោះហាង 10 ងាយហៅ ងាយចាំ ហើយប្រាប់ន័យ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><ol><li>កាហ្វេមាត់ទន្លេ៖ អង្គុយមើលទន្លេ</li><li>កាហ្វេផ្ទះចាស់៖ ផ្ទះបុរាណនៅកំពត</li><li>កាហ្វេម្រេច៖ កំពតល្បីខាងម្រេច</li><li>កាហ្វេភ្នំបូកគោ៖ ភ្នំល្បីនៅកំពត</li><li>កាហ្វេស្ពានចាស់៖ កន្លែងដែលគេស្គាល់</li><li>កាហ្វេអំបិលស៖ ស្រែអំបិលកំពត</li><li>កាហ្វេព្រឹកព្រលឹម៖ បើកតាំងពីព្រឹក</li><li>កាហ្វេបងប្អូន៖ ស្និទ្ធស្នាលដូចគ្រួសារ</li><li>កាហ្វេជួបគ្នា៖ កន្លែងណាត់មិត្តភក្ដិ</li><li>កាហ្វេថ្ងៃលិច៖ អង្គុយលេងពេលល្ងាច</li></ol></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `

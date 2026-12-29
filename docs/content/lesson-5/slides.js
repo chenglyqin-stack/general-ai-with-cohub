@@ -27,13 +27,31 @@ COHUB.lesson(5).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "ការងារនេះ គួរប្រើ AI មួយណា", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ ត្រៀមប្រឡង។ ប្រើ ChatGPT ឬ Gemini", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>ការងារនេះ គួរប្រើ AI មួយណា</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">ត្រៀមប្រឡង។ ប្រើ ChatGPT ឬ Gemini</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ដឹងថាខ្សោយត្រង់ណា មុនចូលប្រឡង</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ឯកសារវែង 20 ទំព័រ។ ប្រើ Claude</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> យល់ឯកសារ ក្នុងរយៈពេលប៉ុន្មាននាទី</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">ត្រូវការរូបផ្សាយ។ ប្រើ ChatGPT ឬ Gemini</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> រូបស្អាត សម្រាប់ដាក់ក្នុង Post</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ត្រៀមប្រឡង។ ប្រើ ChatGPT ឬ Gemini</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ រូបមេរៀន</p><div class="say">នេះជារូបមេរៀនរបស់ខ្ញុំ។ សូមសួរខ្ញុំ 10 សំណួរ ម្ដងមួយ។ បើខ្ញុំខុស ពន្យល់ឲ្យងាយ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>បាទ! យើងចាប់ផ្ដើមសំណួរទី 1 ក្នុង 10៖ រុក្ខជាតិត្រូវការអ្វីខ្លះ ដើម្បីធ្វើអាហារ?</p><p class="q-me">ទឹក និងដី</p><p>ត្រូវពាក់កណ្ដាលហើយ! ទឹកគឺត្រូវ។ តែដីមិនមែនទេ។ វាត្រូវការពន្លឺថ្ងៃ និងខ្យល់កាបូនិក។ គិតងាយៗ ដូចយើងដាំបាយ៖ ទឹក និងខ្យល់ជាគ្រឿងផ្សំ ហើយពន្លឺថ្ងៃជាភ្លើង។</p><p>សំណួរទី 2៖ រុក្ខជាតិធ្វើអាហារនៅផ្នែកណា?</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ឯកសារវែង 20 ទំព័រ។ ប្រើ Claude", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>ការងារនេះ គួរប្រើ AI មួយណា</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ឯកសារវែង 20 ទំព័រ។ ប្រើ Claude</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ ឯកសារ PDF</p><div class="say">សូមសង្ខេបឯកសារនេះជា 5 ចំណុច។ ប្រាប់លេខទំព័រ និងអ្វីដែលខ្ញុំត្រូវធ្វើ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>សង្ខេបសៀវភៅណែនាំបុគ្គលិក 5 ចំណុច៖</p><ol><li>ម៉ោងធ្វើការ 8 ព្រឹក ដល់ 5 ល្ងាច (ទំព័រ 3)</li><li>សុំច្បាប់ ត្រូវប្រាប់មុន 3 ថ្ងៃ (ទំព័រ 7)</li><li>ឈឺលើសពី 2 ថ្ងៃ ត្រូវមានសំបុត្រពេទ្យ (ទំព័រ 8)</li><li>ប្រាក់ខែបើកថ្ងៃទី 28 រាល់ខែ (ទំព័រ 12)</li><li>ឯកសារអតិថិជន កុំយកចេញក្រៅ (ទំព័រ 17)</li></ol><p>អ្នកត្រូវធ្វើ៖ ចុះហត្ថលេខាលើទំព័រ 20 ហើយប្រគល់ឲ្យការិយាល័យ ក្នុងរយៈពេល 7 ថ្ងៃ។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ ត្រូវការរូបផ្សាយ។ ប្រើ ChatGPT ឬ Gemini", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>ការងារនេះ គួរប្រើ AI មួយណា</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ត្រូវការរូបផ្សាយ។ ប្រើ ChatGPT ឬ Gemini</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">បង្កើតរូបសាប៊ូលើតុឈើ ពន្លឺពេលព្រឹក ទំហំការ៉េ 1:1។ កុំដាក់អក្សរក្នុងរូប។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><div class="pic"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" aria-hidden="true"><path d="M32 48h192v160H32ZM32 176l56-56 44 44 28-28 64 60"/><circle cx="164" cy="96" r="14"/></svg><p>រូបការ៉េ 1៖ សាប៊ូ 1 ដុំ ដាក់លើតុឈើ មានពន្លឺព្រឹកចាំងមកពីចំហៀង គ្មានអក្សរក្នុងរូប</p></div><p>បើចង់កែ សរសេរបន្តថា «ដាក់ផ្កាម្លិះនៅក្បែរ» ឬ «ឲ្យផ្ទៃខាងក្រោយព្រាលជាងនេះ»។</p></div></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `

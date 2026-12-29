@@ -36,13 +36,31 @@ COHUB.lesson(7).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស បុគ្គលិក និងអ្នកលក់ បង្កើតរូបអ្វីបានខ្លះ", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ ត្រូវការរូបដាក់ក្នុងស្លាយសាលា", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បង្កើតរូបអ្វីបានខ្លះ</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">ត្រូវការរូបដាក់ក្នុងស្លាយសាលា</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> រូបសម្រាប់ស្លាយ រួចដាក់ឈ្មោះខ្មែរខ្លួនឯង</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ក្រុមហ៊ុនធ្វើកម្មវិធី ត្រូវការផ្ទាំងអញ្ជើញ</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ផ្ទៃផ្ទាំងអញ្ជើញ ដាក់ថ្ងៃ និងទីកន្លែងក្នុង Canva</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">ចង់ឲ្យរូបម្ហូបមើលទៅឆ្ងាញ់</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> រូបម្ហូបស្អាត ដាក់ក្នុង Facebook ឬម៉ឺនុយ</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ត្រូវការរូបដាក់ក្នុងស្លាយសាលា</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">បង្កើតរូបគំនូរងាយៗ បង្ហាញវដ្តទឹក៖ សមុទ្រ ពពក ភ្លៀង និងទន្លេ។ ផ្ទៃពណ៌ស។ កុំដាក់អក្សរ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><img src="assets/ex-water.svg" alt="រូបគំនូរវដ្តទឹក៖ សមុទ្រ ពពក ភ្លៀង និងទន្លេ"></div></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ក្រុមហ៊ុនធ្វើកម្មវិធី ត្រូវការផ្ទាំងអញ្ជើញ", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បង្កើតរូបអ្វីបានខ្លះ</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ក្រុមហ៊ុនធ្វើកម្មវិធី ត្រូវការផ្ទាំងអញ្ជើញ</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">បង្កើតផ្ទៃខាងក្រោយ សម្រាប់ពិធីជប់លៀងចុងឆ្នាំ ពណ៌បៃតង និងមាស។ ទុកកណ្ដាលទំនេរ។ កុំដាក់អក្សរ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><img src="assets/ex-party.svg" alt="ផ្ទៃខាងក្រោយពណ៌បៃតង និងមាស ទុកកណ្ដាលទំនេរ"></div></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ ចង់ឲ្យរូបម្ហូបមើលទៅឆ្ងាញ់", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បង្កើតរូបអ្វីបានខ្លះ</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ចង់ឲ្យរូបម្ហូបមើលទៅឆ្ងាញ់</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ រូបបាយសាច់ជ្រូក</p><div class="say">នេះជារូបបាយសាច់ជ្រូករបស់ខ្ញុំ។ ធ្វើឲ្យភ្លឺជាងមុន ប្ដូរតុឲ្យស្អាត។ ទុកម្ហូបឲ្យនៅដដែល។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><div class="pic"><svg viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="12" stroke-linejoin="round" aria-hidden="true"><path d="M32 48h192v160H32ZM32 176l56-56 44 44 28-28 64 60"/><circle cx="164" cy="96" r="14"/></svg><p>រូបបាយសាច់ជ្រូកដដែលរបស់អ្នក៖ ភ្លឺជាងមុន តុស្អាត គ្មានរបស់រាយប៉ាយ។ បាយ សាច់ និងពងទា នៅដូចរូបដើម</p></div><p>មើលឲ្យច្បាស់មុនយកទៅបង្ហោះ៖ បើសាច់ ឬពងទាប្លែកពីមុន សរសេរថា «ទុកម្ហូបឲ្យដូចរូបដើម 100%»។</p></div></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `

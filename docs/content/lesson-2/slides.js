@@ -36,13 +36,31 @@ COHUB.lesson(2).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ Prompt ធ្វើអ្វីបានខ្លះ", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ ត្រូវធ្វើបទបង្ហាញនៅសាលា តែមិនដឹងចាប់ផ្ដើមពីណា", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ Prompt ធ្វើអ្វីបានខ្លះ</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">ត្រូវធ្វើបទបង្ហាញនៅសាលា តែមិនដឹងចាប់ផ្ដើមពីណា</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> គម្រោងនិយាយ 5 ចំណុច តាមលំដាប់</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ចង់សុំច្បាប់ 1 ថ្ងៃ តែមិនដឹងសរសេរដូចម្ដេច</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> សារ 3 ប្រយោគ ចម្លងផ្ញើបានភ្លាម</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">ចង់បញ្ចុះតម្លៃចុងសប្ដាហ៍ ហើយប្រាប់អតិថិជនចាស់</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> សារផ្សាយ ផ្ញើក្នុង Telegram បាន</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ត្រូវធ្វើបទបង្ហាញនៅសាលា តែមិនដឹងចាប់ផ្ដើមពីណា</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">ខ្ញុំជាសិស្សថ្នាក់ទី 11។ សូមជួយរៀបចំបទបង្ហាញ 5 នាទី អំពីសំរាមប្លាស្ទិក។ ប្រើពាក្យងាយៗ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>បទបង្ហាញ 5 នាទី៖ សំរាមប្លាស្ទិកនៅជុំវិញយើង</p><ol><li>ចាប់ផ្ដើម (30 វិនាទី)៖ សួរមិត្តថា «ថ្ងៃនេះ អ្នកប្រើថង់ប្លាស្ទិកប៉ុន្មាន?»</li><li>វាមកពីណា (1 នាទី)៖ ថង់ ដបទឹក កែវ និងបំពង់បឺត</li><li>វាធ្វើឲ្យខូចអ្វី (1 នាទីកន្លះ)៖ ស្ទះលូ ទឹកលិច ហើយសត្វស៊ីច្រឡំ</li><li>យើងធ្វើអ្វីបាន (1 នាទីកន្លះ)៖ យកកាបូបក្រណាត់ យកដបទឹកខ្លួនឯង និងញែកសំរាម</li><li>បញ្ចប់ (30 វិនាទី)៖ សុំឲ្យមិត្តម្នាក់ៗ បន្ថយថង់ 1 ក្នុង 1 ថ្ងៃ</li></ol></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ចង់សុំច្បាប់ 1 ថ្ងៃ តែមិនដឹងសរសេរដូចម្ដេច", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ Prompt ធ្វើអ្វីបានខ្លះ</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ចង់សុំច្បាប់ 1 ថ្ងៃ តែមិនដឹងសរសេរដូចម្ដេច</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមសរសេរសារខ្លីទៅប្រធាន សុំច្បាប់ថ្ងៃសុក្រ ព្រោះជូនម៉ាក់ទៅពេទ្យ។ និយាយឲ្យគួរសម។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>ជម្រាបសួរបង!</p><p>ខ្ញុំសុំច្បាប់ឈប់ 1 ថ្ងៃ នៅថ្ងៃសុក្រនេះ ព្រោះខ្ញុំត្រូវជូនម៉ាក់ទៅពេទ្យ។ ការងារដែលត្រូវប្រគល់ ខ្ញុំនឹងធ្វើឲ្យរួចមុនថ្ងៃសុក្រ ហើយបើមានការប្រញាប់ បងអាចទូរសព្ទមកខ្ញុំបាន។ អរគុណបងច្រើន!</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ ចង់បញ្ចុះតម្លៃចុងសប្ដាហ៍ ហើយប្រាប់អតិថិជនចាស់", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ Prompt ធ្វើអ្វីបានខ្លះ</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ចង់បញ្ចុះតម្លៃចុងសប្ដាហ៍ ហើយប្រាប់អតិថិជនចាស់</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមសរសេរសារទៅអតិថិជនចាស់ ថាចុងសប្ដាហ៍នេះ ទិញសាប៊ូ 2 ដុំ ថែម 1 ដុំ។ ខ្លី និងរាក់ទាក់។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>សួស្ដីបង! អរគុណដែលតែងតែគាំទ្រហាងយើង។</p><p>ចុងសប្ដាហ៍នេះ យើងមានការថែមជូនបង៖ ទិញសាប៊ូ 2 ដុំ ថែម 1 ដុំភ្លាម! មានតែថ្ងៃសៅរ៍ និងថ្ងៃអាទិត្យប៉ុណ្ណោះ។</p><p>បងចង់បានក្លិនណា ឆាតមកយើងបាន យើងទុកជូនបង។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `

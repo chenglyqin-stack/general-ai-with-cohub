@@ -54,13 +54,31 @@ COHUB.lesson(3).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស បុគ្គលិក និងអ្នកលក់ បកប្រែអ្វីបានខ្លះ", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ មេរៀនជាភាសាអង់គ្លេស អានមិនទាន់យល់", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បកប្រែអ្វីបានខ្លះ</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">មេរៀនជាភាសាអង់គ្លេស អានមិនទាន់យល់</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> មេរៀនខ្មែរ និងពាក្យថ្មីសម្រាប់រៀន</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ក្រុមហ៊ុនបរទេសផ្ញើអ៊ីមែល ឬឯកសារមក</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> យល់អ៊ីមែល និងមានចម្លើយផ្ញើវិញ</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">ភ្ញៀវបរទេសសួរតម្លៃ ឬស្លាកទំនិញជាភាសាចិន</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ព័ត៌មានទំនិញជាខ្មែរ សម្រាប់ប្រាប់អតិថិជន</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">មេរៀនជាភាសាអង់គ្លេស អានមិនទាន់យល់</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ រូបមេរៀនអង់គ្លេស</p><div class="say">សូមបកប្រែមេរៀននេះជាខ្មែរ។ ពាក្យសំខាន់ ទុកអង់គ្លេសនៅក្បែរ។ ចុងក្រោយ សង្ខេប 5 ចំណុច។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>មេរៀនជាខ្មែរ៖ រុក្ខជាតិ (plant) ធ្វើអាហារដោយខ្លួនឯង។ វាត្រូវការពន្លឺថ្ងៃ (sunlight) ទឹក (water) និងខ្យល់កាបូនិក (carbon dioxide)។ ការធ្វើអាហារនេះ ហៅថា រស្មីសំយោគ (photosynthesis)។</p><p>សង្ខេប 5 ចំណុច៖</p><ol><li>រុក្ខជាតិធ្វើអាហារខ្លួនឯង</li><li>ធ្វើនៅក្នុងស្លឹកពណ៌បៃតង</li><li>ត្រូវការពន្លឺ ទឹក និងខ្យល់កាបូនិក</li><li>ទទួលបានស្ករ ជាអាហាររបស់វា</li><li>បញ្ចេញអុកស៊ីសែន (oxygen) ឲ្យយើងដកដង្ហើម</li></ol></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ក្រុមហ៊ុនបរទេសផ្ញើអ៊ីមែល ឬឯកសារមក", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បកប្រែអ្វីបានខ្លះ</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ក្រុមហ៊ុនបរទេសផ្ញើអ៊ីមែល ឬឯកសារមក</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ អ៊ីមែលអង់គ្លេស</p><div class="say">សូមបកប្រែអ៊ីមែលនេះជាខ្មែរ។ ប្រាប់ខ្ញុំថា គេចង់បានអ្វី ត្រឹមថ្ងៃណា។ រួចសរសេរចម្លើយជាអង់គ្លេស។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>គេប្រាប់អ្វី៖ ឡានគេមានបញ្ហា ដឹកប្រអប់ 200 ថ្ងៃទី 12 មករា មិនបានទេ។ គេសុំដឹកថ្ងៃទី 14 មករា មុនម៉ោង 11 ព្រឹក។ តម្លៃនៅ 90 ដុល្លារដដែល។</p><p>អ្នកត្រូវធ្វើអ្វី៖ ឆ្លើយប្រាប់គេ ត្រឹមថ្ងៃចន្ទ ទី 11 មករា ថាថ្ងៃថ្មីនេះបានឬអត់។</p><p>ចម្លើយជាអង់គ្លេស៖</p><p>Dear Lina, Thank you for telling us. Thursday, 14 January, before 11:00 AM is fine for us. Please call us 30 minutes before you arrive. Best regards,</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ ភ្ញៀវបរទេសសួរតម្លៃ ឬស្លាកទំនិញជាភាសាចិន", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ បកប្រែអ្វីបានខ្លះ</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ភ្ញៀវបរទេសសួរតម្លៃ ឬស្លាកទំនិញជាភាសាចិន</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ រូបស្លាកទំនិញ</p><div class="say">សូមបកប្រែស្លាកនេះជាខ្មែរ។ ប្រាប់ពីរបៀបប្រើ និងថ្ងៃផុតកំណត់។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>ឈ្មោះទំនិញ៖ ម្សៅលាងមុខ តែបៃតង 100 ក្រាម</p><p>របៀបប្រើ៖</p><ol><li>លាងមុខឲ្យសើមសិន</li><li>ច្របាច់បន្តិចដាក់លើដៃ ហើយធ្វើឲ្យមានពពុះ</li><li>ត្រដុសថ្នមៗ 1 នាទី រួចលាងចេញឲ្យស្អាត</li></ol><p>ថ្ងៃផុតកំណត់៖ 15 មិថុនា 2028</p><p>ចំណាំ៖ កុំឲ្យចូលភ្នែក។ បើរមាស់ ឈប់ប្រើភ្លាម។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 4 យ៉ាងនេះ", html: `

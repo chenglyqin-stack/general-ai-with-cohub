@@ -27,13 +27,31 @@ COHUB.lesson(10).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ AI ទាំង 3 រួមគ្នា", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ ធ្វើគម្រោងសាលា អំពីបរិស្ថាន", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ AI ទាំង 3 រួមគ្នា</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">ធ្វើគម្រោងសាលា អំពីបរិស្ថាន</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ស្លាយមានរូប និងអត្ថបទនិយាយ 5 នាទី</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">រៀបចំកម្មវិធីប្រជុំអតិថិជន 30 នាក់</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> បញ្ជីការងារ ផ្ទាំងអញ្ជើញ និងអ៊ីមែល</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">បើកលក់ម្ហូបថ្មីនៅហាង</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ម៉ឺនុយ Post និងវីដេអូខ្លី 1</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ធ្វើគម្រោងសាលា អំពីបរិស្ថាន</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">ខ្ញុំធ្វើគម្រោងសាលាអំពីបរិស្ថាន។ សូមគិតគម្រោង រួចសរសេរ Prompt 1 ឲ្យ ChatGPT ធ្វើរូប និង 1 ឲ្យ Gemini ធ្វើស្លាយ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>គម្រោង៖ «សាលាយើង គ្មានថង់ប្លាស្ទិក»។ បង្ហាញបញ្ហា មូលហេតុ ដំណោះស្រាយ 3 និងអ្វីដែលយើងចាប់ផ្ដើមធ្វើ។</p><div class="sub"><b>Prompt ឲ្យ ChatGPT ធ្វើរូប</b><p>បង្កើតរូបសិស្សខ្មែរកំពុងរើសសំរាមនៅទីធ្លាសាលា ពន្លឺព្រឹក ស្រស់ថ្លា ទំហំ 16:9។ កុំដាក់អក្សរក្នុងរូប។</p></div><div class="sub"><b>Prompt ឲ្យ Gemini ធ្វើស្លាយ</b><p>សូមធ្វើស្លាយ 6 ទំព័រជាខ្មែរ អំពីសាលាគ្មានថង់ប្លាស្ទិក៖ បញ្ហា មូលហេតុ ដំណោះស្រាយ 3 និងផែនការ។ 1 ទំព័រមាន 3 ចំណុច។ សរសេរអត្ថបទនិយាយ 5 នាទីផង។</p></div></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ រៀបចំកម្មវិធីប្រជុំអតិថិជន 30 នាក់", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ AI ទាំង 3 រួមគ្នា</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">រៀបចំកម្មវិធីប្រជុំអតិថិជន 30 នាក់</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមធ្វើតារាងការងារ និងថវិកា។ រួចសរសេរ Prompt 1 ឲ្យ ChatGPT ធ្វើផ្ទាំងអញ្ជើញ និង 1 ឲ្យ Gemini សរសេរអ៊ីមែល។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans xl"><table><tr><th>ការងារ</th><th>ពេលណា</th><th>ថវិកា</th></tr><tr><td>កក់បន្ទប់ 30 កន្លែង</td><td data-l="ពេលណា">2 សប្ដាហ៍មុន</td><td data-l="ថវិកា">100 ដុល្លារ</td></tr><tr><td>ផ្ញើសំបុត្រអញ្ជើញ</td><td data-l="ពេលណា">10 ថ្ងៃមុន</td><td data-l="ថវិកា">0 ដុល្លារ</td></tr><tr><td>កុម្ម៉ង់នំ និងទឹក</td><td data-l="ពេលណា">3 ថ្ងៃមុន</td><td data-l="ថវិកា">90 ដុល្លារ</td></tr></table><div class="sub"><b>Prompt ឲ្យ ChatGPT ធ្វើផ្ទាំងអញ្ជើញ</b><p>បង្កើតផ្ទៃផ្ទាំងអញ្ជើញប្រជុំអតិថិជន ពណ៌ខៀវ និងស មើលទៅសមរម្យ ទុកកណ្ដាលទំនេរ។ កុំដាក់អក្សរ។</p></div><div class="sub"><b>Prompt ឲ្យ Gemini សរសេរអ៊ីមែល</b><p>សូមសរសេរអ៊ីមែលខ្លី អញ្ជើញអតិថិជនមកប្រជុំ។ ទុកកន្លែង [ថ្ងៃ] [ម៉ោង] [ទីកន្លែង] ហើយសុំឲ្យគេឆ្លើយមុន 3 ថ្ងៃ។</p></div></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ បើកលក់ម្ហូបថ្មីនៅហាង", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើ AI ទាំង 3 រួមគ្នា</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">បើកលក់ម្ហូបថ្មីនៅហាង</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">ខ្ញុំលក់ម្ហូបថ្មី ថ្លៃដើម 1 ដុល្លារ។ សូមគិតឈ្មោះ និងតម្លៃ រួចសរសេរ Prompt ធ្វើរូបក្នុង ChatGPT និងវីដេអូក្នុង Google Flow។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>ឈ្មោះ៖ បាយឆាម្រេចកំពត។ តម្លៃ៖ 2.50 ដុល្លារ ដកថ្លៃដើម 1 ដុល្លារ នៅសល់ 1.50 ដុល្លារ សម្រាប់ថ្លៃហាង និងចំណេញ។</p><div class="sub"><b>Prompt ឲ្យ ChatGPT ធ្វើរូប</b><p>បង្កើតរូបបាយឆាម្រេចបៃតងក្នុងចានស លើតុឈើ ថតពីលើ ពន្លឺធម្មជាតិ ទំហំ 4:5។ កុំដាក់អក្សរក្នុងរូប។</p></div><div class="sub"><b>Prompt ឲ្យ Google Flow ធ្វើវីដេអូ</b><p>វីដេអូ 8 វិនាទី៖ បាយឆាម្រេចក្ដៅៗក្នុងចាន មានផ្សែងហុយ កាមេរ៉ាចូលជិតយឺតៗ ពន្លឺធម្មជាតិ។ គ្មានអក្សរ។</p></div></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "រៀន 10 មេរៀនហើយ ចាំតែ 3 យ៉ាងនេះ", html: `

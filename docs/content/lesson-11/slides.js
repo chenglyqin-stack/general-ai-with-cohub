@@ -45,13 +45,31 @@ COHUB.lesson(11).slides = [
 </div>
 </section>
 ` },
-{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើសំឡេង AI ធ្វើអ្វី", html: `
-<section data-slide="who" class="dense">
+{ id: "who", group: "យកទៅប្រើ និងសង្ខេប", title: "សិស្ស និស្សិត៖ ចង់ស្ដាប់មេរៀន ពេលជិះម៉ូតូឌុប ឬធ្វើការផ្ទះ", html: `
+<section data-slide="who" class="dense qa r0">
 <p class="eb">យកទៅប្រើពិត</p>
 <h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើសំឡេង AI ធ្វើអ្វី</h2>
-<div class="body">
-<div class="row"><div class="card a" style="--i:1;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg><h3>សិស្ស និស្សិត</h3></div><p style="font-size:36px;line-height:1.65">ចង់ស្ដាប់មេរៀន ពេលជិះម៉ូតូឌុប ឬធ្វើការផ្ទះ</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> ដាក់ក្នុង KiriTTS បាន MP3 ស្ដាប់រំលឹក</p></div><div class="card a" style="--i:2;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg><h3>បុគ្គលិកការិយាល័យ</h3></div><p style="font-size:36px;line-height:1.65">ធ្វើវីដេអូណែនាំបុគ្គលិកថ្មី</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> សំឡេងណែនាំ ដាក់លើស្លាយ ឬវីដេអូ</p></div><div class="card a" style="--i:3;padding:44px 40px;gap:22px"><div style="display:flex;gap:18px;align-items:center"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><h3>អ្នកលក់</h3></div><p style="font-size:36px;line-height:1.65">ផ្សាយក្នុងហាង ឬលើឡានលក់</p><p style="font-size:36px;line-height:1.65;color:#1f6d39"><b>ទទួលបាន៖</b> សំឡេងផ្សាយ ចាក់តាមទូរសព្ទ ឬឧបករណ៍បំពងសំឡេង</p></div></div>
-</div>
+<div class="whos"><button class="who on" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ចង់ស្ដាប់មេរៀន ពេលជិះម៉ូតូឌុប ឬធ្វើការផ្ទះ</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><p class="att">+ រូបមេរៀន</p><div class="say">សូមសង្ខេបមេរៀននេះ ជា 8 ប្រយោគខ្លីៗ សម្រាប់អានឮៗ។ ប្រើពាក្យងាយៗ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><ol><li>រុក្ខជាតិធ្វើអាហារដោយខ្លួនឯង។</li><li>វាធ្វើនៅក្នុងស្លឹក។</li><li>ស្លឹកពណ៌បៃតង ចាប់ពន្លឺថ្ងៃ។</li><li>ឫសបឺតទឹកពីដី។</li><li>ស្លឹកស្រូបខ្យល់កាបូនិក។</li><li>ពន្លឺប្ដូរទឹក និងខ្យល់ ទៅជាស្ករ។</li><li>ស្ករនោះ ជាអាហាររបស់រុក្ខជាតិ។</li><li>រុក្ខជាតិបញ្ចេញអុកស៊ីសែន ឲ្យយើងដកដង្ហើម។</li></ol><p>ចម្លងទៅដាក់ក្នុង KiriTTS រួចទាញយក MP3 ទុកស្ដាប់។</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-office", group: "យកទៅប្រើ និងសង្ខេប", title: "បុគ្គលិកការិយាល័យ៖ ធ្វើវីដេអូណែនាំបុគ្គលិកថ្មី", html: `
+<section data-slide="who" class="dense qa r1">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើសំឡេង AI ធ្វើអ្វី</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who on" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ធ្វើវីដេអូណែនាំបុគ្គលិកថ្មី</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមសរសេរអត្ថបទអាន 1 នាទី ណែនាំបុគ្គលិកថ្មី៖ ម៉ោងធ្វើការ របៀបសុំច្បាប់ និងអ្នកដែលត្រូវសួរ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans"><p>សួស្ដី! សូមស្វាគមន៍មកកាន់ក្រុមការងាររបស់យើង។</p><p>យើងធ្វើការពីម៉ោងប្រាំបីព្រឹក ដល់ម៉ោងប្រាំល្ងាច ពីថ្ងៃច័ន្ទ ដល់ថ្ងៃសុក្រ។ ថ្ងៃត្រង់ សម្រាកមួយម៉ោង។ សូមមកដល់មុនម៉ោងបន្តិច ដើម្បីរៀបចំកន្លែងធ្វើការ។</p><p>បើចង់សុំច្បាប់ សូមប្រាប់ប្រធានផ្នែក មុនបីថ្ងៃ។ បើឈឺភ្លាមៗ សូមទូរសព្ទប្រាប់ មុនម៉ោងប្រាំបីព្រឹក។</p><p>មានអ្វីមិនយល់ សូមសួរប្រធានផ្នែករបស់អ្នក ឬការិយាល័យបុគ្គលិក។ កុំខ្មាសអៀន យើងទាំងអស់គ្នាធ្លាប់ជាបុគ្គលិកថ្មី។ សូមសំណាងល្អ!</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
+</section>
+` },
+{ id: "who-seller", group: "យកទៅប្រើ និងសង្ខេប", title: "អ្នកលក់៖ ផ្សាយក្នុងហាង ឬលើឡានលក់", html: `
+<section data-slide="who" class="dense qa r2">
+<p class="eb">យកទៅប្រើពិត</p>
+<h2>សិស្ស បុគ្គលិក និងអ្នកលក់ ប្រើសំឡេង AI ធ្វើអ្វី</h2>
+<div class="whos"><button class="who" data-go="who"><svg class="ic" aria-hidden="true"><use href="#i-graduationcap"/></svg>សិស្ស និស្សិត</button><button class="who" data-go="who-office"><svg class="ic" aria-hidden="true" viewBox="0 0 256 256" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"><path d="M60 28h92l48 48v152H60ZM148 28v52h52M92 132h72M92 172h72" /></svg>បុគ្គលិកការិយាល័យ</button><button class="who on" data-go="who-seller"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>អ្នកលក់</button></div>
+<div class="body"><div class="q-in"><p class="q-why">ផ្សាយក្នុងហាង ឬលើឡានលក់</p><p class="k">អ្នកសរសេរ Prompt នេះ</p><div class="say">សូមសរសេរអត្ថបទផ្សាយ 15 វិនាទី លក់នំប៉័ងក្ដៅៗ 1 ដើម 2000 រៀល។ និយាយសប្បាយៗ។ លេខ សរសេរជាអក្សរ។</div><button class="cp-s">ចម្លង Prompt</button></div>
+<div class="q-out"><p class="k">AI ឆ្លើយ (ឧទាហរណ៍)</p><div class="ans big"><p>នំប៉័ងក្ដៅៗ មកដល់ហើយ! ទើបចេញពីឡ ស្រួយក្រៅ ទន់ក្នុង!</p><p>មួយដើម ត្រឹមតែពីរពាន់រៀល! ពីរពាន់រៀលប៉ុណ្ណោះ!</p><p>បងៗ អ៊ំៗ មកលឿនឡើង ក្ដៅៗឆ្ងាញ់ណាស់ អស់ហើយអស់ទៅ!</p></div><button class="cp-s alt">ចម្លងចម្លើយ</button></div></div>
 </section>
 ` },
 { id: "recap", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនចាកចេញ សូមចាំ 3 យ៉ាងនេះ", html: `

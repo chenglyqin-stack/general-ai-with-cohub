@@ -110,3 +110,46 @@
 /* Pictures of real files */
 .deck.read section:not([data-slide=cover]) img{width:100%!important;height:auto!important;max-height:none!important}
 .deck.read .card>div:has(>.ic){gap:12px!important}
+
+/* Real use: who asks, the Prompt to copy, and what AI answers */
+.deck .qa{--c:#1a6d67;--t:#dff1ec}.deck .qa.r1{--c:#1f5fa8;--t:#e1edfb}.deck .qa.r2{--c:#a84e0c;--t:#fde8cf}
+.deck .whos{display:flex;gap:16px;margin-top:14px}
+.deck .who{display:flex;align-items:center;gap:14px;font:700 30px/1.5 'Kantumruy Pro',Arial,sans-serif;padding:10px 30px;border-radius:40px;border:2px solid #dedbd4;background:#fdfdfb;color:#6f6965;cursor:pointer}
+.deck .who .ic{width:40px;height:40px;color:inherit}
+.deck .who.on{background:var(--c);border-color:var(--c);color:#fff}
+.deck .qa .body{flex-direction:row;gap:36px;align-items:stretch;justify-content:flex-start;margin-top:22px;min-height:0}
+.deck .q-in{flex:0 0 620px;display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:var(--t);border-radius:28px;padding:32px 34px;box-sizing:border-box}
+.deck .q-out{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;gap:14px;background:#fdfdfb;border:2px solid #dedbd4;border-radius:28px;padding:30px 36px;box-sizing:border-box}
+.deck .qa .q-why{font-size:34px;font-weight:700;color:#241b17}
+.deck .qa .k{font-size:27px;color:var(--c)}.deck .q-out .k{color:#176a3a!important}
+.deck .qa .att{font-size:27px;font-weight:700;padding:6px 22px;border-radius:14px;background:#fff;border:2px dashed var(--c);color:var(--c)}
+.deck .qa .say{background:#1e7a74;color:#fff;font-size:34px;line-height:1.65;padding:26px 32px;border-radius:26px;align-self:stretch}
+.deck .qa .ans{background:none;border:0;padding:0;align-self:stretch;display:flex;flex-direction:column;gap:12px;user-select:text}
+.deck .qa .ans p,.deck .qa .ans li{font-size:31px;line-height:1.6}
+.deck .qa .ans ol,.deck .qa .ans ul{padding-left:46px}
+.deck .qa .big p{font-size:36px;line-height:1.75}.deck .qa .big{gap:18px}
+.deck .qa .xl p,.deck .qa .xl table,.deck .qa .xl .sub b{font-size:25px;line-height:1.45}.deck .qa .xl{gap:8px}.deck .qa .xl .sub{padding:8px 22px}.deck .qa .xl td,.deck .qa .xl th{padding:6px 14px}
+.deck .qa .long p,.deck .qa .long li{font-size:28px;line-height:1.55}
+.deck .qa .ans table{width:100%;font-size:28px;line-height:1.5}.deck .qa .ans td,.deck .qa .ans th{padding:9px 14px;text-align:left;vertical-align:top}
+.deck .qa .long table{font-size:26px}.deck .qa .ans th{background:#dcf3e2;color:#176a3a}
+.deck .qa .low{background:#fde0da;color:#b52616;font-weight:700}.deck .qa .sum{background:#dcf3e2;color:#176a3a;font-weight:700}
+.deck .qa .ans img{max-width:100%;height:560px;object-fit:contain;object-position:left;border-radius:18px}
+.deck .qa [src*=water]{border:2px solid #dedbd4;box-sizing:border-box;width:auto;align-self:flex-start}
+.deck .qa .pic{display:flex;gap:28px;align-items:center;background:#dcf3e2;border:2px solid #35a162;border-radius:22px;padding:32px 34px;color:#176a3a}.deck .qa .pic svg{width:130px;height:130px}
+.deck .qa .ans .q-me{align-self:flex-end;background:#1e7a74;color:#fff;border-radius:22px;padding:10px 28px}
+.deck .qa .sub{background:#f3f1ec;border-radius:18px;padding:12px 24px}.deck .qa .sub b{font-size:26px;color:#176a3a}
+.deck .qa .q-note{font-size:24px;color:#6f6965}
+.deck .cp-s{margin-top:8px;font:700 30px/1.5 'Kantumruy Pro',Arial,sans-serif;padding:12px 36px;border:0;border-radius:18px;background:#f0b670;color:#231815;cursor:pointer}
+.deck .cp-s.alt{margin-top:auto;font-size:26px;padding:8px 28px;background:#dcf3e2;color:#176a3a}
+.deck.read .whos{gap:8px;flex-wrap:wrap}.deck.read .who{font-size:15px;padding:7px 14px;gap:7px;border-width:1px}.deck.read .who .ic{width:20px;height:20px}
+.deck.read .qa .body{flex-direction:column;gap:14px}
+.deck.read .q-in,.deck.read .q-out{flex:none;padding:16px;gap:10px;border-radius:18px}
+.deck.read .qa .q-why{font-size:18px!important}.deck.read .qa .k,.deck.read .qa .att{font-size:15px!important}
+.deck.read .qa .say{font-size:17px;line-height:1.7;margin:0}
+.deck.read .qa .ans{padding:0!important;gap:8px}.deck.read .qa .ans li{font-size:17px;line-height:1.7}
+.deck.read .qa .ans ol,.deck.read .qa .ans ul{padding-left:26px}
+.deck.read .qa .ans td{padding:2px 8px!important}.deck.read .qa td:first-child{font-weight:700}
+.deck.read .qa .pic{padding:14px;gap:12px}.deck.read .qa .pic svg{width:44px;height:44px}
+.deck.read .qa .sub{padding:10px 14px}.deck.read .qa .sub b{font-size:15px}.deck.read .qa .q-note{font-size:14px!important}
+.deck.read .cp-s{font-size:17px!important;padding:10px 24px!important;margin-top:4px}
+.deck.read .whos{flex-wrap:nowrap;gap:6px}.deck.read .who{padding:7px 11px;font-size:14px;white-space:nowrap}.deck.read .who .ic{display:none}

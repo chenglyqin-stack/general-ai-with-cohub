@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675"><rect width="1200" height="675" fill="#fff"/>
+<circle cx="150" cy="120" r="62" fill="#ffc94d"/><g stroke="#ffc94d" stroke-width="12" stroke-linecap="round"><path d="M234 120L260 120"/><path d="M218 169L239 185"/><path d="M176 200L184 225"/><path d="M124 200L116 225"/><path d="M82 169L61 185"/><path d="M66 120L40 120"/><path d="M82 71L61 55"/><path d="M124 40L116 15"/><path d="M176 40L184 15"/><path d="M218 71L239 55"/></g>
+<path d="M560 520 L760 215 L850 330 L930 235 L1140 520Z" fill="#8fb58a"/><path d="M760 215l-46 70 30-14 22 26 26-24 14 4z M930 235l-36 46 22-8 18 20 22-20 12 4z" fill="#fff"/>
+<path d="M440 520 Q800 440 1200 500 V675 H440Z" fill="#a9d08e"/>
+<path d="M0 500 Q90 478 180 500 T360 500 T540 505 Q560 600 500 675 H0Z" fill="#4aa3d8"/><path d="M0 548q60-20 120 0t120 0 120 0 120 0M20 606q60-20 120 0t120 0 120 0" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+<path d="M880 330 C850 410 960 430 880 485 C800 535 640 530 520 560 L505 600 C660 580 850 570 935 505 C1010 445 900 410 905 330Z" fill="#4aa3d8"/>
+<g fill="#dfeaf2" stroke="#9db8c9" stroke-width="6"><path d="M330 215a55 55 0 0 1 20-106 78 78 0 0 1 146-18 62 62 0 0 1 60 124Z"/></g>
+<g fill="#b9cad6" stroke="#7f98a8" stroke-width="6"><path d="M800 165a52 52 0 0 1 18-101 78 78 0 0 1 146-18 60 60 0 0 1 62 119Z"/></g>
+<g stroke="#2f86c4" stroke-width="8" stroke-linecap="round"><path d="M815 195l-10 30"/><path d="M857 195l-10 30"/><path d="M899 195l-10 30"/><path d="M941 195l-10 30"/><path d="M983 195l-10 30"/><path d="M1025 195l-10 30"/><path d="M815 250l-10 30"/><path d="M857 250l-10 30"/><path d="M899 250l-10 30"/><path d="M941 250l-10 30"/><path d="M983 250l-10 30"/><path d="M1025 250l-10 30"/></g>
+<g fill="none" stroke="#e07a3a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M210 455q-22-24 0-48t0-48 M190 375l20-22 22 20"/><path d="M290 455q-22-24 0-48t0-48 M270 375l20-22 22 20"/><path d="M370 455q-22-24 0-48t0-48 M350 375l20-22 22 20"/><path d="M610 130h140M722 104l30 26-30 26"/></g></svg>
