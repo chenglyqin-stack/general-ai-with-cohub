@@ -45,6 +45,15 @@ COHUB.lesson(11).slides = [
 </div>
 </section>
 ` },
+{ id: "sum", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ", html: `
+<section data-slide="sum" class="big">
+<p class="eb">សង្ខេបអ្វីដែលទើបរៀន</p>
+<h2>មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ</h2>
+<div class="body">
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>មាន AI 2 ដែលអានខ្មែរបាន</h3><p>KiriTTS និង Phumi TTS</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>សរសេរខ្លីៗ ហើយដាក់ខណ្ឌ</h3><p>AI នឹងឈប់តាមខណ្ឌ ដូចមនុស្សនិយាយ</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ប្រើសំឡេងគេ ត្រូវសុំគេសិន</h3><p>ឬប្រើសំឡេងខ្លួនឯង ងាយជាង</p></div></div>
+</div>
+</section>
+` },
 { id: "real", group: "យកទៅប្រើ និងសង្ខេប", title: "ការអនុវត្តជាក់ស្តែង", html: `
 <section data-slide="real" class="stmt">
 <h2>ការអនុវត្តជាក់ស្តែង</h2>

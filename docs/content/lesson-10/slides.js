@@ -27,6 +27,15 @@ COHUB.lesson(10).slides = [
 </div>
 </section>
 ` },
+{ id: "sum", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ", html: `
+<section data-slide="sum" class="big">
+<p class="eb">សង្ខេបអ្វីដែលទើបរៀន</p>
+<h2>មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ</h2>
+<div class="body">
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>អ្នកជាថៅកែ</h3><p>ប្រាប់ថាចង់បានអ្វី ហើយសម្រេចចុងក្រោយ</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>Claude ជាមេក្រុម</h3><p>គិតផែនការ សរសេរ Prompt និងប្រមូលការងារ</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ChatGPT និង Gemini ជាអ្នកធ្វើរូប</h3><p>ChatGPT ធ្វើរូប។ Gemini ធ្វើរូប និងវីដេអូ</p></div></div>
+</div>
+</section>
+` },
 { id: "real", group: "យកទៅប្រើ និងសង្ខេប", title: "ការអនុវត្តជាក់ស្តែង", html: `
 <section data-slide="real" class="stmt">
 <h2>ការអនុវត្តជាក់ស្តែង</h2>

@@ -36,6 +36,15 @@ COHUB.lesson(7).slides = [
 </div>
 </section>
 ` },
+{ id: "sum", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ", html: `
+<section data-slide="sum" class="big">
+<p class="eb">សង្ខេបអ្វីដែលទើបរៀន</p>
+<h2>មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ</h2>
+<div class="body">
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>ប្រាប់ AI ឲ្យគ្រប់ 5 យ៉ាង</h3><p>រូបអ្វី នៅកន្លែងណា ពន្លឺបែបណា ថតពីខាងណា និងយកទៅដាក់ទីណា</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ជ្រើសទំហំរូបឲ្យត្រូវ</h3><p>Facebook ប្រើ 4:5 ហើយ TikTok ប្រើ 9:16</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>ដាក់អក្សរខ្មែរក្នុង Canva</h3><p>ឲ្យ AI ធ្វើតែរូប។ អក្សរ និងតម្លៃ អ្នកដាក់ដោយខ្លួនឯង</p></div></div>
+</div>
+</section>
+` },
 { id: "real", group: "យកទៅប្រើ និងសង្ខេប", title: "ការអនុវត្តជាក់ស្តែង", html: `
 <section data-slide="real" class="stmt">
 <h2>ការអនុវត្តជាក់ស្តែង</h2>

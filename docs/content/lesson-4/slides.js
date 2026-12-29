@@ -45,6 +45,15 @@ COHUB.lesson(4).slides = [
 </div>
 </section>
 ` },
+{ id: "sum", group: "យកទៅប្រើ និងសង្ខេប", title: "មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ", html: `
+<section data-slide="sum" class="big">
+<p class="eb">សង្ខេបអ្វីដែលទើបរៀន</p>
+<h2>មុនធ្វើជាក់ស្តែង សូមចាំ 3 ចំណុចនេះ</h2>
+<div class="body">
+<div class="row"><div class="card a" style="--i:1"><p class="n">1</p><h3>AI ច្រើនច្រឡំ 3 យ៉ាង</h3><p>លេខ ឈ្មោះ និង Link ត្រូវបើកមើលម្ដងសិន</p></div><div class="card a" style="--i:2"><p class="n">2</p><h3>ឆែកតាម 3 ជំហាន</h3><p>បើកប្រភព មើលថ្ងៃខែ ហើយរកមើលកន្លែងមួយទៀត</p></div><div class="card a" style="--i:3"><p class="n">3</p><h3>គេសុំលុយប្រញាប់ កុំទាន់ផ្ទេរ</h3><p>ហៅទៅលេខចាស់របស់គាត់វិញ ដោយខ្លួនឯង</p></div></div>
+</div>
+</section>
+` },
 { id: "real", group: "យកទៅប្រើ និងសង្ខេប", title: "ការអនុវត្តជាក់ស្តែង", html: `
 <section data-slide="real" class="stmt">
 <h2>ការអនុវត្តជាក់ស្តែង</h2>
